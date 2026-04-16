@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+exports_out/
+data/retail_intelligence.sqlite3
+*.log
+

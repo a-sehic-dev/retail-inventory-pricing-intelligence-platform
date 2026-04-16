@@ -1,0 +1,2001 @@
+snapshot_date,warehouse,sku,product_title,category,on_hand,reserved,inbound,reorder_point
+2026-04-08T06:00:00,WH3,SKU200000,Pulse Foam Roller,Fitness,92,20,32,15
+04/08/26,WH3,SKU-200001,Ion Desk Lamp - 100W / Sand,Electronics,13,,176,15
+2026-04-08T06:00:00,WH1,SKU-200002,Ion Cable Kit - 65W / White,Electronics,76,12,55,12
+2026-04-08T06:00:00,WH1,SKU_200003,Terra Stainless Bottle - 18oz,Bottles,59,11,47,12
+Apr 08 2026,WH1,SKU-200004,Nimbus Replacement Lid - Coral / 2 Pack,Accessories,187,14,0,8
+2026-04-08T06:00:00,WH2,SKU200005,Orbit Desk Lamp - 65W / White,Electronics,,22,0,
+2026-04-08T06:00:00,WH3,SKU-200006,,Bottles,210,9,,24
+2026-04-08T06:00:00,WH3,sku-200007,Pulse Jump Rope,Fitness,116,0,0,15
+04/08/26,WH1,SKU200008,Apex Insulated Bottle - 40oz,Bottles,36,0,26,24
+2026/04/08 06:00,WH1,SKU200009,Terra Water Pitcher - Stone,Home,0,,0,10
+2026-04-08T06:00:00,WH3,SKU200010,,Fitness,74,6,20,20
+2026-04-08T06:00:00,WH1, SKU-200011 ,,Accessories,65,14,,
+04/08/26,WH3,SKU200012,Orbit Travel Pouch - White / 5 Pack,Accessories,316,7,,12
+04/08/26,WH2,SKU-200013,Terra Beanie - Medium / White,Apparel,63,0,10,18
+04/08/26,WH3,SKU200014,Terra Kids Bottle - 32oz / Stone,Bottles,37,7,47,15
+2026-04-08T06:00:00,WH3,sku200015,Ion Desk Lamp - 65W,Electronics,65,12,71,18
+Apr 08 2026,WH2, SKU-200016 ,Ion Desk Lamp - 100W,Electronics,11,0,13,15
+08-04-2026,WH2,sku200017,Terra Water Pitcher,Home,7,17,0,12
+2026-04-08T06:00:00,WH3, SKU-200018 ,Pulse Foam Roller - White,Fitness,101,,0,10
+2026-04-08T06:00:00,WH3,sku-200019,Lumen Storage Bin,Home,60,10,0,
+2026-04-08T06:00:00,WH2,sku200020,Boreal Performance Tee - Medium,Apparel,125,15,0,12
+08-04-2026,WH2,SKU200021,Summit Performance Tee - Large / Navy,Apparel,107,28,0,18
+2026/04/08 06:00,WH1,SKU-200022,Terra Bottle Lid Replacement - 32oz,Bottles,81,,0,15
+2026-04-08T06:00:00,WH2,SKU200023,,Home,20,10,0,8
+2026-04-08T06:00:00,WH2, SKU-200024 ,Boreal Running Socks - Medium / 3 Pack,Apparel,59,20,,10
+2026-04-08T06:00:00,WH3,SKU200025,Orbit Cable Kit - 100W / Graphite,Electronics,102,0,0,12
+2026-04-08T06:00:00,WH3,SKU-200026,Nimbus Performance Tee - Large,Apparel,197,15,0,18
+Apr 08 2026,WH1,SKU200027,Terra Lunch Bag - Coral,Home,177,11,0,8
+08-04-2026,WH2,SKU-200028,Orbit USB-C Fast Charger - 30W / White,Electronics,37,11,31,15
+2026-04-08T06:00:00,WH1,SKU200029,Apex Yoga Mat - Navy,Fitness,146,9,0,15
+2026-04-08T06:00:00,WH3,SKU-200030,Apex Kids Bottle - 18oz / Sand,Bottles,150,8,,15
+2026/04/08 06:00,WH3,sku200031,Terra Insulated Bottle - 32oz,Bottles,9,5,,12
+2026-04-08T06:00:00,WH2,sku-200032,Terra Bottle Lid Replacement - 18oz / Stone,Bottles,51,12,0,24
+04/08/26,WH3,SKU_200033,Terra Water Pitcher - Navy,Home,69,22,0,12
+2026/04/08 06:00,WH1,SKU-200034,Lumen Desk Lamp - 65W,Electronics,83,4,0,24
+2026-04-08T06:00:00,WH1,SKU-200035,Nimbus Beanie - Large / Black,Apparel,80,5,0,
+2026-04-08T06:00:00,WH3, SKU-200036 ,Apex Yoga Mat,Fitness,54,,,15
+2026-04-08T06:00:00,WH3,SKU200037,Apex Kettlebell,Fitness,92,14,0,12
+2026/04/08 06:00,WH2,SKU-200038,,Fitness,89,25,,15
+2026-04-08T06:00:00,WH2, SKU-200039 ,Apex Carabiner Clip,Accessories,74,18,8,12
+2026-04-08T06:00:00,WH2,SKU200040,Apex Carabiner Clip - Graphite,Accessories,133,12,13,12
+2026-04-08T06:00:00,WH3,SKU_200041,Lumen Cable Kit - 45W / Graphite,Electronics,118,6,0,24
+2026-04-08T06:00:00,WH1,SKU_200042,Northwind Desk Organizer,Home,60,,0,8
+2026-04-08T06:00:00,WH1,SKU-200043,Pulse Resistance Bands - Stone,Fitness,67,10,,15
+2026/04/08 06:00,WH1,sku-200044,Terra Beanie - Medium / Black,Apparel,50,6,131,18
+2026-04-08T06:00:00,WH1,sku-200045,Orbit Replacement Lid - 5 Pack,Accessories,62,8,11,12
+2026-04-08T06:00:00,WH1,SKU-200046,Apex Accessory Kit,Accessories,159,14,30,15
+2026/04/08 06:00,WH1,sku-200047,Orbit Replacement Lid,Accessories,54,5,69,10
+2026/04/08 06:00,WH1,SKU200048,Terra Water Pitcher,Home,96,18,,15
+2026-04-08T06:00:00,WH3,sku-200049,Orbit Phone Stand - 30W / Stone,Electronics,83,8,0,12
+2026-04-08T06:00:00,WH1, SKU-200050 ,Apex Accessory Kit,Accessories,96,22,0,8
+2026-04-08T06:00:00,WH2,SKU_200051,Apex Stainless Bottle - 18oz,Bottles,38,2,0,15
+2026-04-08T06:00:00,WH2,SKU200052,Nimbus Replacement Lid - Navy,Accessories,32,8,24,15
+2026-04-08T06:00:00,WH1,SKU200053,Boreal Running Socks - Medium / Sand,Apparel,123,16,33,12
+2026-04-08T06:00:00,WH2,SKU-200054,Summit Jump Rope - Navy,Fitness,175,10,28,15
+Apr 08 2026,WH3,SKU200055,Lumen Cable Kit - 100W,Electronics,23,13,0,18
+Apr 08 2026,WH2,sku200056,Terra Insulated Bottle - 24oz / Black,Bottles,49,16,,18
+2026-04-08T06:00:00,WH1,SKU200057,Lumen Travel Mug - Navy,Home,54,20,26,10
+2026-04-08T06:00:00,WH2,sku200058,Boreal Performance Tee - Large,Apparel,12,9,13,
+2026-04-08T06:00:00,WH3,SKU-200059,Apex Jump Rope - Stone,Fitness,153,10,23,20
+2026-04-08T06:00:00,WH3,SKU_200060,Ion Phone Stand - 30W / White,Electronics,143,10,6,12
+Apr 08 2026,WH1,SKU200061,Terra Stainless Bottle - 18oz / Sand,Bottles,37,24,0,18
+2026-04-08T06:00:00,WH2,sku-200062,Orbit Accessory Kit - Stone,Accessories,124,27,91,10
+2026-04-08T06:00:00,WH2, SKU-200063 ,Terra Trail Cap - Small / 1 Pack,Apparel,0,,48,15
+2026-04-08T06:00:00,WH1,SKU_200064,Terra Desk Organizer - Sand,Home,63,10,22,15
+2026-04-08T06:00:00,WH2,SKU200065,Lumen Storage Bin,Home,121,9,,10
+Apr 08 2026,WH1, SKU-200066 ,Orbit Desk Lamp - 30W / Navy,Electronics,26,10,38,12
+2026/04/08 06:00,WH2,SKU200067,,Home,95,11,0,15
+2026-04-08T06:00:00,WH2,sku200068,Boreal Beanie - Large / Coral / 2 Pack,Apparel,120,5,,12
+2026-04-08T06:00:00,WH3,SKU-200069,Summit Yoga Mat,Fitness,24,8,10,12
+08-04-2026,WH1,SKU-200070,Lumen Power Bank - 65W / Black,Electronics,27,15,55,24
+2026-04-08T06:00:00,WH3,sku200071,Terra Travel Mug - White,Home,89,21,81,10
+2026-04-08T06:00:00,WH3,SKU-200072,Orbit USB-C Fast Charger - 20W / Black,Electronics,50,12,0,18
+2026-04-08T06:00:00,WH3,SKU-200073,Terra Beanie - Medium,Apparel,,0,0,18
+04/08/26,WH1,SKU-200074,,Fitness,70,6,0,12
+2026/04/08 06:00,WH2,SKU-200075,Orbit Replacement Lid - Navy,Accessories,102,0,99,12
+04/08/26,WH1,SKU-200076,Lumen USB-C Fast Charger - 20W,Electronics,269,1,0,15
+Apr 08 2026,WH2, SKU-200077 ,Orbit USB-C Fast Charger - 45W,Electronics,99,7,0,12
+Apr 08 2026,WH2,SKU200078,Lumen Desk Organizer,Home,102,7,18,
+2026/04/08 06:00,WH3,SKU_200079,Terra Travel Mug - Sand,Home,219,3,31,12
+2026-04-08T06:00:00,WH3,sku-200080,Orbit Desk Lamp - 20W / Forest,Electronics,37,8,0,18
+2026-04-08T06:00:00,WH3,SKU-200081,Orbit Carabiner Clip - Navy / 1 Pack,Accessories,140,6,0,12
+2026-04-08T06:00:00,WH2,SKU_200082,Pulse Yoga Mat - Sand,Fitness,55,8,28,20
+2026-04-08T06:00:00,WH2,sku200083,,Bottles,66,10,7,18
+2026-04-08T06:00:00,WH3,SKU-200084,Orbit Accessory Kit - 2 Pack,Accessories,39,,32,8
+2026/04/08 06:00,WH3,SKU-200085,Terra Beanie - Large / 3 Pack,Apparel,95,16,0,12
+2026-04-08T06:00:00,WH3,SKU-200086,Orbit USB-C Fast Charger - 20W / Forest,Electronics,33,11,36,12
+04/08/26,WH3,sku200087,Lumen Lunch Bag - Coral,Home,31,12,0,10
+2026-04-08T06:00:00,WH3,SKU_200088,Terra Insulated Bottle - 32oz / Navy,Bottles,109,9,0,24
+2026-04-08T06:00:00,WH1,SKU200089,Terra Performance Tee - Small / Graphite,Apparel,122,17,30,18
+2026-04-08T06:00:00,WH2,SKU200090,Terra Insulated Bottle - 18oz,Bottles,28,6,0,18
+2026-04-08T06:00:00,WH1,SKU_200091,Pulse Kettlebell - Graphite,Fitness,11,10,20,15
+04/08/26,WH3,SKU200092,Lumen Water Pitcher - Sand,Home,120,16,23,12
+2026-04-08T06:00:00,WH3,SKU-200093,Nimbus Running Socks - Medium / 1 Pack,Apparel,5,4,45,12
+04/08/26,WH2,SKU200094,Lumen Desk Organizer - Sand,Home,102,19,39,10
+2026-04-08T06:00:00,WH2,SKU200095,Orbit Power Bank - 65W,Electronics,58,19,0,18
+2026-04-08T06:00:00,WH1,sku-200096,Orbit Carabiner Clip - Navy / 5 Pack,Accessories,5,10,0,8
+2026-04-08T06:00:00,WH1,SKU200097,Nimbus Carabiner Clip,Accessories,90,3,17,12
+2026/04/08 06:00,WH1,SKU200098,Apex Insulated Bottle - 18oz / Navy,Bottles,74,19,24,12
+2026-04-08T06:00:00,WH1,SKU-200099,Orbit Replacement Lid - Stone,Accessories,73,0,0,12
+2026-04-08T06:00:00,WH3,SKU-200100,Apex Carabiner Clip - Black,Accessories,25,21,,8
+2026-04-08T06:00:00,WH2, SKU-200101 ,Ion Power Bank - 20W,Electronics,226,0,37,24
+2026-04-08T06:00:00,WH2,sku200102,,Home,155,16,28,
+2026-04-08T06:00:00,WH3,sku-200103,Boreal Beanie - Large / Stone,Apparel,50,5,79,15
+2026/04/08 06:00,WH1, SKU-200104 ,Lumen Water Pitcher,Home,122,15,29,12
+2026-04-08T06:00:00,WH1,SKU200105,Pulse Jump Rope - Sand,Fitness,23,8,0,15
+2026-04-08T06:00:00,WH3,SKU200106,Orbit Desk Lamp - 45W,Electronics,18,0,0,18
+2026-04-08T06:00:00,WH1,SKU_200107,Orbit Carabiner Clip - Black,Accessories,37,6,24,8
+2026-04-08T06:00:00,WH1,SKU200108,Apex Carabiner Clip - 3 Pack,Accessories,38,16,0,
+2026-04-08T06:00:00,WH2,SKU200109,Terra Water Pitcher,Home,53,25,33,
+2026-04-08T06:00:00,WH1,SKU200110,Apex Kids Bottle - 18oz,Bottles,130,21,0,18
+Apr 08 2026,WH1,sku200111,Lumen Cable Kit - 20W,Electronics,56,23,87,18
+2026-04-08T06:00:00,WH1, SKU-200112 ,Terra Water Pitcher - Sand,Home,140,11,5,10
+2026-04-08T06:00:00,WH2,sku-200113,Ion Phone Stand - 100W / Graphite,Electronics,91,2,0,15
+2026-04-08T06:00:00,WH1,SKU_200114,Terra Running Socks - Large / Stone,Apparel,79,0,0,12
+2026-04-08T06:00:00,WH1,sku200115,Terra Lunch Bag - Stone,Home,53,7,0,15
+Apr 08 2026,WH1,SKU_200116,Orbit Accessory Kit - Navy,Accessories,101,12,0,15
+2026/04/08 06:00,WH3, SKU-200117 ,Terra Lunch Bag,Home,147,5,22,12
+2026-04-08T06:00:00,WH1,sku-200118,Lumen Desk Lamp - 65W / Sand,Electronics,,8,30,24
+2026-04-08T06:00:00,WH3,SKU_200119,Apex Travel Pouch - White,Accessories,13,4,,10
+08-04-2026,WH1,SKU-200120,Apex Kids Bottle - 40oz,Bottles,39,11,0,15
+08-04-2026,WH1,SKU-200121,Lumen USB-C Fast Charger - 20W,Electronics,102,,17,
+2026/04/08 06:00,WH3,SKU-200122,Apex Resistance Bands - Forest,Fitness,100,7,0,15
+2026-04-08T06:00:00,WH3,sku200123,Northwind Desk Organizer - Graphite,Home,85,0,0,10
+2026-04-08T06:00:00,WH2,sku-200124,Lumen Water Pitcher,Home,132,8,68,
+2026-04-08T06:00:00,WH3,SKU-200125,Apex Stainless Bottle - 18oz,Bottles,62,18,19,15
+2026-04-08T06:00:00,WH3,SKU-200126,Terra Travel Mug,Home,69,9,26,12
+2026-04-08T06:00:00,WH3,SKU200127,Orbit Accessory Kit - Navy / 5 Pack,Accessories,65,18,19,12
+2026-04-08T06:00:00,WH2,SKU-200128,Summit Kettlebell - Forest,Fitness,83,11,12,10
+2026-04-08T06:00:00,WH1,SKU200129,,Home,103,13,0,10
+Apr 08 2026,WH1,SKU_200130,Orbit Phone Stand - 20W / Stone,Electronics,53,0,0,24
+2026-04-08T06:00:00,WH1,SKU200131,Apex Bottle Lid Replacement - 32oz,Bottles,19,6,9,24
+2026-04-08T06:00:00,WH1, SKU-200132 ,Terra Storage Bin - Sand,Home,90,3,0,15
+2026/04/08 06:00,WH3,SKU200133,Orbit Desk Lamp - 100W / Sand,Electronics,0,,0,24
+04/08/26,WH1,SKU-200134,Summit Jump Rope - Black,Fitness,74,5,31,20
+2026-04-08T06:00:00,WH2,SKU-200135,Orbit Accessory Kit - Sand,Accessories,42,9,16,8
+Apr 08 2026,WH1,sku200136,Pulse Foam Roller - Graphite,Fitness,47,7,23,10
+Apr 08 2026,WH2,sku-200137,Boreal Running Socks - Medium,Apparel,0,17,0,12
+2026-04-08T06:00:00,WH3,SKU200138,Orbit Accessory Kit,Accessories,128,15,0,10
+Apr 08 2026,WH3, SKU-200139 ,Orbit USB-C Fast Charger - 65W,Electronics,10,,16,24
+2026-04-08T06:00:00,WH1,SKU200140,Northwind Water Pitcher - Coral,Home,14,7,0,15
+2026-04-08T06:00:00,WH2,SKU-200141,Terra Bottle Lid Replacement - 24oz,Bottles,39,19,47,18
+2026-04-08T06:00:00,WH3,SKU-200142,Boreal Beanie - Large / 5 Pack,Apparel,157,,0,15
+2026-04-08T06:00:00,WH3, SKU-200143 ,Ion USB-C Fast Charger - 30W / Black,Electronics,25,9,13,12
+2026-04-08T06:00:00,WH1,SKU-200144,Nimbus Travel Pouch,Accessories,55,,0,10
+2026-04-08T06:00:00,WH1,SKU-200145,Terra Stainless Bottle - 18oz / Sand,Bottles,23,6,7,15
+2026-04-08T06:00:00,WH3,sku200146,Terra Storage Bin,Home,60,11,0,8
+2026-04-08T06:00:00,WH3, SKU-200147 ,Ion Power Bank - 45W,Electronics,160,23,11,24
+2026-04-08T06:00:00,WH1,SKU_200148,Summit Resistance Bands - Sand,Fitness,61,5,0,12
+2026-04-08T06:00:00,WH1,SKU-200149,Apex Stainless Bottle - 40oz,Bottles,93,8,29,18
+2026-04-08T06:00:00,WH1,SKU_200150,Pulse Yoga Mat - Coral,Fitness,206,13,18,10
+2026-04-08T06:00:00,WH1,sku-200151,Lumen Phone Stand - 65W,Electronics,,0,17,18
+04/08/26,WH1,SKU-200152,Summit Running Socks - Large / Coral,Apparel,111,17,0,18
+2026-04-08T06:00:00,WH1,sku200153,Lumen Lunch Bag,Home,89,13,0,
+04/08/26,WH3,SKU-200154,Nimbus Replacement Lid - Sand / 2 Pack,Accessories,168,2,0,12
+2026/04/08 06:00,WH2,SKU_200155,Summit Beanie - Medium / 5 Pack,Apparel,199,10,5,
+2026-04-08T06:00:00,WH2,SKU200156,Apex Insulated Bottle - 40oz / Black,Bottles,60,11,0,18
+Apr 08 2026,WH1,sku-200157,Apex Bottle Lid Replacement - 18oz / Navy,Bottles,0,20,59,24
+2026/04/08 06:00,WH2,SKU_200158,Lumen Lunch Bag - Stone,Home,24,,26,15
+2026-04-08T06:00:00,WH3,sku200159,Orbit Replacement Lid,Accessories,113,6,96,12
+04/08/26,WH2,SKU200160,Pulse Resistance Bands,Fitness,97,22,0,15
+04/08/26,WH1,SKU-200161,Terra Stainless Bottle - 32oz,Bottles,32,21,11,24
+2026-04-08T06:00:00,WH2,sku-200162,Terra Desk Organizer - White,Home,130,9,0,10
+2026-04-08T06:00:00,WH3,sku200163,Ion Desk Lamp - 20W / White,Electronics,26,,0,24
+2026-04-08T06:00:00,WH1,SKU200164,Apex Bottle Lid Replacement - 32oz,Bottles,46,18,21,12
+2026-04-08T06:00:00,WH3,sku200165,Summit Yoga Mat - Stone,Fitness,28,22,17,15
+04/08/26,WH1,SKU200166,Terra Trail Cap - Medium / Graphite,Apparel,60,23,54,10
+2026-04-08T06:00:00,WH2,SKU_200167,Lumen Water Pitcher - Coral,Home,124,20,0,15
+2026-04-08T06:00:00,WH1,SKU200168,VoltEdge USB-C Fast Charger - 65W / Black,Electronics,62,5,0,12
+Apr 08 2026,WH3,SKU_200169,Pulse Yoga Mat,Fitness,182,0,113,12
+2026-04-08T06:00:00,WH2,SKU-200170,Summit Kettlebell - Black,Fitness,167,18,0,10
+04/08/26,WH3,SKU-200171,Apex Kettlebell,Fitness,7,20,0,10
+2026-04-08T06:00:00,WH2,SKU-200172,Pulse Jump Rope,Fitness,86,3,0,12
+2026-04-08T06:00:00,WH2,sku-200173,Apex Replacement Lid - 5 Pack,Accessories,32,3,0,15
+2026-04-08T06:00:00,WH3,sku-200174,Terra Water Pitcher,Home,138,15,0,15
+2026-04-08T06:00:00,WH1,SKU_200175,Summit Beanie - Small,Apparel,35,,0,10
+2026-04-08T06:00:00,WH1,SKU_200176,,Accessories,78,0,,
+2026-04-08T06:00:00,WH3,SKU200177,Apex Insulated Bottle - 40oz,Bottles,194,1,50,12
+2026-04-08T06:00:00,WH3,SKU200178,Summit Running Socks - Large / Graphite / 5 Pack,Apparel,94,14,12,12
+2026-04-08T06:00:00,WH2,SKU_200179,Ion Desk Lamp - 100W / White,Electronics,1,17,14,24
+2026-04-08T06:00:00,WH2,sku200180,Terra Water Pitcher - Navy,Home,38,1,51,15
+2026-04-08T06:00:00,WH1,sku-200181,Terra Travel Mug,Home,103,0,13,15
+2026/04/08 06:00,WH3,SKU-200182,Nimbus Hoodie - Medium / Forest,Apparel,61,10,0,12
+2026-04-08T06:00:00,WH1, SKU-200183 ,Orbit Carabiner Clip - Navy / 2 Pack,Accessories,37,15,68,12
+2026/04/08 06:00,WH2, SKU-200184 ,Apex Resistance Bands - Coral,Fitness,135,3,0,12
+2026-04-08T06:00:00,WH3,sku-200185,Pulse Jump Rope - White,Fitness,82,11,0,20
+2026-04-08T06:00:00,WH3,SKU200186,Orbit Replacement Lid - Stone,Accessories,45,32,,15
+2026-04-08T06:00:00,WH3,SKU200187,Summit Hoodie - Small / 1 Pack,Apparel,99,15,31,15
+2026-04-08T06:00:00,WH3, SKU-200188 ,Boreal Running Socks - Medium / Navy,Apparel,146,7,13,12
+08-04-2026,WH2,SKU_200189,Apex Yoga Mat - Graphite,Fitness,223,19,0,10
+2026-04-08T06:00:00,WH3, SKU-200190 ,Nimbus Hoodie - Medium / Sand,Apparel,40,10,,18
+2026-04-08T06:00:00,WH3,SKU_200191,Orbit USB-C Fast Charger - 45W / Graphite,Electronics,13,10,0,24
+2026-04-08T06:00:00,WH3,SKU200192,Terra Running Socks - Small / Stone,Apparel,158,16,42,15
+04/08/26,WH1,SKU200193,,Electronics,58,17,21,15
+2026-04-08T06:00:00,WH2,SKU-200194,Nimbus Beanie - Medium,Apparel,24,,0,10
+08-04-2026,WH3,SKU200195,Apex Kettlebell - Black,Fitness,140,8,13,10
+2026-04-08T06:00:00,WH2,sku-200196,Apex Jump Rope,Fitness,86,2,0,10
+04/08/26,WH1,SKU_200197,Terra Lunch Bag,Home,34,9,0,12
+2026/04/08 06:00,WH3,SKU200198,Apex Resistance Bands - Coral,Fitness,122,18,0,12
+2026-04-08T06:00:00,WH1,SKU200199,,Apparel,78,16,,10
+2026-04-08T06:00:00,WH2,SKU-200200,Summit Resistance Bands - Black,Fitness,26,13,0,12
+2026-04-08T06:00:00,WH3,SKU-200201,Apex Bottle Lid Replacement - 18oz / Graphite,Bottles,177,14,0,18
+2026/04/08 06:00,WH1,sku-200202,Nimbus Carabiner Clip - Forest / 2 Pack,Accessories,3,9,0,10
+Apr 08 2026,WH1,sku-200203,Ion Cable Kit - 65W,Electronics,25,,80,12
+2026-04-08T06:00:00,WH1,SKU200204,Terra Beanie - Small,Apparel,37,7,157,12
+Apr 08 2026,WH1,sku200205,VoltEdge USB-C Fast Charger - 100W,Electronics,77,12,20,24
+2026/04/08 06:00,WH3,sku-200206,Boreal Trail Cap - Medium / Sand,Apparel,,24,66,12
+2026-04-08T06:00:00,WH1,SKU-200207,Boreal Running Socks - Medium / 3 Pack,Apparel,47,9,0,18
+2026/04/08 06:00,WH1,sku-200208,Orbit Phone Stand - 30W / Black,Electronics,70,0,32,12
+2026-04-08T06:00:00,WH3,sku-200209,Orbit Replacement Lid - Stone,Accessories,25,12,166,15
+2026-04-08T06:00:00,WH2,SKU-200210,,Accessories,41,7,0,15
+2026-04-08T06:00:00,WH3,SKU-200211,Orbit Accessory Kit - Navy / 5 Pack,Accessories,132,3,69,15
+2026-04-08T06:00:00,WH2,SKU_200212,Lumen Water Pitcher,Home,133,13,0,10
+08-04-2026,WH3,SKU200213,Lumen Water Pitcher - White,Home,2,24,0,15
+2026-04-08T06:00:00,WH3,SKU-200214,Terra Performance Tee - Medium / Stone,Apparel,16,4,0,12
+2026/04/08 06:00,WH1,sku-200215,Apex Replacement Lid - White,Accessories,83,5,0,10
+08-04-2026,WH3,SKU-200216,Apex Jump Rope - Coral,Fitness,97,10,0,20
+2026-04-08T06:00:00,WH3,SKU200217,Apex Replacement Lid,Accessories,44,1,,15
+2026-04-08T06:00:00,WH3,SKU200218,Nimbus Replacement Lid - Stone / 2 Pack,Accessories,44,14,0,10
+2026-04-08T06:00:00,WH3,SKU-200219,Nimbus Carabiner Clip - Graphite,Accessories,50,3,0,12
+2026-04-08T06:00:00,WH2,sku-200220,Pulse Kettlebell,Fitness,54,19,59,20
+2026-04-08T06:00:00,WH1,SKU-200221,Summit Resistance Bands - Stone,Fitness,42,6,,10
+2026-04-08T06:00:00,WH3,SKU_200222,Terra Trail Cap - Large / Graphite / 2 Pack,Apparel,58,3,72,12
+2026-04-08T06:00:00,WH2,sku-200223,Lumen Desk Organizer,Home,53,17,15,15
+2026-04-08T06:00:00,WH1,sku200224,Lumen Desk Organizer - Black,Home,86,0,17,15
+2026-04-08T06:00:00,WH1,sku200225,Orbit Accessory Kit - White / 5 Pack,Accessories,35,17,0,15
+2026/04/08 06:00,WH1,SKU200226,Orbit Travel Pouch - Graphite,Accessories,135,23,25,15
+2026-04-08T06:00:00,WH1,sku-200227,Summit Yoga Mat - Navy,Fitness,190,12,8,20
+Apr 08 2026,WH3, SKU-200228 ,Apex Kids Bottle - 32oz / Graphite,Bottles,48,21,70,15
+2026-04-08T06:00:00,WH2,sku200229,,Accessories,64,12,0,10
+2026-04-08T06:00:00,WH3,sku200230,Terra Travel Mug - Black,Home,55,1,36,10
+08-04-2026,WH2,sku-200231,Summit Beanie - Large / 1 Pack,Apparel,118,4,23,
+2026-04-08T06:00:00,WH3,SKU200232,Terra Kids Bottle - 18oz / Sand,Bottles,30,,57,15
+2026/04/08 06:00,WH2,SKU-200233,Northwind Desk Organizer - Sand,Home,89,12,21,10
+Apr 08 2026,WH1,sku-200234,Apex Foam Roller - Black,Fitness,150,23,0,12
+2026-04-08T06:00:00,WH1,SKU_200235,Boreal Performance Tee - Small / Navy,Apparel,13,,28,18
+2026-04-08T06:00:00,WH2,SKU200236,Summit Kettlebell,Fitness,53,14,0,10
+2026/04/08 06:00,WH3,SKU200237,,Electronics,51,4,25,12
+2026-04-08T06:00:00,WH1,sku200238,Boreal Running Socks - Small / Black,Apparel,68,12,19,10
+Apr 08 2026,WH1,SKU-200239,,Apparel,50,6,48,10
+2026/04/08 06:00,WH1, SKU-200240 ,Terra Insulated Bottle - 32oz / Black,Bottles,90,14,46,18
+Apr 08 2026,WH3, SKU-200241 ,Orbit Replacement Lid - Coral,Accessories,125,22,31,10
+2026-04-08T06:00:00,WH3,SKU200242,Lumen Water Pitcher - White,Home,155,15,21,8
+08-04-2026,WH1,SKU200243,Pulse Yoga Mat - Forest,Fitness,14,22,16,15
+08-04-2026,WH3,sku200244,Apex Travel Pouch - Coral,Accessories,,15,0,8
+Apr 08 2026,WH1, SKU-200245 ,,Bottles,76,,0,
+04/08/26,WH2,SKU_200246,,Apparel,47,11,0,12
+Apr 08 2026,WH1,SKU_200247,Pulse Foam Roller - Sand,Fitness,497,0,48,12
+04/08/26,WH3, SKU-200248 ,Northwind Travel Mug - Black,Home,50,8,35,12
+2026-04-08T06:00:00,WH2,SKU_200249,VoltEdge Phone Stand - 100W,Electronics,,3,0,24
+2026-04-08T06:00:00,WH2,SKU200250,Summit Trail Cap - Large / Navy / 1 Pack,Apparel,160,8,76,10
+04/08/26,WH3,SKU200251,Ion Power Bank - 30W / Navy,Electronics,67,14,4,12
+2026-04-08T06:00:00,WH1,SKU-200252,,Accessories,17,5,0,15
+2026-04-08T06:00:00,WH2,SKU200253,Apex Replacement Lid,Accessories,85,16,,12
+2026-04-08T06:00:00,WH2, SKU-200254 ,Nimbus Performance Tee - Small / Sand / 1 Pack,Apparel,134,12,0,15
+2026-04-08T06:00:00,WH2, SKU-200255 ,Apex Travel Pouch - Navy / 2 Pack,Accessories,4,16,0,15
+2026/04/08 06:00,WH1,SKU-200256,Summit Kettlebell - Black,Fitness,85,8,103,15
+Apr 08 2026,WH2, SKU-200257 ,Summit Kettlebell - Graphite,Fitness,75,5,6,10
+2026/04/08 06:00,WH3,SKU200258,Apex Jump Rope - Forest,Fitness,5,3,0,
+2026-04-08T06:00:00,WH2,sku200259,Apex Bottle Lid Replacement - 18oz / White,Bottles,71,,,24
+2026-04-08T06:00:00,WH2,SKU-200260,Summit Yoga Mat - Sand,Fitness,,26,,15
+2026-04-08T06:00:00,WH3,sku-200261,Apex Travel Pouch - Black,Accessories,24,6,0,8
+2026-04-08T06:00:00,WH1, SKU-200262 ,Pulse Yoga Mat - White,Fitness,52,22,67,12
+2026/04/08 06:00,WH1,SKU-200263,,Home,74,17,0,10
+2026-04-08T06:00:00,WH3,SKU200264,Terra Kids Bottle - 24oz / Sand,Bottles,160,9,0,18
+2026-04-08T06:00:00,WH1,sku-200265,Apex Accessory Kit - White,Accessories,30,4,,15
+04/08/26,WH3,sku-200266,Nimbus Replacement Lid - Graphite / 5 Pack,Accessories,77,22,37,12
+2026-04-08T06:00:00,WH1,sku-200267,Apex Accessory Kit - 2 Pack,Accessories,160,15,46,8
+2026-04-08T06:00:00,WH1,sku200268,Summit Foam Roller,Fitness,72,,27,
+2026-04-08T06:00:00,WH1,SKU_200269,Apex Bottle Lid Replacement - 24oz,Bottles,67,,0,15
+2026-04-08T06:00:00,WH2,SKU_200270,Nimbus Hoodie - Large / Navy,Apparel,69,23,16,12
+2026-04-08T06:00:00,WH2,SKU200271,Northwind Travel Mug,Home,46,5,62,8
+Apr 08 2026,WH2,SKU-200272,Summit Performance Tee - Large,Apparel,319,9,28,18
+2026-04-08T06:00:00,WH3,SKU-200273,Terra Performance Tee - Large / 2 Pack,Apparel,99,26,96,18
+2026-04-08T06:00:00,WH1,SKU-200274,Summit Jump Rope - Navy,Fitness,80,0,0,12
+Apr 08 2026,WH2, SKU-200275 ,Terra Trail Cap - Large / Sand / 2 Pack,Apparel,42,3,0,12
+2026-04-08T06:00:00,WH2,sku-200276,Apex Yoga Mat - White,Fitness,112,10,16,10
+2026/04/08 06:00,WH3, SKU-200277 ,Summit Beanie - Small,Apparel,54,17,0,15
+Apr 08 2026,WH3,sku-200278,Terra Storage Bin - White,Home,27,21,0,10
+2026-04-08T06:00:00,WH1,SKU-200279,Pulse Foam Roller - Black,Fitness,76,,48,20
+2026/04/08 06:00,WH1,sku200280,Terra Storage Bin - Forest,Home,64,9,14,12
+2026-04-08T06:00:00,WH1,SKU-200281,Lumen Storage Bin - Coral,Home,117,3,0,12
+2026-04-08T06:00:00,WH3,sku-200282,Orbit Cable Kit - 100W / Coral,Electronics,50,17,17,
+2026-04-08T06:00:00,WH1,sku-200283,Boreal Beanie - Large / Coral / 1 Pack,Apparel,34,12,0,15
+2026-04-08T06:00:00,WH2,SKU200284,Lumen Water Pitcher,Home,195,8,32,10
+2026-04-08T06:00:00,WH3,sku-200285,,Accessories,57,5,0,8
+2026/04/08 06:00,WH1,SKU_200286,VoltEdge Power Bank - 30W,Electronics,63,9,,15
+2026/04/08 06:00,WH1,SKU200287,,Fitness,73,0,17,12
+04/08/26,WH2,SKU200288,Ion Desk Lamp - 100W / Sand,Electronics,29,14,34,15
+2026-04-08T06:00:00,WH1,SKU200289,Terra Stainless Bottle - 40oz / Stone,Bottles,106,12,29,12
+2026-04-08T06:00:00,WH1, SKU-200290 ,Apex Kids Bottle - 32oz / Stone,Bottles,91,26,18,15
+2026-04-08T06:00:00,WH1,sku200291,Boreal Performance Tee - Large / 3 Pack,Apparel,50,21,12,18
+2026-04-08T06:00:00,WH1,sku200292,Apex Travel Pouch - Coral / 1 Pack,Accessories,60,0,18,15
+04/08/26,WH3,SKU_200293,Terra Desk Organizer - White,Home,4,1,11,12
+04/08/26,WH3, SKU-200294 ,Terra Performance Tee - Large,Apparel,27,6,15,15
+2026/04/08 06:00,WH1,sku200295,Terra Storage Bin - White,Home,146,5,0,8
+2026-04-08T06:00:00,WH1,SKU-200296,Apex Accessory Kit - Sand,Accessories,117,23,0,10
+2026-04-08T06:00:00,WH3,SKU-200297,Terra Performance Tee - Medium,Apparel,84,4,0,12
+2026-04-08T06:00:00,WH1,SKU-200298,Apex Accessory Kit - Sand / 5 Pack,Accessories,13,1,38,12
+2026-04-08T06:00:00,WH3,SKU200299,,Accessories,33,0,47,15
+2026-04-08T06:00:00,WH1,SKU200300,Orbit Travel Pouch - Forest / 5 Pack,Accessories,14,,0,8
+2026-04-08T06:00:00,WH2,SKU200301,Northwind Lunch Bag,Home,82,12,68,10
+2026-04-08T06:00:00,WH1,SKU_200302,Pulse Kettlebell,Fitness,94,6,18,20
+2026-04-08T06:00:00,WH1,SKU200303,Ion Power Bank - 45W,Electronics,50,4,0,15
+Apr 08 2026,WH2,SKU200304,Terra Trail Cap - Small / 1 Pack,Apparel,59,4,0,15
+2026-04-08T06:00:00,WH3,SKU-200305,Orbit Travel Pouch - Navy,Accessories,97,7,0,10
+08-04-2026,WH2,SKU-200306,Summit Hoodie - Small / Coral,Apparel,13,0,0,15
+2026/04/08 06:00,WH2,SKU_200307,Nimbus Trail Cap - Large / 2 Pack,Apparel,73,17,106,18
+2026-04-08T06:00:00,WH3,SKU200308,Apex Bottle Lid Replacement - 18oz / Forest,Bottles,23,14,,18
+04/08/26,WH1,sku-200309,Lumen Storage Bin - Black,Home,83,0,106,12
+2026/04/08 06:00,WH2,sku-200310,Terra Storage Bin,Home,46,9,,8
+2026-04-08T06:00:00,WH3,SKU200311,Summit Beanie - Large / Black / 3 Pack,Apparel,125,10,,15
+2026-04-08T06:00:00,WH1,sku200312,Northwind Travel Mug - Forest,Home,28,14,32,10
+2026-04-08T06:00:00,WH3,sku200313,Terra Water Pitcher - White,Home,39,4,0,12
+08-04-2026,WH1,sku-200314,Terra Running Socks - Small / Graphite,Apparel,42,6,11,10
+Apr 08 2026,WH2,SKU200315,VoltEdge Cable Kit - 30W / Coral,Electronics,14,1,19,15
+Apr 08 2026,WH1,SKU200316,Apex Travel Pouch - Graphite / 2 Pack,Accessories,260,22,0,12
+2026-04-08T06:00:00,WH2,SKU_200317,Summit Kettlebell - Black,Fitness,189,0,,12
+2026-04-08T06:00:00,WH3,SKU_200318,Summit Kettlebell,Fitness,36,3,89,15
+2026-04-08T06:00:00,WH2,SKU200319,Terra Travel Mug,Home,32,10,6,12
+2026-04-08T06:00:00,WH2,SKU-200320,Terra Insulated Bottle - 40oz,Bottles,70,13,0,15
+2026/04/08 06:00,WH3,sku-200321,Pulse Kettlebell,Fitness,85,11,0,12
+08-04-2026,WH3,SKU_200322,Nimbus Running Socks - Medium,Apparel,123,1,52,
+Apr 08 2026,WH3,SKU_200323,Apex Bottle Lid Replacement - 32oz / Black,Bottles,89,18,0,12
+Apr 08 2026,WH2,sku-200324,Summit Trail Cap - Large / Coral,Apparel,150,12,32,15
+2026-04-08T06:00:00,WH2, SKU-200325 ,Nimbus Replacement Lid - Stone,Accessories,232,12,78,
+2026-04-08T06:00:00,WH2, SKU-200326 ,Nimbus Beanie - Small / White,Apparel,1,15,40,
+2026-04-08T06:00:00,WH1,SKU-200327,Apex Travel Pouch - 3 Pack,Accessories,234,14,6,15
+Apr 08 2026,WH1,SKU200328,Terra Kids Bottle - 24oz / Graphite,Bottles,47,2,43,15
+2026/04/08 06:00,WH3,SKU200329,VoltEdge Power Bank - 100W,Electronics,223,21,0,15
+Apr 08 2026,WH3,SKU-200330,,Electronics,179,14,39,12
+2026-04-08T06:00:00,WH1,SKU_200331,Northwind Water Pitcher - Black,Home,58,10,0,15
+2026/04/08 06:00,WH3,SKU-200332,Orbit Carabiner Clip - Coral,Accessories,38,7,3,8
+2026-04-08T06:00:00,WH3, SKU-200333 ,VoltEdge Phone Stand - 30W / Coral,Electronics,63,9,8,18
+08-04-2026,WH1,SKU-200334,,Electronics,65,4,44,15
+08-04-2026,WH2,sku-200335,Summit Running Socks - Medium / 2 Pack,Apparel,23,1,0,10
+2026-04-08T06:00:00,WH2,SKU200336,Lumen Phone Stand - 20W / Stone,Electronics,117,18,0,24
+2026-04-08T06:00:00,WH3,sku200337,Northwind Desk Organizer,Home,115,0,17,12
+2026-04-08T06:00:00,WH3,SKU-200338,Ion USB-C Fast Charger - 20W / White,Electronics,63,3,,24
+2026-04-08T06:00:00,WH2,sku-200339,Terra Desk Organizer,Home,413,12,0,8
+2026-04-08T06:00:00,WH2,sku-200340,Summit Trail Cap - Small / Stone,Apparel,108,17,8,10
+2026-04-08T06:00:00,WH3,SKU_200341,Boreal Running Socks - Medium / 5 Pack,Apparel,30,10,27,15
+2026/04/08 06:00,WH1,SKU-200342,,Home,53,4,25,12
+2026-04-08T06:00:00,WH1,sku200343,,Bottles,31,0,23,12
+2026-04-08T06:00:00,WH2,sku-200344,Apex Insulated Bottle - 32oz / Sand,Bottles,193,23,11,12
+2026-04-08T06:00:00,WH3,SKU_200345,Terra Water Pitcher - Sand,Home,3,5,0,12
+2026-04-08T06:00:00,WH3,SKU200346,Terra Lunch Bag - Forest,Home,42,,34,8
+08-04-2026,WH3,SKU200347,Lumen Travel Mug,Home,28,13,0,12
+2026-04-08T06:00:00,WH2,SKU-200348,Lumen Phone Stand - 100W / Stone,Electronics,67,8,14,15
+08-04-2026,WH3,SKU-200349,Apex Yoga Mat - Stone,Fitness,65,4,19,20
+2026-04-08T06:00:00,WH2,SKU200350,Lumen Storage Bin - Black,Home,50,,,
+Apr 08 2026,WH3,SKU-200351,Orbit Accessory Kit,Accessories,145,19,0,8
+Apr 08 2026,WH3,SKU200352,Apex Bottle Lid Replacement - 40oz / Graphite,Bottles,109,0,0,12
+2026-04-08T06:00:00,WH3,SKU-200353,Orbit Cable Kit - 100W / Forest,Electronics,108,18,15,15
+2026-04-08T06:00:00,WH1,SKU_200354,Terra Bottle Lid Replacement - 24oz / Sand,Bottles,10,12,202,15
+2026-04-08T06:00:00,WH2,SKU_200355,Orbit Desk Lamp - 45W / Graphite,Electronics,128,15,15,24
+2026-04-08T06:00:00,WH2,sku-200356,Northwind Storage Bin - Stone,Home,28,17,,15
+2026-04-08T06:00:00,WH1,SKU200357,Pulse Kettlebell - White,Fitness,79,7,150,20
+2026-04-08T06:00:00,WH2,SKU_200358,,Apparel,107,14,0,10
+2026-04-08T06:00:00,WH2,SKU_200359,Terra Insulated Bottle - 32oz,Bottles,31,8,0,18
+2026-04-08T06:00:00,WH3,SKU200360,Summit Yoga Mat,Fitness,9,12,68,15
+2026-04-08T06:00:00,WH1,SKU-200361,Apex Kids Bottle - 18oz / Navy,Bottles,127,14,0,15
+2026/04/08 06:00,WH1,SKU-200362,Lumen Lunch Bag - Graphite,Home,8,16,69,15
+Apr 08 2026,WH3,SKU200363,Orbit Accessory Kit,Accessories,23,26,0,
+2026-04-08T06:00:00,WH1,SKU200364,VoltEdge USB-C Fast Charger - 20W / Sand,Electronics,100,0,50,24
+2026-04-08T06:00:00,WH3, SKU-200365 ,Apex Accessory Kit - Navy,Accessories,124,7,30,
+2026-04-08T06:00:00,WH1,sku200366,Boreal Beanie - Small,Apparel,3,0,0,18
+Apr 08 2026,WH3,SKU_200367,Ion USB-C Fast Charger - 45W,Electronics,66,0,12,15
+2026-04-08T06:00:00,WH1,sku-200368,Nimbus Accessory Kit - Navy / 1 Pack,Accessories,33,7,0,12
+2026-04-08T06:00:00,WH3,sku200369,Terra Trail Cap - Large / White,Apparel,51,15,56,12
+2026-04-08T06:00:00,WH1,SKU200370,Summit Foam Roller - Stone,Fitness,115,,19,20
+2026-04-08T06:00:00,WH1, SKU-200371 ,Lumen Water Pitcher - Navy,Home,86,6,0,15
+Apr 08 2026,WH1,SKU_200372,Apex Accessory Kit - 1 Pack,Accessories,133,19,88,12
+2026/04/08 06:00,WH1,SKU-200373,Boreal Running Socks - Large,Apparel,203,23,0,15
+04/08/26,WH1,SKU200374,Summit Running Socks - Medium,Apparel,9,1,0,15
+Apr 08 2026,WH3,SKU_200375,Terra Desk Organizer,Home,65,13,21,15
+2026-04-08T06:00:00,WH1,SKU_200376,Lumen Desk Organizer - Sand,Home,23,13,54,12
+08-04-2026,WH2,SKU-200377,Apex Carabiner Clip,Accessories,86,16,18,8
+2026-04-08T06:00:00,WH3,SKU_200378,Summit Beanie - Medium / Sand / 3 Pack,Apparel,53,14,0,15
+2026-04-08T06:00:00,WH2, SKU-200379 ,Terra Kids Bottle - 24oz / White,Bottles,39,12,,24
+2026-04-08T06:00:00,WH1,sku-200380,Summit Foam Roller - Black,Fitness,91,22,0,15
+2026-04-08T06:00:00,WH1,SKU200381,Nimbus Carabiner Clip - Forest / 2 Pack,Accessories,1,2,23,12
+Apr 08 2026,WH1,SKU_200382,Summit Kettlebell,Fitness,35,9,0,12
+2026-04-08T06:00:00,WH1,SKU-200383,Nimbus Performance Tee - Medium / Navy / 3 Pack,Apparel,3,4,28,12
+2026-04-08T06:00:00,WH3, SKU-200384 ,Nimbus Performance Tee - Large / Navy,Apparel,58,21,0,10
+2026-04-08T06:00:00,WH3,SKU_200385,Terra Insulated Bottle - 32oz / Coral,Bottles,88,9,,24
+2026/04/08 06:00,WH2, SKU-200386 ,Terra Trail Cap - Small / Navy,Apparel,72,9,0,18
+2026-04-08T06:00:00,WH3,SKU_200387,Boreal Beanie - Large / White,Apparel,75,31,,12
+2026/04/08 06:00,WH1,SKU-200388,Orbit Travel Pouch - Navy,Accessories,145,0,0,8
+2026-04-08T06:00:00,WH1,sku200389,Nimbus Carabiner Clip - Sand / 5 Pack,Accessories,97,7,19,12
+2026-04-08T06:00:00,WH1,SKU-200390,Apex Travel Pouch - Stone / 5 Pack,Accessories,29,19,0,15
+2026-04-08T06:00:00,WH1, SKU-200391 ,Lumen Desk Organizer - Graphite,Home,6,6,26,12
+2026-04-08T06:00:00,WH1,SKU-200392,Orbit Desk Lamp - 100W / Black,Electronics,286,5,127,24
+2026-04-08T06:00:00,WH1,sku-200393,Apex Foam Roller,Fitness,117,0,0,12
+2026-04-08T06:00:00,WH2,SKU200394,Ion Desk Lamp - 30W,Electronics,134,,0,18
+08-04-2026,WH2,SKU_200395,Apex Foam Roller - Black,Fitness,28,1,60,20
+2026-04-08T06:00:00,WH2,sku200396,Pulse Foam Roller - Black,Fitness,103,6,18,
+2026-04-08T06:00:00,WH2,SKU200397,Apex Stainless Bottle - 24oz,Bottles,,10,0,24
+2026-04-08T06:00:00,WH2,SKU-200398,,Apparel,28,17,65,15
+2026-04-08T06:00:00,WH2,sku200399,Pulse Jump Rope - Stone,Fitness,93,12,100,15
+08-04-2026,WH1,SKU-200400,Apex Bottle Lid Replacement - 18oz / White,Bottles,,1,26,15
+2026-04-08T06:00:00,WH2,sku200401,Apex Replacement Lid - Stone,Accessories,103,,124,12
+Apr 08 2026,WH3, SKU-200402 ,Terra Stainless Bottle - 18oz / Navy,Bottles,,9,,18
+08-04-2026,WH1,sku-200403,Apex Insulated Bottle - 24oz,Bottles,28,6,0,12
+Apr 08 2026,WH3,SKU-200404,Northwind Water Pitcher - Black,Home,122,14,43,15
+2026-04-08T06:00:00,WH1,sku-200405,,Accessories,95,9,0,8
+2026-04-08T06:00:00,WH1,SKU-200406,,Electronics,111,4,6,24
+2026/04/08 06:00,WH3,SKU-200407,Orbit Travel Pouch,Accessories,132,20,16,10
+Apr 08 2026,WH3, SKU-200408 ,Lumen Power Bank - 30W,Electronics,52,20,29,12
+2026-04-08T06:00:00,WH1,sku200409,Pulse Foam Roller,Fitness,143,9,0,15
+2026-04-08T06:00:00,WH3,SKU200410,Lumen USB-C Fast Charger - 100W / Graphite,Electronics,74,9,317,18
+2026-04-08T06:00:00,WH1,SKU200411,Lumen Travel Mug,Home,35,17,0,15
+2026-04-08T06:00:00,WH3,sku200412,Boreal Performance Tee - Medium,Apparel,25,17,0,15
+2026-04-08T06:00:00,WH2,SKU-200413,,Accessories,105,19,0,10
+08-04-2026,WH2, SKU-200414 ,Terra Stainless Bottle - 18oz / Black,Bottles,38,2,39,15
+2026-04-08T06:00:00,WH3,SKU-200415,Lumen Lunch Bag - Forest,Home,106,5,12,10
+04/08/26,WH3,SKU-200416,,Fitness,118,18,50,15
+2026-04-08T06:00:00,WH3,SKU_200417,VoltEdge Power Bank - 100W,Electronics,13,13,,15
+Apr 08 2026,WH2,SKU200418,Lumen Travel Mug - Forest,Home,40,,0,8
+Apr 08 2026,WH2,SKU-200419,Northwind Desk Organizer - White,Home,65,18,,10
+2026/04/08 06:00,WH1,SKU200420,Nimbus Travel Pouch,Accessories,41,8,0,15
+2026-04-08T06:00:00,WH1,SKU-200421,Apex Bottle Lid Replacement - 24oz / Graphite,Bottles,47,0,0,18
+Apr 08 2026,WH1,SKU200422,Northwind Desk Organizer - Stone,Home,12,18,,
+2026-04-08T06:00:00,WH1,sku-200423,,Fitness,7,,7,15
+2026-04-08T06:00:00,WH2,sku-200424,,Bottles,204,7,0,18
+2026-04-08T06:00:00,WH1,SKU-200425,Boreal Hoodie - Large / Forest / 2 Pack,Apparel,138,10,0,12
+08-04-2026,WH1,SKU_200426,Pulse Yoga Mat - White,Fitness,25,5,90,10
+Apr 08 2026,WH2,SKU_200427,Terra Bottle Lid Replacement - 18oz / Stone,Bottles,170,15,0,12
+04/08/26,WH1,SKU200428,Apex Yoga Mat - Navy,Fitness,283,8,0,20
+2026-04-08T06:00:00,WH2,SKU-200429,Terra Desk Organizer - Sand,Home,8,0,0,12
+2026-04-08T06:00:00,WH3,SKU-200430,Terra Stainless Bottle - 40oz / Navy,Bottles,101,2,,12
+Apr 08 2026,WH1,sku200431,Lumen Lunch Bag - White,Home,4,11,66,8
+2026-04-08T06:00:00,WH3,SKU200432,Terra Travel Mug - Forest,Home,46,5,0,8
+2026-04-08T06:00:00,WH2,SKU-200433,Apex Bottle Lid Replacement - 40oz,Bottles,62,19,10,18
+2026-04-08T06:00:00,WH3,SKU-200434,Apex Kettlebell - Coral,Fitness,68,21,0,15
+04/08/26,WH3,SKU200435,Terra Kids Bottle - 18oz,Bottles,135,11,20,12
+2026-04-08T06:00:00,WH2,SKU-200436,Terra Water Pitcher - Forest,Home,156,15,0,
+2026-04-08T06:00:00,WH3,SKU200437,Summit Trail Cap - Medium / White,Apparel,121,0,,15
+Apr 08 2026,WH1,SKU200438,Summit Jump Rope,Fitness,2,6,75,20
+Apr 08 2026,WH1, SKU-200439 ,Pulse Foam Roller,Fitness,78,11,0,10
+04/08/26,WH3,SKU200440,Ion USB-C Fast Charger - 45W / Stone,Electronics,56,10,0,18
+2026-04-08T06:00:00,WH1,SKU200441,Apex Kettlebell - Coral,Fitness,64,25,16,20
+2026-04-08T06:00:00,WH3,SKU-200442,Terra Bottle Lid Replacement - 40oz / Graphite,Bottles,72,14,0,24
+08-04-2026,WH1,SKU200443,Lumen Lunch Bag - White,Home,72,15,104,10
+2026-04-08T06:00:00,WH3,sku200444,Terra Travel Mug - Navy,Home,147,10,83,
+04/08/26,WH3,SKU_200445,Summit Performance Tee - Medium / Graphite,Apparel,91,2,0,12
+2026-04-08T06:00:00,WH2,SKU200446,Apex Carabiner Clip - Graphite,Accessories,68,0,75,8
+2026-04-08T06:00:00,WH1,SKU_200447,Apex Resistance Bands - Forest,Fitness,50,14,0,20
+2026-04-08T06:00:00,WH2,sku200448,Orbit Accessory Kit - Forest,Accessories,124,7,,12
+2026-04-08T06:00:00,WH3,sku-200449,,Apparel,57,7,0,18
+2026-04-08T06:00:00,WH3, SKU-200450 ,Nimbus Replacement Lid - 1 Pack,Accessories,120,13,79,8
+2026-04-08T06:00:00,WH2,SKU-200451,Apex Jump Rope - Forest,Fitness,315,4,0,
+04/08/26,WH1,sku200452,Lumen Travel Mug - Black,Home,50,26,0,8
+08-04-2026,WH3,sku200453,Boreal Performance Tee - Large / Navy,Apparel,25,,92,10
+Apr 08 2026,WH2,sku-200454,Northwind Lunch Bag - White,Home,61,8,0,8
+04/08/26,WH1,SKU_200455,Ion USB-C Fast Charger - 30W,Electronics,56,8,50,15
+2026/04/08 06:00,WH3,SKU200456,Terra Travel Mug - Black,Home,80,3,0,8
+2026-04-08T06:00:00,WH2,SKU200457,Apex Travel Pouch - Sand,Accessories,87,22,74,8
+2026-04-08T06:00:00,WH1,SKU-200458,Nimbus Hoodie - Large / White / 5 Pack,Apparel,106,9,30,18
+2026-04-08T06:00:00,WH2,sku-200459,Terra Stainless Bottle - 18oz / Coral,Bottles,143,,0,24
+2026/04/08 06:00,WH1,SKU200460,Apex Bottle Lid Replacement - 18oz / Sand,Bottles,87,16,0,24
+2026-04-08T06:00:00,WH1,sku200461,Nimbus Beanie - Large / 5 Pack,Apparel,80,6,7,12
+2026-04-08T06:00:00,WH3,SKU_200462,Summit Jump Rope - Stone,Fitness,62,4,51,10
+Apr 08 2026,WH3,SKU200463,Orbit Cable Kit - 100W / Forest,Electronics,60,24,,15
+Apr 08 2026,WH1,SKU-200464,Northwind Water Pitcher - Sand,Home,101,0,0,10
+2026-04-08T06:00:00,WH3,SKU200465,Orbit Phone Stand - 45W / Black,Electronics,54,18,,24
+2026/04/08 06:00,WH3,sku-200466,Summit Jump Rope - Graphite,Fitness,32,10,0,15
+2026-04-08T06:00:00,WH3,SKU200467,Terra Kids Bottle - 40oz,Bottles,90,5,50,24
+2026-04-08T06:00:00,WH3,SKU-200468,VoltEdge Desk Lamp - 100W / Sand,Electronics,42,,0,24
+2026/04/08 06:00,WH3,SKU200469,Terra Desk Organizer - Black,Home,57,6,98,8
+2026-04-08T06:00:00,WH2, SKU-200470 ,Apex Yoga Mat - Navy,Fitness,24,23,11,12
+2026-04-08T06:00:00,WH2,sku200471,Boreal Running Socks - Small / Navy,Apparel,199,3,14,18
+2026-04-08T06:00:00,WH1,SKU-200472,Lumen Storage Bin - Sand,Home,49,1,,15
+04/08/26,WH1,sku-200473,Orbit Accessory Kit - Sand / 5 Pack,Accessories,,11,0,10
+08-04-2026,WH3,SKU200474,Apex Insulated Bottle - 40oz,Bottles,165,11,14,15
+2026-04-08T06:00:00,WH1, SKU-200475 ,Orbit Accessory Kit - Graphite,Accessories,69,,0,8
+2026-04-08T06:00:00,WH1,sku200476,Northwind Travel Mug - White,Home,44,18,13,8
+2026-04-08T06:00:00,WH1,SKU200477,Nimbus Replacement Lid - Forest,Accessories,69,1,33,10
+2026-04-08T06:00:00,WH3,SKU200478,Lumen Travel Mug - Black,Home,160,0,0,15
+2026-04-08T06:00:00,WH2, SKU-200479 ,,Home,86,4,32,8
+2026/04/08 06:00,WH1,sku200480,Terra Beanie - Large / 3 Pack,Apparel,72,19,0,15
+2026-04-08T06:00:00,WH1,sku-200481,Terra Insulated Bottle - 18oz,Bottles,25,13,0,15
+2026-04-08T06:00:00,WH2, SKU-200482 ,Orbit Desk Lamp - 30W,Electronics,15,12,47,12
+04/08/26,WH2,SKU200483,Terra Desk Organizer - Stone,Home,68,4,0,12
+2026-04-08T06:00:00,WH3,SKU-200484,Nimbus Carabiner Clip - 3 Pack,Accessories,,5,24,
+04/08/26,WH3,SKU200485,Nimbus Travel Pouch - 5 Pack,Accessories,124,12,60,10
+2026-04-08T06:00:00,WH2,SKU-200486,Summit Hoodie - Large / Forest / 2 Pack,Apparel,,0,6,15
+2026-04-08T06:00:00,WH3,sku-200487,Nimbus Replacement Lid - Navy,Accessories,44,0,10,12
+2026-04-08T06:00:00,WH1, SKU-200488 ,Pulse Foam Roller,Fitness,3,16,0,15
+2026-04-08T06:00:00,WH3,SKU-200489,Terra Insulated Bottle - 24oz / Forest,Bottles,113,8,40,15
+2026-04-08T06:00:00,WH1,SKU-200490,Northwind Travel Mug - Black,Home,85,11,73,12
+2026/04/08 06:00,WH1,SKU200491,Lumen USB-C Fast Charger - 100W / Black,Electronics,94,15,58,15
+04/08/26,WH1,SKU-200492,Nimbus Running Socks - Medium / Graphite,Apparel,4,,0,18
+04/08/26,WH2, SKU-200493 ,VoltEdge Cable Kit - 100W,Electronics,114,7,30,15
+2026-04-08T06:00:00,WH3,sku200494,Apex Yoga Mat - Coral,Fitness,70,12,60,20
+2026-04-08T06:00:00,WH2,SKU_200495,Terra Travel Mug,Home,6,14,0,10
+2026-04-08T06:00:00,WH2,SKU200496,Nimbus Accessory Kit - Sand,Accessories,272,15,48,12
+04/08/26,WH3,SKU200497,Apex Bottle Lid Replacement - 24oz / Forest,Bottles,0,4,0,15
+2026-04-08T06:00:00,WH1,sku-200498,Boreal Beanie - Large / Black / 3 Pack,Apparel,163,,17,10
+04/08/26,WH3,SKU200499,Lumen Storage Bin - Navy,Home,52,17,0,10
+2026/04/08 06:00,WH2,sku200500,,Apparel,34,14,40,18
+2026-04-08T06:00:00,WH3,SKU_200501,Terra Hoodie - Small / 2 Pack,Apparel,53,11,,15
+2026-04-08T06:00:00,WH2,sku-200502,Apex Yoga Mat - Navy,Fitness,103,8,129,
+Apr 08 2026,WH2,SKU_200503,Nimbus Carabiner Clip - Stone,Accessories,62,20,0,8
+2026-04-08T06:00:00,WH1,SKU200504,Lumen Lunch Bag,Home,48,13,,
+2026-04-08T06:00:00,WH2,SKU200505,Lumen Cable Kit - 30W / Forest,Electronics,11,20,19,24
+2026-04-08T06:00:00,WH3, SKU-200506 ,,Fitness,81,23,75,20
+08-04-2026,WH3,SKU200507,Lumen Storage Bin - Stone,Home,60,6,0,8
+2026-04-08T06:00:00,WH2,sku-200508,Terra Kids Bottle - 24oz / Black,Bottles,25,16,0,
+2026-04-08T06:00:00,WH1,sku200509,VoltEdge Cable Kit - 20W,Electronics,34,14,14,24
+Apr 08 2026,WH3,sku-200510,Apex Jump Rope - Stone,Fitness,95,6,0,10
+2026/04/08 06:00,WH2,sku-200511,Terra Storage Bin,Home,19,4,0,12
+2026-04-08T06:00:00,WH1,SKU_200512,Pulse Kettlebell,Fitness,175,1,70,20
+2026/04/08 06:00,WH2,sku-200513,Orbit Travel Pouch - 1 Pack,Accessories,23,2,14,12
+2026/04/08 06:00,WH3,sku-200514,VoltEdge Phone Stand - 45W / Navy,Electronics,98,26,0,24
+08-04-2026,WH2,SKU200515,Lumen Power Bank - 45W / Graphite,Electronics,20,3,0,12
+08-04-2026,WH1,SKU_200516,Pulse Kettlebell - Graphite,Fitness,48,0,0,12
+2026-04-08T06:00:00,WH1,SKU200517,Pulse Yoga Mat - Coral,Fitness,48,0,81,20
+2026-04-08T06:00:00,WH2,SKU200518,Orbit Cable Kit - 65W / Navy,Electronics,,5,14,
+08-04-2026,WH1,SKU200519,Apex Jump Rope - Navy,Fitness,30,11,71,15
+2026/04/08 06:00,WH1, SKU-200520 ,Apex Carabiner Clip - Coral / 1 Pack,Accessories,132,0,19,
+2026-04-08T06:00:00,WH2,SKU-200521,Terra Storage Bin - Graphite,Home,334,6,11,8
+2026-04-08T06:00:00,WH2, SKU-200522 ,Ion Power Bank - 100W / Forest,Electronics,81,19,0,12
+2026-04-08T06:00:00,WH1, SKU-200523 ,Ion Power Bank - 65W,Electronics,49,16,0,12
+2026-04-08T06:00:00,WH3, SKU-200524 ,VoltEdge USB-C Fast Charger - 30W,Electronics,38,14,12,12
+2026-04-08T06:00:00,WH1,SKU-200525,Summit Hoodie - Small / Graphite,Apparel,64,11,78,12
+2026-04-08T06:00:00,WH3,SKU200526,Lumen Travel Mug - Stone,Home,7,14,,10
+2026-04-08T06:00:00,WH3, SKU-200527 ,,Home,86,19,0,12
+2026/04/08 06:00,WH2,sku-200528,Apex Stainless Bottle - 32oz / Forest,Bottles,128,3,7,24
+2026-04-08T06:00:00,WH3,SKU-200529,Terra Kids Bottle - 40oz,Bottles,42,3,30,18
+2026-04-08T06:00:00,WH3,SKU-200530,Terra Hoodie - Large / 2 Pack,Apparel,114,10,0,18
+04/08/26,WH2,sku-200531,Summit Running Socks - Small,Apparel,42,14,0,15
+2026-04-08T06:00:00,WH2,sku-200532,Terra Kids Bottle - 24oz / Coral,Bottles,42,20,63,15
+2026/04/08 06:00,WH1,sku200533,,Fitness,76,0,97,12
+2026-04-08T06:00:00,WH1,SKU-200534,,Bottles,73,8,0,18
+04/08/26,WH2,SKU200535,Terra Bottle Lid Replacement - 24oz / Sand,Bottles,48,,10,15
+2026-04-08T06:00:00,WH2,SKU200536,Apex Stainless Bottle - 40oz,Bottles,87,11,0,24
+08-04-2026,WH1, SKU-200537 ,Lumen Travel Mug - White,Home,216,20,0,
+Apr 08 2026,WH1,SKU200538,Nimbus Replacement Lid - Coral,Accessories,34,22,50,10
+2026-04-08T06:00:00,WH1,SKU-200539,Summit Running Socks - Small / Black,Apparel,38,2,34,12
+Apr 08 2026,WH2,sku-200540,Lumen USB-C Fast Charger - 20W,Electronics,98,7,40,24
+2026-04-08T06:00:00,WH3,SKU_200541,Summit Hoodie - Small,Apparel,105,,0,10
+Apr 08 2026,WH3,sku-200542,Orbit Power Bank - 20W,Electronics,147,0,0,12
+2026-04-08T06:00:00,WH2,SKU-200543,Pulse Kettlebell,Fitness,20,13,,20
+2026/04/08 06:00,WH1,SKU-200544,Apex Yoga Mat,Fitness,43,12,0,12
+2026-04-08T06:00:00,WH2,SKU-200545,Orbit Desk Lamp - 100W,Electronics,0,0,0,18
+2026-04-08T06:00:00,WH3,SKU_200546,Apex Foam Roller - Graphite,Fitness,45,4,46,15
+2026-04-08T06:00:00,WH3,SKU200547,Lumen Power Bank - 45W,Electronics,3,14,9,15
+2026-04-08T06:00:00,WH3,sku200548,Ion Phone Stand - 45W / Stone,Electronics,44,17,0,
+2026-04-08T06:00:00,WH1,SKU200549,VoltEdge USB-C Fast Charger - 20W / White,Electronics,75,8,0,12
+2026-04-08T06:00:00,WH1,SKU_200550,,Fitness,200,0,20,20
+2026-04-08T06:00:00,WH1,SKU200551,Nimbus Accessory Kit,Accessories,41,3,53,15
+2026-04-08T06:00:00,WH2,SKU200552,Apex Kettlebell,Fitness,107,10,,10
+04/08/26,WH1, SKU-200553 ,Ion Desk Lamp - 30W / Stone,Electronics,65,5,11,15
+2026-04-08T06:00:00,WH2,sku-200554,Ion USB-C Fast Charger - 30W / Coral,Electronics,149,9,133,18
+2026-04-08T06:00:00,WH1,SKU-200555,Lumen Water Pitcher - White,Home,,,65,
+2026-04-08T06:00:00,WH2,SKU_200556,Summit Jump Rope - Navy,Fitness,3,14,19,20
+2026-04-08T06:00:00,WH2,SKU-200557,Apex Insulated Bottle - 24oz,Bottles,33,17,0,12
+2026-04-08T06:00:00,WH3,SKU-200558,Orbit Travel Pouch - Coral,Accessories,115,9,46,12
+04/08/26,WH2,SKU-200559,Pulse Kettlebell - Graphite,Fitness,128,0,40,15
+2026-04-08T06:00:00,WH3,SKU-200560,Nimbus Beanie - Medium,Apparel,36,6,,12
+04/08/26,WH1,sku-200561,Apex Carabiner Clip - Forest / 3 Pack,Accessories,22,20,56,15
+08-04-2026,WH3, SKU-200562 ,Apex Jump Rope - Navy,Fitness,157,7,22,10
+2026-04-08T06:00:00,WH3,SKU-200563,Apex Replacement Lid,Accessories,54,8,91,12
+2026-04-08T06:00:00,WH3,sku200564,Nimbus Replacement Lid - Forest,Accessories,87,9,0,10
+2026-04-08T06:00:00,WH2,SKU-200565,Boreal Running Socks - Medium / 3 Pack,Apparel,37,0,0,10
+2026-04-08T06:00:00,WH2,sku-200566,Apex Kids Bottle - 40oz / Graphite,Bottles,51,15,10,24
+2026-04-08T06:00:00,WH2,SKU_200567,Orbit Accessory Kit - Sand,Accessories,16,10,8,10
+Apr 08 2026,WH1,SKU_200568,Pulse Resistance Bands - Stone,Fitness,96,1,13,10
+2026-04-08T06:00:00,WH2,SKU-200569,Terra Water Pitcher - Forest,Home,29,4,27,8
+04/08/26,WH2,SKU200570,Nimbus Beanie - Medium / 3 Pack,Apparel,39,5,0,15
+2026-04-08T06:00:00,WH2,SKU_200571,,Electronics,71,3,0,15
+2026/04/08 06:00,WH2,SKU-200572,,Bottles,75,0,14,24
+2026-04-08T06:00:00,WH3,SKU-200573,Orbit Replacement Lid - 2 Pack,Accessories,45,3,34,15
+2026-04-08T06:00:00,WH2,sku-200574,Summit Jump Rope - Navy,Fitness,35,11,24,15
+04/08/26,WH2, SKU-200575 ,Orbit Carabiner Clip - 5 Pack,Accessories,203,14,30,10
+2026/04/08 06:00,WH2,sku200576,Lumen Travel Mug - White,Home,107,8,0,15
+2026-04-08T06:00:00,WH2,SKU-200577,Boreal Running Socks - Small / White / 3 Pack,Apparel,24,7,,15
+04/08/26,WH3,SKU-200578,Apex Replacement Lid - Black,Accessories,50,8,120,8
+Apr 08 2026,WH3,sku-200579,,Electronics,63,8,128,15
+2026-04-08T06:00:00,WH1,SKU_200580,VoltEdge Cable Kit - 100W,Electronics,116,10,0,15
+2026-04-08T06:00:00,WH3,SKU200581,Pulse Yoga Mat,Fitness,,7,18,20
+2026-04-08T06:00:00,WH3, SKU-200582 ,Ion Power Bank - 45W,Electronics,12,,,15
+2026/04/08 06:00,WH2,SKU-200583,Terra Kids Bottle - 40oz,Bottles,14,17,11,24
+Apr 08 2026,WH1,SKU-200584,Lumen Power Bank - 45W / Graphite,Electronics,129,0,87,18
+2026-04-08T06:00:00,WH3, SKU-200585 ,Nimbus Running Socks - Small / White,Apparel,64,,0,12
+2026-04-08T06:00:00,WH3, SKU-200586 ,Summit Kettlebell - Navy,Fitness,177,15,96,10
+2026-04-08T06:00:00,WH1,SKU200587,Nimbus Travel Pouch - Forest,Accessories,67,13,0,12
+2026-04-08T06:00:00,WH3,SKU-200588,,Home,101,9,29,15
+2026/04/08 06:00,WH1,SKU_200589,Terra Kids Bottle - 32oz / Forest,Bottles,0,12,25,12
+04/08/26,WH1,SKU-200590,Terra Running Socks - Large / Graphite / 2 Pack,Apparel,59,21,,10
+2026-04-08T06:00:00,WH3, SKU-200591 ,Lumen Lunch Bag - White,Home,48,10,15,15
+08-04-2026,WH1,SKU200592,Orbit Power Bank - 30W / Graphite,Electronics,107,6,9,12
+2026-04-08T06:00:00,WH2,SKU_200593,Apex Carabiner Clip,Accessories,53,0,41,12
+2026-04-08T06:00:00,WH3,SKU_200594,,Apparel,115,16,0,18
+2026-04-08T06:00:00,WH3,sku-200595,Terra Storage Bin - Black,Home,71,21,34,8
+04/08/26,WH2,SKU-200596,,Electronics,85,25,28,12
+2026-04-08T06:00:00,WH2,SKU200597,Pulse Resistance Bands - Coral,Fitness,59,,,15
+Apr 08 2026,WH2,SKU200598,Northwind Storage Bin - Black,Home,0,22,0,12
+08-04-2026,WH1,SKU200599,Apex Foam Roller - Graphite,Fitness,26,29,69,20
+2026-04-08T06:00:00,WH3,SKU-200600,Terra Performance Tee - Large / Stone / 2 Pack,Apparel,79,1,15,15
+08-04-2026,WH3,sku200601,Terra Storage Bin,Home,76,1,0,12
+2026-04-08T06:00:00,WH1,sku200602,Pulse Kettlebell - Sand,Fitness,70,1,87,10
+2026-04-08T06:00:00,WH3,SKU-200603,Terra Trail Cap - Large / 1 Pack,Apparel,72,3,39,12
+04/08/26,WH3,SKU_200604,Terra Running Socks - Medium / Navy,Apparel,81,0,34,12
+04/08/26,WH3,SKU200605,Apex Yoga Mat,Fitness,2,0,0,20
+2026/04/08 06:00,WH2, SKU-200606 ,Nimbus Beanie - Medium / Graphite / 2 Pack,Apparel,56,2,18,12
+2026-04-08T06:00:00,WH2, SKU-200607 ,Northwind Water Pitcher - Graphite,Home,72,0,27,8
+2026-04-08T06:00:00,WH1,SKU_200608,Nimbus Accessory Kit,Accessories,125,20,11,12
+2026-04-08T06:00:00,WH2,sku-200609,Orbit Phone Stand - 20W / Sand,Electronics,26,29,0,18
+2026-04-08T06:00:00,WH1,SKU-200610,Terra Stainless Bottle - 18oz / Graphite,Bottles,86,15,38,24
+2026-04-08T06:00:00,WH2,sku-200611,Ion USB-C Fast Charger - 65W,Electronics,46,2,8,18
+2026-04-08T06:00:00,WH3,SKU_200612,Terra Stainless Bottle - 24oz / Navy,Bottles,155,11,17,24
+2026-04-08T06:00:00,WH2,sku200613,Nimbus Replacement Lid - Stone,Accessories,6,,0,12
+08-04-2026,WH2,SKU200614,Lumen Phone Stand - 30W,Electronics,106,12,70,15
+2026/04/08 06:00,WH2, SKU-200615 ,Apex Resistance Bands - Forest,Fitness,0,5,10,12
+2026-04-08T06:00:00,WH2,SKU-200616,Ion Phone Stand - 100W / Graphite,Electronics,16,28,23,18
+2026-04-08T06:00:00,WH2,SKU-200617,Pulse Kettlebell,Fitness,49,,0,15
+2026-04-08T06:00:00,WH1,sku200618,Orbit Travel Pouch - Coral,Accessories,128,15,0,10
+Apr 08 2026,WH3,SKU-200619,Nimbus Travel Pouch - Graphite,Accessories,0,0,100,15
+2026-04-08T06:00:00,WH2,SKU-200620,Lumen Water Pitcher,Home,51,19,17,8
+2026/04/08 06:00,WH3,SKU-200621,Lumen Lunch Bag - Forest,Home,94,20,43,15
+2026-04-08T06:00:00,WH2,sku200622,Nimbus Accessory Kit,Accessories,139,16,78,10
+2026/04/08 06:00,WH2,SKU_200623,Apex Replacement Lid,Accessories,106,2,0,12
+2026-04-08T06:00:00,WH3, SKU-200624 ,Apex Accessory Kit - 5 Pack,Accessories,14,7,,10
+04/08/26,WH3,SKU-200625,Terra Bottle Lid Replacement - 18oz / Stone,Bottles,39,,32,12
+04/08/26,WH3,SKU_200626,Terra Bottle Lid Replacement - 24oz,Bottles,48,6,,24
+2026-04-08T06:00:00,WH1,SKU200627,Orbit Travel Pouch,Accessories,2,15,0,12
+2026-04-08T06:00:00,WH2, SKU-200628 ,Terra Kids Bottle - 18oz / Sand,Bottles,149,15,,
+2026-04-08T06:00:00,WH2,sku200629,Terra Kids Bottle - 40oz,Bottles,56,13,,12
+2026/04/08 06:00,WH1, SKU-200630 ,Apex Jump Rope - Sand,Fitness,154,15,0,20
+2026-04-08T06:00:00,WH1,SKU_200631,Nimbus Trail Cap - Medium / Navy,Apparel,44,,43,15
+04/08/26,WH2,SKU200632,Boreal Beanie - Large / Black / 3 Pack,Apparel,62,8,57,15
+2026-04-08T06:00:00,WH2,sku-200633,Lumen Water Pitcher - Forest,Home,40,18,11,10
+08-04-2026,WH3,SKU-200634,Lumen Desk Organizer - Forest,Home,19,10,66,10
+2026-04-08T06:00:00,WH1,sku-200635,,Home,72,9,0,10
+2026/04/08 06:00,WH2, SKU-200636 ,Northwind Lunch Bag - Stone,Home,76,0,,12
+2026-04-08T06:00:00,WH2,SKU_200637,Apex Carabiner Clip - Navy,Accessories,100,12,32,8
+2026/04/08 06:00,WH3,SKU_200638,Apex Kids Bottle - 32oz,Bottles,116,12,0,15
+2026-04-08T06:00:00,WH2, SKU-200639 ,Pulse Jump Rope - Forest,Fitness,98,18,114,10
+04/08/26,WH3,SKU-200640,Orbit Desk Lamp - 100W / Graphite,Electronics,130,3,26,24
+2026-04-08T06:00:00,WH1, SKU-200641 ,Pulse Kettlebell,Fitness,59,6,6,10
+2026-04-08T06:00:00,WH3,SKU200642,VoltEdge USB-C Fast Charger - 30W / Forest,Electronics,20,20,18,15
+2026-04-08T06:00:00,WH1,SKU-200643,,Bottles,103,17,0,18
+2026-04-08T06:00:00,WH3,SKU-200644,,Accessories,208,29,0,8
+2026-04-08T06:00:00,WH2,sku200645,Northwind Storage Bin,Home,32,12,,8
+04/08/26,WH1,SKU200646,Terra Running Socks - Large / White / 5 Pack,Apparel,81,2,0,15
+Apr 08 2026,WH3,SKU_200647,Terra Travel Mug - Black,Home,175,15,12,15
+Apr 08 2026,WH1,SKU200648,VoltEdge Cable Kit - 65W / Stone,Electronics,293,3,,15
+2026-04-08T06:00:00,WH2,sku200649,Nimbus Performance Tee - Medium / Black,Apparel,7,20,24,10
+04/08/26,WH3,sku200650,Apex Accessory Kit - Forest,Accessories,111,11,0,8
+2026-04-08T06:00:00,WH2,SKU_200651,Terra Lunch Bag - White,Home,164,12,0,10
+04/08/26,WH3, SKU-200652 ,,Bottles,24,2,38,24
+08-04-2026,WH1,SKU_200653,Terra Stainless Bottle - 24oz,Bottles,93,0,0,12
+04/08/26,WH2,SKU-200654,Lumen Travel Mug,Home,99,6,0,15
+04/08/26,WH2,SKU-200655,Northwind Storage Bin,Home,57,17,13,12
+2026-04-08T06:00:00,WH3,sku-200656,Orbit Desk Lamp - 45W / Black,Electronics,102,12,0,15
+2026-04-08T06:00:00,WH3,SKU-200657,Terra Trail Cap - Medium / Coral / 3 Pack,Apparel,177,6,0,12
+2026-04-08T06:00:00,WH3,SKU200658,,Bottles,162,14,0,18
+04/08/26,WH2, SKU-200659 ,,Home,145,1,0,12
+2026-04-08T06:00:00,WH2,sku-200660,Nimbus Beanie - Large,Apparel,151,14,0,12
+2026-04-08T06:00:00,WH3,sku200661,Orbit Carabiner Clip - Graphite / 1 Pack,Accessories,112,27,134,15
+2026-04-08T06:00:00,WH2,SKU200662,Orbit Replacement Lid - Coral,Accessories,70,2,13,
+2026-04-08T06:00:00,WH2,SKU-200663,Pulse Kettlebell - Stone,Fitness,104,18,13,20
+2026-04-08T06:00:00,WH1,sku-200664,,Fitness,95,5,0,15
+Apr 08 2026,WH3,sku-200665,Terra Bottle Lid Replacement - 40oz / Sand,Bottles,55,26,0,18
+2026/04/08 06:00,WH3,SKU_200666,Orbit Cable Kit - 20W / White,Electronics,147,10,0,15
+08-04-2026,WH3,SKU200667,Terra Insulated Bottle - 18oz,Bottles,158,16,26,18
+2026/04/08 06:00,WH1,SKU_200668,Apex Bottle Lid Replacement - 24oz,Bottles,194,16,11,15
+Apr 08 2026,WH1, SKU-200669 ,Nimbus Travel Pouch,Accessories,127,,24,8
+2026-04-08T06:00:00,WH1,SKU_200670,Boreal Beanie - Large / White / 1 Pack,Apparel,69,23,,10
+2026-04-08T06:00:00,WH2,SKU_200671,VoltEdge Phone Stand - 45W,Electronics,134,8,2,15
+2026/04/08 06:00,WH1,SKU_200672,Northwind Water Pitcher - Black,Home,17,11,,15
+04/08/26,WH1,SKU_200673,Apex Replacement Lid - Stone / 2 Pack,Accessories,70,2,45,10
+04/08/26,WH1,SKU200674,Terra Insulated Bottle - 32oz,Bottles,186,15,0,24
+2026/04/08 06:00,WH2,SKU-200675,Apex Resistance Bands - Sand,Fitness,67,13,0,10
+2026-04-08T06:00:00,WH1,SKU200676,Lumen Desk Organizer - Forest,Home,126,13,0,15
+2026/04/08 06:00,WH3,SKU200677,,Apparel,107,21,5,18
+2026/04/08 06:00,WH1,sku-200678,Orbit Replacement Lid - Graphite / 2 Pack,Accessories,10,3,,15
+2026-04-08T06:00:00,WH3,SKU_200679,Nimbus Replacement Lid - Graphite / 5 Pack,Accessories,94,13,213,12
+2026-04-08T06:00:00,WH2,SKU200680,Orbit Cable Kit - 45W,Electronics,60,0,0,18
+2026/04/08 06:00,WH3, SKU-200681 ,Apex Insulated Bottle - 24oz / Sand,Bottles,256,23,16,15
+2026-04-08T06:00:00,WH1,sku-200682,Terra Stainless Bottle - 18oz,Bottles,181,8,17,12
+Apr 08 2026,WH2,sku-200683,Pulse Resistance Bands,Fitness,12,0,12,15
+04/08/26,WH2,SKU200684,,Electronics,64,9,0,18
+2026-04-08T06:00:00,WH3,SKU_200685,Apex Kettlebell - Forest,Fitness,134,23,0,12
+2026-04-08T06:00:00,WH2,SKU200686,VoltEdge USB-C Fast Charger - 100W / Navy,Electronics,44,9,11,15
+Apr 08 2026,WH1,SKU-200687,Terra Bottle Lid Replacement - 18oz / White,Bottles,66,0,38,12
+2026-04-08T06:00:00,WH1,SKU_200688,Northwind Storage Bin - Graphite,Home,87,15,29,12
+04/08/26,WH1,SKU-200689,Lumen Phone Stand - 45W / White,Electronics,105,16,0,15
+2026/04/08 06:00,WH2,SKU-200690,Pulse Foam Roller - Forest,Fitness,155,,44,10
+2026-04-08T06:00:00,WH2,SKU200691,Ion Phone Stand - 20W / Forest,Electronics,148,0,72,
+2026-04-08T06:00:00,WH1,SKU_200692,Apex Kids Bottle - 40oz / Black,Bottles,10,18,0,15
+2026-04-08T06:00:00,WH2, SKU-200693 ,Terra Kids Bottle - 24oz / Sand,Bottles,110,10,58,18
+08-04-2026,WH2, SKU-200694 ,Boreal Trail Cap - Large / White / 1 Pack,Apparel,0,16,29,15
+2026-04-08T06:00:00,WH1,SKU-200695,Northwind Travel Mug - Sand,Home,122,9,97,15
+2026/04/08 06:00,WH2,SKU200696,Orbit Phone Stand - 45W,Electronics,111,,0,15
+2026-04-08T06:00:00,WH2,SKU200697,Terra Travel Mug - Forest,Home,140,15,18,15
+2026-04-08T06:00:00,WH3,SKU_200698,Apex Stainless Bottle - 24oz / Black,Bottles,,15,21,18
+2026-04-08T06:00:00,WH3, SKU-200699 ,Nimbus Trail Cap - Medium / 2 Pack,Apparel,41,11,9,18
+2026/04/08 06:00,WH3,sku200700,Summit Yoga Mat,Fitness,64,25,0,20
+2026-04-08T06:00:00,WH3,SKU200701,Northwind Storage Bin - Coral,Home,109,8,34,10
+Apr 08 2026,WH2,SKU-200702,Lumen Lunch Bag,Home,45,9,30,15
+2026-04-08T06:00:00,WH2,SKU-200703,Boreal Beanie - Medium / 2 Pack,Apparel,48,7,33,12
+08-04-2026,WH3,sku-200704,Orbit Replacement Lid,Accessories,81,0,10,12
+2026-04-08T06:00:00,WH2,SKU-200705,Lumen Water Pitcher - Graphite,Home,2,6,0,10
+2026-04-08T06:00:00,WH3,SKU_200706,Ion Phone Stand - 20W,Electronics,89,2,165,24
+2026-04-08T06:00:00,WH3,sku200707,Lumen Desk Organizer - Stone,Home,55,1,18,8
+2026-04-08T06:00:00,WH3,SKU200708,Nimbus Accessory Kit - Forest,Accessories,6,11,0,12
+2026-04-08T06:00:00,WH2, SKU-200709 ,Orbit Carabiner Clip - Forest,Accessories,65,14,50,12
+2026-04-08T06:00:00,WH1,SKU-200710,Apex Stainless Bottle - 32oz,Bottles,13,12,28,24
+2026-04-08T06:00:00,WH3,SKU200711,Boreal Beanie - Large / Sand,Apparel,264,0,0,10
+04/08/26,WH1,sku-200712,Apex Bottle Lid Replacement - 40oz,Bottles,6,23,0,15
+2026-04-08T06:00:00,WH3,sku200713,Orbit Accessory Kit - White / 3 Pack,Accessories,196,4,49,
+2026-04-08T06:00:00,WH2,SKU-200714,Nimbus Accessory Kit - 5 Pack,Accessories,197,20,33,15
+2026-04-08T06:00:00,WH3,SKU200715,Apex Stainless Bottle - 40oz / Forest,Bottles,64,,15,12
+Apr 08 2026,WH3,SKU200716,Lumen Desk Organizer - White,Home,,7,29,12
+2026-04-08T06:00:00,WH3,SKU200717,Summit Foam Roller - Forest,Fitness,29,16,0,12
+2026/04/08 06:00,WH1,sku200718,Pulse Kettlebell - Stone,Fitness,133,,62,15
+2026/04/08 06:00,WH1,sku-200719,Northwind Travel Mug,Home,69,9,17,12
+2026/04/08 06:00,WH1, SKU-200720 ,Orbit USB-C Fast Charger - 65W,Electronics,139,22,0,24
+Apr 08 2026,WH3,sku200721,Summit Hoodie - Medium,Apparel,65,8,0,12
+04/08/26,WH3,sku-200722,Terra Trail Cap - Medium / Graphite,Apparel,22,2,31,15
+2026-04-08T06:00:00,WH3,SKU_200723,Apex Insulated Bottle - 40oz / Black,Bottles,149,0,0,18
+2026/04/08 06:00,WH3,sku-200724,Nimbus Beanie - Medium / Forest,Apparel,143,21,4,15
+2026-04-08T06:00:00,WH1,SKU-200725,Apex Accessory Kit - Forest,Accessories,56,13,22,15
+08-04-2026,WH3,sku-200726,Lumen Cable Kit - 45W,Electronics,64,13,45,15
+2026-04-08T06:00:00,WH1,SKU_200727,Summit Foam Roller,Fitness,17,0,0,10
+2026-04-08T06:00:00,WH1,SKU-200728,Apex Accessory Kit - Black / 1 Pack,Accessories,78,10,0,8
+04/08/26,WH2,SKU200729,Terra Bottle Lid Replacement - 32oz,Bottles,76,5,3,12
+2026-04-08T06:00:00,WH2, SKU-200730 ,Summit Running Socks - Medium / Black,Apparel,72,9,,10
+Apr 08 2026,WH3,SKU_200731,Pulse Resistance Bands - Black,Fitness,282,0,0,15
+08-04-2026,WH3,SKU_200732,Lumen Travel Mug - Forest,Home,9,15,20,12
+Apr 08 2026,WH3,SKU200733,Apex Travel Pouch - 5 Pack,Accessories,312,9,,8
+2026-04-08T06:00:00,WH2, SKU-200734 ,Apex Accessory Kit - Graphite,Accessories,53,6,66,10
+Apr 08 2026,WH2,sku-200735,,Fitness,0,8,,20
+2026-04-08T06:00:00,WH1,SKU200736,Lumen Travel Mug - Navy,Home,188,4,21,8
+2026-04-08T06:00:00,WH1,SKU-200737,Nimbus Beanie - Medium / 3 Pack,Apparel,108,10,52,18
+2026-04-08T06:00:00,WH2,SKU-200738,Lumen Cable Kit - 45W,Electronics,97,4,7,18
+2026-04-08T06:00:00,WH2,SKU200739,Terra Hoodie - Medium / Graphite,Apparel,54,19,32,15
+08-04-2026,WH2,SKU200740,Lumen Desk Organizer - Graphite,Home,11,13,38,10
+2026-04-08T06:00:00,WH1,sku-200741,Terra Desk Organizer - Stone,Home,32,,0,15
+Apr 08 2026,WH1,SKU200742,Terra Insulated Bottle - 32oz / Forest,Bottles,106,5,17,18
+2026-04-08T06:00:00,WH1,SKU_200743,Terra Bottle Lid Replacement - 18oz / Graphite,Bottles,56,10,,24
+2026/04/08 06:00,WH2,SKU_200744,,Accessories,99,11,,12
+08-04-2026,WH1,sku-200745,Ion Power Bank - 100W / Graphite,Electronics,306,19,46,12
+2026-04-08T06:00:00,WH1,SKU200746,Pulse Yoga Mat,Fitness,43,0,67,12
+2026-04-08T06:00:00,WH1,SKU200747,,Electronics,,12,0,18
+2026/04/08 06:00,WH2, SKU-200748 ,Nimbus Replacement Lid,Accessories,131,18,0,12
+2026-04-08T06:00:00,WH3,SKU200749,Orbit Accessory Kit - Graphite / 2 Pack,Accessories,98,9,0,8
+2026-04-08T06:00:00,WH3, SKU-200750 ,Apex Accessory Kit,Accessories,23,9,15,10
+04/08/26,WH3,sku-200751,Boreal Hoodie - Large / Coral / 1 Pack,Apparel,36,22,15,12
+2026-04-08T06:00:00,WH3,SKU-200752,Apex Bottle Lid Replacement - 40oz / Forest,Bottles,67,10,,12
+2026-04-08T06:00:00,WH1, SKU-200753 ,Apex Carabiner Clip - Sand,Accessories,113,,,
+2026/04/08 06:00,WH3,sku-200754,Pulse Foam Roller,Fitness,24,20,0,20
+04/08/26,WH2,SKU_200755,Summit Trail Cap - Medium,Apparel,222,0,0,10
+2026-04-08T06:00:00,WH3,sku-200756,Terra Insulated Bottle - 24oz / Graphite,Bottles,21,5,43,15
+2026/04/08 06:00,WH2,sku200757,Nimbus Replacement Lid - White / 3 Pack,Accessories,51,17,,
+2026-04-08T06:00:00,WH3,SKU200758,Nimbus Performance Tee - Large,Apparel,44,,0,15
+2026-04-08T06:00:00,WH1,SKU_200759,Apex Bottle Lid Replacement - 18oz / Stone,Bottles,73,7,0,24
+04/08/26,WH2,SKU-200760,VoltEdge Phone Stand - 45W / Graphite,Electronics,142,14,163,18
+Apr 08 2026,WH3,SKU-200761,Apex Jump Rope - Sand,Fitness,168,4,52,20
+04/08/26,WH3,SKU-200762,Apex Jump Rope,Fitness,68,13,0,12
+2026-04-08T06:00:00,WH2,SKU-200763,Boreal Running Socks - Large / Graphite / 3 Pack,Apparel,32,14,0,12
+2026-04-08T06:00:00,WH1,SKU-200764,Apex Replacement Lid - Coral / 1 Pack,Accessories,50,20,30,15
+2026-04-08T06:00:00,WH3,sku200765,,Fitness,113,0,29,15
+Apr 08 2026,WH1,SKU200766,Pulse Foam Roller - Coral,Fitness,50,2,36,15
+2026-04-08T06:00:00,WH2,sku200767,Northwind Travel Mug - Graphite,Home,75,,0,15
+2026/04/08 06:00,WH1,SKU-200768,Apex Stainless Bottle - 40oz / Sand,Bottles,3,19,0,15
+04/08/26,WH2,sku-200769,Ion Cable Kit - 30W,Electronics,50,11,41,24
+2026-04-08T06:00:00,WH1,SKU-200770,Apex Travel Pouch - Forest,Accessories,63,26,34,15
+2026-04-08T06:00:00,WH1,sku200771,Ion USB-C Fast Charger - 45W / Black,Electronics,43,8,40,12
+04/08/26,WH3,SKU_200772,Nimbus Travel Pouch - Navy,Accessories,167,0,0,8
+08-04-2026,WH3, SKU-200773 ,Summit Kettlebell - Navy,Fitness,206,3,0,15
+Apr 08 2026,WH3,SKU200774,Orbit Accessory Kit,Accessories,80,15,44,12
+2026-04-08T06:00:00,WH2,SKU-200775,Lumen Desk Organizer - Navy,Home,112,6,0,10
+2026-04-08T06:00:00,WH1,sku-200776,Summit Foam Roller,Fitness,237,11,28,10
+2026-04-08T06:00:00,WH3,sku-200777,Summit Foam Roller,Fitness,43,15,,10
+2026-04-08T06:00:00,WH1, SKU-200778 ,Nimbus Trail Cap - Large / Coral / 3 Pack,Apparel,175,5,0,12
+2026-04-08T06:00:00,WH3,SKU_200779,Apex Carabiner Clip,Accessories,143,5,15,
+2026-04-08T06:00:00,WH2,SKU200780,Terra Bottle Lid Replacement - 24oz,Bottles,269,17,24,18
+2026/04/08 06:00,WH1, SKU-200781 ,Lumen Storage Bin - Sand,Home,87,18,25,12
+2026/04/08 06:00,WH3,SKU_200782,Nimbus Accessory Kit - White,Accessories,53,28,28,12
+2026-04-08T06:00:00,WH3,SKU200783,Orbit Power Bank - 100W,Electronics,141,8,,15
+2026-04-08T06:00:00,WH2,SKU_200784,,Fitness,128,23,29,15
+04/08/26,WH1, SKU-200785 ,Northwind Storage Bin - Sand,Home,57,,,12
+2026-04-08T06:00:00,WH3,sku200786,Summit Yoga Mat - Navy,Fitness,74,8,49,20
+08-04-2026,WH3,SKU_200787,Summit Performance Tee - Large / Stone,Apparel,54,7,,15
+2026-04-08T06:00:00,WH1, SKU-200788 ,Apex Bottle Lid Replacement - 24oz / Sand,Bottles,2,18,0,15
+2026-04-08T06:00:00,WH2,sku-200789,,Accessories,26,2,0,8
+Apr 08 2026,WH3,SKU_200790,Nimbus Performance Tee - Large / Sand,Apparel,133,,0,15
+2026-04-08T06:00:00,WH3,SKU-200791,Nimbus Performance Tee - Large,Apparel,138,1,0,18
+2026-04-08T06:00:00,WH1,SKU200792,Nimbus Replacement Lid - Sand,Accessories,2,8,4,8
+2026/04/08 06:00,WH1,sku200793,VoltEdge USB-C Fast Charger - 65W / Sand,Electronics,149,14,0,
+04/08/26,WH3,sku200794,Apex Accessory Kit - Navy,Accessories,214,0,0,8
+2026-04-08T06:00:00,WH2,SKU-200795,,Home,160,9,,15
+2026-04-08T06:00:00,WH3,SKU-200796,Terra Stainless Bottle - 40oz,Bottles,80,,59,18
+2026/04/08 06:00,WH1,SKU-200797,Ion USB-C Fast Charger - 100W / White,Electronics,317,,0,18
+2026-04-08T06:00:00,WH3,SKU200798,Apex Stainless Bottle - 32oz / Black,Bottles,27,1,21,18
+2026-04-08T06:00:00,WH3,SKU_200799,Apex Stainless Bottle - 24oz,Bottles,80,0,0,15
+2026/04/08 06:00,WH1,SKU-200800,Lumen Lunch Bag,Home,129,1,32,12
+2026-04-08T06:00:00,WH2, SKU-200801 ,Apex Accessory Kit,Accessories,54,16,0,10
+04/08/26,WH3, SKU-200802 ,,Electronics,248,6,0,12
+2026-04-08T06:00:00,WH3,sku200803,Ion Desk Lamp - 45W / Forest,Electronics,59,12,7,24
+2026-04-08T06:00:00,WH2,SKU-200804,Summit Trail Cap - Large,Apparel,167,10,380,15
+08-04-2026,WH1,SKU-200805,Ion USB-C Fast Charger - 20W / Sand,Electronics,11,22,0,24
+04/08/26,WH2,SKU-200806,Terra Bottle Lid Replacement - 40oz,Bottles,126,0,10,15
+2026-04-08T06:00:00,WH1,SKU-200807,Apex Stainless Bottle - 18oz,Bottles,122,14,0,24
+04/08/26,WH2,SKU-200808,Nimbus Replacement Lid - 5 Pack,Accessories,73,0,20,12
+2026-04-08T06:00:00,WH3,sku-200809,Orbit Power Bank - 45W / Navy,Electronics,145,0,0,24
+2026-04-08T06:00:00,WH1,SKU-200810,Summit Kettlebell - Coral,Fitness,56,7,0,12
+2026/04/08 06:00,WH1,SKU_200811,Orbit Cable Kit - 30W,Electronics,56,19,0,24
+2026-04-08T06:00:00,WH1,SKU_200812,Nimbus Accessory Kit,Accessories,111,5,,15
+2026-04-08T06:00:00,WH1, SKU-200813 ,Summit Resistance Bands - Black,Fitness,72,15,28,15
+2026-04-08T06:00:00,WH1,SKU-200814,Pulse Jump Rope,Fitness,233,,12,15
+2026-04-08T06:00:00,WH1,sku-200815,Pulse Resistance Bands,Fitness,32,15,,10
+2026/04/08 06:00,WH3,sku-200816,Orbit USB-C Fast Charger - 20W,Electronics,113,4,0,18
+Apr 08 2026,WH3,SKU_200817,Summit Kettlebell - White,Fitness,93,0,0,15
+2026-04-08T06:00:00,WH1,SKU200818,Lumen Storage Bin - Sand,Home,95,7,0,10
+2026/04/08 06:00,WH3, SKU-200819 ,Northwind Lunch Bag - Sand,Home,107,6,33,8
+04/08/26,WH1,sku200820,Pulse Kettlebell - White,Fitness,87,21,28,20
+2026/04/08 06:00,WH2,sku200821,Summit Trail Cap - Large / Forest,Apparel,279,4,,12
+2026/04/08 06:00,WH1,sku-200822,Terra Hoodie - Small / Sand,Apparel,110,9,0,10
+2026-04-08T06:00:00,WH3,SKU-200823,Apex Stainless Bottle - 18oz,Bottles,110,13,0,12
+2026-04-08T06:00:00,WH3,sku-200824,Pulse Yoga Mat,Fitness,326,17,14,12
+Apr 08 2026,WH3,SKU_200825,Apex Stainless Bottle - 32oz / White,Bottles,65,13,163,12
+2026-04-08T06:00:00,WH3,SKU_200826,Orbit Travel Pouch,Accessories,161,6,12,8
+Apr 08 2026,WH2,SKU200827,,Electronics,54,0,19,18
+2026/04/08 06:00,WH1,SKU-200828,Northwind Lunch Bag,Home,225,6,81,8
+04/08/26,WH1,SKU200829,Terra Desk Organizer,Home,71,7,0,8
+2026-04-08T06:00:00,WH1,sku-200830,VoltEdge Phone Stand - 20W,Electronics,274,18,27,18
+Apr 08 2026,WH1,SKU200831,Apex Kettlebell - Black,Fitness,65,0,38,20
+2026-04-08T06:00:00,WH1,SKU200832,Nimbus Running Socks - Small,Apparel,39,14,0,18
+2026-04-08T06:00:00,WH3,SKU-200833,Apex Kettlebell - Navy,Fitness,58,9,0,15
+Apr 08 2026,WH1,SKU_200834,Lumen Lunch Bag - White,Home,73,7,0,15
+2026-04-08T06:00:00,WH1,SKU-200835,Apex Stainless Bottle - 18oz / Forest,Bottles,85,15,8,
+2026-04-08T06:00:00,WH2,SKU_200836,Terra Hoodie - Large / 3 Pack,Apparel,60,10,13,10
+2026-04-08T06:00:00,WH2,sku200837,Summit Resistance Bands - White,Fitness,39,23,21,12
+2026-04-08T06:00:00,WH3,sku-200838,Boreal Hoodie - Medium / 2 Pack,Apparel,96,0,20,10
+Apr 08 2026,WH2,SKU200839,Summit Hoodie - Small / Stone / 1 Pack,Apparel,45,18,0,12
+08-04-2026,WH3,SKU200840,Ion Cable Kit - 45W / Black,Electronics,59,7,14,12
+2026-04-08T06:00:00,WH2,sku200841,Terra Water Pitcher - Stone,Home,111,8,131,8
+2026-04-08T06:00:00,WH2,sku-200842,Terra Stainless Bottle - 40oz / Stone,Bottles,69,10,0,18
+08-04-2026,WH1,SKU-200843,Boreal Performance Tee - Medium / Sand / 3 Pack,Apparel,45,20,27,10
+2026-04-08T06:00:00,WH1,SKU200844,Terra Storage Bin,Home,100,8,25,8
+2026-04-08T06:00:00,WH1,sku200845,Apex Stainless Bottle - 24oz / Sand,Bottles,57,,,18
+04/08/26,WH2,SKU-200846,Terra Stainless Bottle - 18oz,Bottles,82,26,53,24
+2026-04-08T06:00:00,WH2,SKU200847,Apex Insulated Bottle - 24oz / Graphite,Bottles,71,16,7,
+2026-04-08T06:00:00,WH3,SKU-200848,Nimbus Running Socks - Medium / Stone,Apparel,69,11,0,
+2026-04-08T06:00:00,WH1,SKU-200849,Nimbus Performance Tee - Large / Sand / 3 Pack,Apparel,5,3,,15
+2026/04/08 06:00,WH2,SKU-200850,Ion Cable Kit - 65W / Black,Electronics,114,7,0,18
+2026-04-08T06:00:00,WH1,SKU-200851,Nimbus Replacement Lid - Black,Accessories,38,13,56,
+Apr 08 2026,WH3,SKU200852,Summit Trail Cap - Small / 3 Pack,Apparel,22,17,55,18
+04/08/26,WH1,SKU200853,Apex Travel Pouch,Accessories,109,9,0,12
+08-04-2026,WH3,SKU-200854,Apex Replacement Lid - White,Accessories,82,23,20,8
+08-04-2026,WH3,SKU-200855,Lumen Cable Kit - 30W,Electronics,11,14,0,15
+2026-04-08T06:00:00,WH2,SKU-200856,Apex Kettlebell - White,Fitness,56,0,,20
+2026-04-08T06:00:00,WH3,sku-200857,Lumen Storage Bin - Stone,Home,62,0,46,15
+Apr 08 2026,WH2,SKU200858,Nimbus Performance Tee - Medium / Stone,Apparel,252,16,0,15
+2026/04/08 06:00,WH2,SKU-200859,Boreal Beanie - Medium / Stone / 3 Pack,Apparel,266,0,0,15
+Apr 08 2026,WH2,SKU200860,VoltEdge Phone Stand - 45W / Black,Electronics,,2,5,18
+2026-04-08T06:00:00,WH3,SKU_200861,Terra Insulated Bottle - 24oz,Bottles,59,12,60,12
+2026-04-08T06:00:00,WH1,SKU_200862,Orbit Power Bank - 45W / Stone,Electronics,0,4,0,12
+2026-04-08T06:00:00,WH3,SKU200863,Terra Insulated Bottle - 32oz / White,Bottles,17,4,0,18
+2026-04-08T06:00:00,WH3,SKU_200864,Summit Resistance Bands,Fitness,51,0,0,20
+08-04-2026,WH3,SKU_200865,Apex Kids Bottle - 18oz / Coral,Bottles,177,2,49,15
+2026-04-08T06:00:00,WH2, SKU-200866 ,Nimbus Trail Cap - Medium / 2 Pack,Apparel,11,6,43,10
+04/08/26,WH3,SKU_200867,Terra Performance Tee - Small / White,Apparel,91,17,1,18
+2026-04-08T06:00:00,WH2,SKU200868,Pulse Kettlebell,Fitness,134,8,5,10
+2026-04-08T06:00:00,WH3,SKU-200869,Boreal Performance Tee - Small / Forest,Apparel,37,8,34,18
+2026-04-08T06:00:00,WH1,sku-200870,,Accessories,0,4,0,
+2026-04-08T06:00:00,WH2,SKU200871,Terra Insulated Bottle - 40oz / Forest,Bottles,60,12,0,15
+2026-04-08T06:00:00,WH3, SKU-200872 ,Terra Insulated Bottle - 32oz / Coral,Bottles,40,0,0,15
+04/08/26,WH1,SKU-200873,Apex Kettlebell,Fitness,48,7,14,15
+2026-04-08T06:00:00,WH1,SKU-200874,Ion Power Bank - 65W / Graphite,Electronics,170,0,52,18
+2026-04-08T06:00:00,WH3, SKU-200875 ,,Electronics,69,5,0,24
+2026/04/08 06:00,WH2,SKU-200876,Nimbus Carabiner Clip - Graphite,Accessories,106,14,108,12
+2026/04/08 06:00,WH2,SKU_200877,Summit Running Socks - Small / Coral,Apparel,106,4,16,15
+2026-04-08T06:00:00,WH3,SKU-200878,Apex Travel Pouch,Accessories,43,0,0,15
+2026-04-08T06:00:00,WH2, SKU-200879 ,Orbit Travel Pouch - Sand,Accessories,112,2,47,15
+2026-04-08T06:00:00,WH1,SKU_200880,Pulse Yoga Mat - Coral,Fitness,38,12,0,20
+2026-04-08T06:00:00,WH3,SKU_200881,Terra Stainless Bottle - 40oz / Graphite,Bottles,2,17,20,18
+2026-04-08T06:00:00,WH3,sku-200882,Terra Kids Bottle - 40oz / Stone,Bottles,70,12,0,12
+08-04-2026,WH2,sku200883,Apex Carabiner Clip - White,Accessories,36,16,0,8
+2026-04-08T06:00:00,WH1,sku-200884,Apex Resistance Bands - Sand,Fitness,68,0,,
+04/08/26,WH2,SKU200885,Summit Kettlebell - White,Fitness,38,11,28,20
+04/08/26,WH1,SKU-200886,Terra Stainless Bottle - 24oz,Bottles,13,16,0,12
+2026-04-08T06:00:00,WH3,SKU-200887,Terra Kids Bottle - 18oz / Black,Bottles,187,0,20,18
+08-04-2026,WH1, SKU-200888 ,Nimbus Beanie - Small / Navy / 2 Pack,Apparel,17,0,0,15
+2026-04-08T06:00:00,WH2,sku-200889,Ion USB-C Fast Charger - 20W,Electronics,22,8,161,15
+2026-04-08T06:00:00,WH2, SKU-200890 ,Boreal Performance Tee - Medium / Graphite / 5 Pack,Apparel,107,,55,18
+2026-04-08T06:00:00,WH1,sku200891,Orbit Travel Pouch - White / 3 Pack,Accessories,30,5,0,8
+2026-04-08T06:00:00,WH3,sku-200892,Ion Power Bank - 20W,Electronics,57,0,20,12
+04/08/26,WH1,SKU-200893,Pulse Kettlebell - Stone,Fitness,27,2,104,12
+2026-04-08T06:00:00,WH1,SKU200894,Boreal Trail Cap - Large,Apparel,52,10,,15
+2026-04-08T06:00:00,WH2,SKU-200895,Orbit Accessory Kit - Black / 1 Pack,Accessories,58,15,35,15
+2026-04-08T06:00:00,WH3,sku-200896,Lumen Lunch Bag - Sand,Home,77,7,20,8
+2026-04-08T06:00:00,WH3,sku-200897,Orbit Accessory Kit - 1 Pack,Accessories,147,4,13,10
+2026-04-08T06:00:00,WH3,sku200898,Orbit Accessory Kit - Sand,Accessories,30,17,38,8
+2026-04-08T06:00:00,WH3,SKU200899,Nimbus Performance Tee - Small,Apparel,75,,0,15
+2026-04-08T06:00:00,WH2,SKU_200900,,Bottles,47,17,,24
+2026/04/08 06:00,WH1, SKU-200901 ,Terra Beanie - Large,Apparel,58,8,11,10
+2026-04-08T06:00:00,WH1,sku200902,Boreal Beanie - Medium,Apparel,266,2,0,12
+2026-04-08T06:00:00,WH3,SKU_200903,,Apparel,61,11,0,10
+2026/04/08 06:00,WH2,SKU200904,,Accessories,32,11,3,8
+Apr 08 2026,WH3,SKU200905,Lumen USB-C Fast Charger - 45W / Navy,Electronics,9,12,0,18
+Apr 08 2026,WH3,SKU200906,Boreal Performance Tee - Small / White,Apparel,25,10,0,18
+2026-04-08T06:00:00,WH2,SKU-200907,Nimbus Travel Pouch,Accessories,7,22,13,12
+08-04-2026,WH2,SKU-200908,Pulse Yoga Mat,Fitness,43,4,24,20
+08-04-2026,WH3,SKU_200909,Terra Bottle Lid Replacement - 40oz / Sand,Bottles,54,8,83,15
+2026-04-08T06:00:00,WH1,SKU-200910,Terra Water Pitcher,Home,,15,30,
+2026-04-08T06:00:00,WH3, SKU-200911 ,Northwind Desk Organizer - Graphite,Home,51,6,0,15
+2026/04/08 06:00,WH2,SKU_200912,,Bottles,78,6,0,15
+Apr 08 2026,WH3, SKU-200913 ,Nimbus Trail Cap - Small / Black / 1 Pack,Apparel,17,7,0,15
+2026-04-08T06:00:00,WH1,sku200914,,Accessories,14,23,0,12
+2026/04/08 06:00,WH2, SKU-200915 ,Ion USB-C Fast Charger - 45W,Electronics,,7,18,18
+2026-04-08T06:00:00,WH2,SKU200916,Apex Replacement Lid - 5 Pack,Accessories,330,14,,15
+2026-04-08T06:00:00,WH3,SKU-200917,Boreal Beanie - Medium,Apparel,48,17,57,18
+08-04-2026,WH1,SKU-200918,Summit Yoga Mat,Fitness,248,5,0,12
+2026-04-08T06:00:00,WH2, SKU-200919 ,Northwind Lunch Bag - Coral,Home,394,6,0,15
+Apr 08 2026,WH1,SKU-200920,Lumen Storage Bin - Forest,Home,104,22,42,10
+2026-04-08T06:00:00,WH3,SKU-200921,Terra Storage Bin,Home,31,,,15
+2026-04-08T06:00:00,WH1,sku200922,Boreal Performance Tee - Small,Apparel,112,18,0,12
+2026/04/08 06:00,WH2,sku-200923,Nimbus Hoodie - Large / Navy,Apparel,73,12,33,10
+2026-04-08T06:00:00,WH1,SKU-200924,,Bottles,24,12,0,12
+04/08/26,WH2,sku200925,Apex Resistance Bands,Fitness,76,,51,10
+Apr 08 2026,WH2,SKU_200926,Ion Phone Stand - 100W / Forest,Electronics,,19,23,18
+08-04-2026,WH3,SKU-200927,Apex Stainless Bottle - 32oz / Graphite,Bottles,35,10,0,18
+2026/04/08 06:00,WH3,sku200928,Summit Kettlebell - Graphite,Fitness,78,13,0,20
+Apr 08 2026,WH2, SKU-200929 ,Terra Desk Organizer - Sand,Home,59,5,24,12
+2026/04/08 06:00,WH3,SKU-200930,VoltEdge Power Bank - 30W,Electronics,50,0,,15
+2026-04-08T06:00:00,WH2,SKU200931,,Accessories,64,14,,10
+2026-04-08T06:00:00,WH2,sku-200932,Apex Kettlebell - Forest,Fitness,67,18,0,20
+2026/04/08 06:00,WH1,sku-200933,Boreal Trail Cap - Large / Black / 2 Pack,Apparel,90,3,0,15
+2026/04/08 06:00,WH1,SKU_200934,Pulse Jump Rope,Fitness,83,18,18,12
+2026-04-08T06:00:00,WH1,SKU200935,VoltEdge Desk Lamp - 65W,Electronics,95,15,0,15
+2026-04-08T06:00:00,WH2,SKU200936,Apex Travel Pouch - White / 3 Pack,Accessories,5,10,30,8
+2026-04-08T06:00:00,WH3,SKU200937,,Electronics,157,4,0,18
+2026-04-08T06:00:00,WH3,SKU-200938,Northwind Lunch Bag - Stone,Home,58,,,12
+Apr 08 2026,WH1,sku-200939,Orbit Travel Pouch,Accessories,45,0,41,12
+04/08/26,WH1,sku-200940,Apex Jump Rope - Graphite,Fitness,121,5,30,10
+2026-04-08T06:00:00,WH1, SKU-200941 ,Orbit Travel Pouch - White,Accessories,4,27,21,12
+2026-04-08T06:00:00,WH3,SKU_200942,Apex Bottle Lid Replacement - 40oz / Sand,Bottles,11,19,43,24
+2026-04-08T06:00:00,WH2,sku200943,Boreal Hoodie - Large / White,Apparel,31,12,8,18
+04/08/26,WH2,sku-200944,Apex Bottle Lid Replacement - 40oz / Navy,Bottles,104,15,21,15
+04/08/26,WH1,sku-200945,Lumen Storage Bin - Graphite,Home,20,10,11,15
+2026-04-08T06:00:00,WH2,sku-200946,Orbit Power Bank - 20W / Coral,Electronics,80,0,0,18
+2026-04-08T06:00:00,WH1,sku-200947,Summit Running Socks - Medium / Forest,Apparel,13,10,58,12
+Apr 08 2026,WH1,sku-200948,Apex Bottle Lid Replacement - 18oz,Bottles,63,0,73,15
+2026-04-08T06:00:00,WH2, SKU-200949 ,Summit Trail Cap - Small / White,Apparel,0,17,30,18
+2026-04-08T06:00:00,WH2,SKU200950,Pulse Yoga Mat - Black,Fitness,109,0,23,10
+Apr 08 2026,WH1,SKU-200951,Apex Bottle Lid Replacement - 24oz / Navy,Bottles,,16,8,18
+08-04-2026,WH3,sku200952,Summit Running Socks - Medium / Forest,Apparel,70,,,18
+04/08/26,WH2,SKU_200953,Summit Beanie - Large / Black / 1 Pack,Apparel,30,11,0,15
+2026-04-08T06:00:00,WH1,sku200954,Apex Resistance Bands,Fitness,77,25,21,12
+2026-04-08T06:00:00,WH3,SKU_200955,Terra Beanie - Large / 2 Pack,Apparel,15,0,20,15
+2026-04-08T06:00:00,WH1,sku-200956,Nimbus Performance Tee - Large / Sand / 5 Pack,Apparel,13,9,69,15
+2026/04/08 06:00,WH3,SKU_200957,Apex Bottle Lid Replacement - 18oz / White,Bottles,0,0,17,24
+2026-04-08T06:00:00,WH3,SKU-200958,,Electronics,483,0,,18
+2026-04-08T06:00:00,WH3, SKU-200959 ,Terra Bottle Lid Replacement - 24oz,Bottles,76,0,0,18
+08-04-2026,WH1,sku-200960,Boreal Performance Tee - Medium / Forest / 2 Pack,Apparel,111,0,23,18
+2026-04-08T06:00:00,WH3, SKU-200961 ,Lumen Storage Bin - Graphite,Home,141,11,0,8
+2026-04-08T06:00:00,WH3,SKU-200962,Lumen Phone Stand - 65W / Stone,Electronics,121,6,0,15
+04/08/26,WH2,SKU_200963,Terra Bottle Lid Replacement - 32oz / Sand,Bottles,86,0,,12
+04/08/26,WH2,SKU200964,Northwind Travel Mug - Navy,Home,33,16,0,15
+2026-04-08T06:00:00,WH3,SKU200965,Nimbus Hoodie - Large / White,Apparel,,6,21,15
+2026-04-08T06:00:00,WH1,SKU200966,,Fitness,18,,61,15
+2026-04-08T06:00:00,WH1,SKU_200967,Apex Accessory Kit,Accessories,25,1,0,10
+2026/04/08 06:00,WH1,sku-200968,Ion Cable Kit - 45W / Coral,Electronics,36,0,0,24
+2026-04-08T06:00:00,WH1,SKU-200969,Northwind Desk Organizer - Black,Home,97,10,0,8
+2026/04/08 06:00,WH3,sku-200970,Apex Travel Pouch,Accessories,37,0,22,15
+2026/04/08 06:00,WH3,SKU200971,Apex Jump Rope,Fitness,79,13,0,10
+04/08/26,WH2,sku-200972,Pulse Jump Rope - Navy,Fitness,99,5,22,10
+2026-04-08T06:00:00,WH2,SKU200973,Pulse Resistance Bands,Fitness,246,26,27,20
+2026-04-08T06:00:00,WH3,SKU-200974,Lumen Cable Kit - 65W / Graphite,Electronics,86,12,,15
+2026-04-08T06:00:00,WH3,sku200975,Apex Kids Bottle - 32oz / Stone,Bottles,,18,123,12
+2026-04-08T06:00:00,WH2,SKU_200976,Lumen Desk Lamp - 65W / Forest,Electronics,245,15,0,18
+2026-04-08T06:00:00,WH1,SKU-200977,Lumen Cable Kit - 20W / Black,Electronics,356,,0,15
+2026-04-08T06:00:00,WH2,SKU-200978,Summit Kettlebell,Fitness,0,5,0,15
+2026-04-08T06:00:00,WH2,SKU200979,Summit Running Socks - Small / Black,Apparel,25,11,47,10
+2026-04-08T06:00:00,WH1,SKU200980,Boreal Hoodie - Small / Coral / 1 Pack,Apparel,46,17,0,18
+2026/04/08 06:00,WH3, SKU-200981 ,Nimbus Beanie - Medium / 5 Pack,Apparel,42,11,0,15
+Apr 08 2026,WH1,SKU200982,Orbit Accessory Kit - Navy,Accessories,41,5,0,8
+2026-04-08T06:00:00,WH3, SKU-200983 ,Pulse Yoga Mat - White,Fitness,105,11,8,20
+2026-04-08T06:00:00,WH2,sku-200984,Ion Desk Lamp - 30W / Navy,Electronics,143,0,0,15
+04/08/26,WH2,SKU-200985,Orbit Phone Stand - 100W / Sand,Electronics,14,11,11,18
+2026-04-08T06:00:00,WH3, SKU-200986 ,Pulse Foam Roller - Coral,Fitness,159,8,0,15
+2026-04-08T06:00:00,WH2,SKU-200987,Summit Resistance Bands - Black,Fitness,151,0,19,12
+Apr 08 2026,WH2,sku-200988,Nimbus Carabiner Clip - Navy,Accessories,101,12,,12
+2026-04-08T06:00:00,WH1,SKU_200989,Nimbus Replacement Lid - Black,Accessories,15,14,0,10
+04/08/26,WH1,sku200990,Apex Bottle Lid Replacement - 40oz,Bottles,282,21,27,18
+04/08/26,WH3, SKU-200991 ,Terra Bottle Lid Replacement - 24oz,Bottles,83,0,16,15
+2026-04-08T06:00:00,WH2,SKU_200992,Apex Bottle Lid Replacement - 24oz,Bottles,158,5,36,15
+2026-04-08T06:00:00,WH2,SKU-200993,Nimbus Trail Cap - Large / Black,Apparel,71,8,27,
+04/08/26,WH1,SKU200994,Summit Resistance Bands - Coral,Fitness,74,12,47,12
+2026-04-08T06:00:00,WH1,SKU200995,Summit Jump Rope,Fitness,35,0,,20
+Apr 08 2026,WH3,sku200996,Apex Kids Bottle - 40oz / Sand,Bottles,67,16,,24
+2026-04-08T06:00:00,WH1,SKU200997,Nimbus Replacement Lid,Accessories,36,7,45,10
+2026-04-08T06:00:00,WH2,SKU200998,Apex Jump Rope - Graphite,Fitness,107,3,0,15
+04/08/26,WH2,SKU-200999,Summit Hoodie - Small / Black / 1 Pack,Apparel,72,0,0,10
+Apr 08 2026,WH3,SKU-201000,Terra Kids Bottle - 40oz,Bottles,87,11,22,24
+2026-04-08T06:00:00,WH2,SKU-201001,Ion Power Bank - 30W / Forest,Electronics,5,7,11,15
+2026-04-08T06:00:00,WH3,SKU201002,VoltEdge Cable Kit - 45W / Stone,Electronics,37,19,0,24
+08-04-2026,WH2,SKU_201003,Orbit Replacement Lid - Forest / 3 Pack,Accessories,56,7,28,12
+2026-04-08T06:00:00,WH1, SKU-201004 ,Summit Resistance Bands,Fitness,85,6,0,12
+Apr 08 2026,WH3,sku201005,Terra Kids Bottle - 40oz / Graphite,Bottles,82,6,,
+Apr 08 2026,WH2,sku201006,Northwind Water Pitcher,Home,31,1,0,
+2026-04-08T06:00:00,WH3,SKU201007,Orbit Desk Lamp - 20W / Navy,Electronics,5,20,,12
+2026-04-08T06:00:00,WH1,sku-201008,Apex Foam Roller,Fitness,52,16,93,15
+2026-04-08T06:00:00,WH1,SKU_201009,Apex Yoga Mat - Black,Fitness,83,1,0,20
+2026-04-08T06:00:00,WH2, SKU-201010 ,Ion USB-C Fast Charger - 30W / Stone,Electronics,144,19,10,
+2026/04/08 06:00,WH2,SKU-201011,Apex Travel Pouch - Navy,Accessories,80,0,0,15
+2026-04-08T06:00:00,WH3, SKU-201012 ,Apex Carabiner Clip - 2 Pack,Accessories,77,4,0,15
+Apr 08 2026,WH2,sku-201013,Boreal Performance Tee - Small / Black / 3 Pack,Apparel,72,0,18,15
+04/08/26,WH1,SKU-201014,VoltEdge Power Bank - 100W,Electronics,8,25,0,12
+2026-04-08T06:00:00,WH2,sku-201015,Lumen Lunch Bag - Stone,Home,206,4,93,8
+2026-04-08T06:00:00,WH3,SKU201016,Apex Yoga Mat,Fitness,61,7,0,10
+2026/04/08 06:00,WH3,sku-201017,Summit Performance Tee - Large,Apparel,1,6,47,15
+2026-04-08T06:00:00,WH2,SKU201018,Nimbus Trail Cap - Medium / Navy,Apparel,47,5,92,18
+Apr 08 2026,WH3, SKU-201019 ,Terra Water Pitcher,Home,63,23,0,15
+2026-04-08T06:00:00,WH2,sku-201020,Terra Stainless Bottle - 40oz,Bottles,40,6,191,15
+2026-04-08T06:00:00,WH2,sku-201021,Terra Insulated Bottle - 32oz,Bottles,130,9,80,18
+2026-04-08T06:00:00,WH1,sku201022,Summit Yoga Mat,Fitness,79,8,20,20
+2026-04-08T06:00:00,WH2,SKU_201023,Summit Trail Cap - Medium,Apparel,65,0,37,18
+2026-04-08T06:00:00,WH2,sku-201024,Apex Kids Bottle - 18oz / Stone,Bottles,1,,0,24
+2026-04-08T06:00:00,WH3,SKU_201025,Lumen Cable Kit - 45W / Graphite,Electronics,83,15,104,12
+Apr 08 2026,WH1,sku-201026,Northwind Storage Bin - Navy,Home,60,6,0,10
+04/08/26,WH1,SKU201027,Pulse Jump Rope - Forest,Fitness,27,,17,10
+04/08/26,WH2,sku201028,Apex Replacement Lid - Sand,Accessories,121,16,0,10
+2026-04-08T06:00:00,WH2,SKU201029,Nimbus Beanie - Large / Forest,Apparel,75,23,,18
+2026-04-08T06:00:00,WH2,sku-201030,Nimbus Hoodie - Small / 3 Pack,Apparel,77,19,81,12
+2026-04-08T06:00:00,WH2,SKU-201031,Apex Yoga Mat - Graphite,Fitness,183,27,,15
+2026/04/08 06:00,WH2, SKU-201032 ,Nimbus Carabiner Clip - Sand,Accessories,,8,0,10
+Apr 08 2026,WH1,SKU-201033,Nimbus Beanie - Small / Graphite,Apparel,32,5,0,10
+2026/04/08 06:00,WH2,SKU_201034,Terra Lunch Bag - Coral,Home,98,6,61,8
+2026-04-08T06:00:00,WH3,SKU_201035,Lumen Power Bank - 30W / Black,Electronics,169,11,0,24
+2026/04/08 06:00,WH3, SKU-201036 ,Ion Cable Kit - 100W / Coral,Electronics,5,14,9,24
+2026-04-08T06:00:00,WH2,SKU-201037,Terra Hoodie - Large / Graphite / 2 Pack,Apparel,30,19,45,10
+2026-04-08T06:00:00,WH1,SKU_201038,Boreal Beanie - Small / White / 1 Pack,Apparel,36,0,0,12
+04/08/26,WH3,SKU201039,Terra Bottle Lid Replacement - 40oz / Black,Bottles,30,8,41,12
+2026-04-08T06:00:00,WH1,SKU-201040,Apex Carabiner Clip - Sand,Accessories,34,0,70,15
+04/08/26,WH3,SKU201041,Orbit Desk Lamp - 30W,Electronics,86,13,15,24
+2026-04-08T06:00:00,WH2,SKU_201042,Northwind Water Pitcher - Stone,Home,38,7,0,10
+2026-04-08T06:00:00,WH3,SKU-201043,Orbit USB-C Fast Charger - 65W,Electronics,79,6,54,18
+2026-04-08T06:00:00,WH3,SKU201044,Nimbus Trail Cap - Small / Forest / 3 Pack,Apparel,128,8,77,12
+2026/04/08 06:00,WH1,SKU-201045,Lumen USB-C Fast Charger - 65W,Electronics,64,11,60,18
+2026-04-08T06:00:00,WH1,SKU-201046,VoltEdge Phone Stand - 30W / Coral,Electronics,99,,17,24
+2026-04-08T06:00:00,WH3,SKU_201047,Pulse Jump Rope - Navy,Fitness,23,3,19,12
+2026-04-08T06:00:00,WH2,SKU201048,Apex Bottle Lid Replacement - 18oz,Bottles,48,12,51,18
+2026-04-08T06:00:00,WH2,sku-201049,Nimbus Carabiner Clip,Accessories,220,6,0,8
+2026-04-08T06:00:00,WH1, SKU-201050 ,Apex Yoga Mat - White,Fitness,61,12,17,20
+2026-04-08T06:00:00,WH1, SKU-201051 ,Apex Bottle Lid Replacement - 24oz / Sand,Bottles,112,14,0,12
+2026-04-08T06:00:00,WH3,SKU-201052,Terra Water Pitcher - Stone,Home,64,19,0,10
+2026-04-08T06:00:00,WH3,sku-201053,Orbit Cable Kit - 20W / White,Electronics,183,0,6,12
+2026/04/08 06:00,WH1,SKU201054,Terra Kids Bottle - 32oz / Graphite,Bottles,157,5,38,18
+2026-04-08T06:00:00,WH2,sku201055,Nimbus Performance Tee - Medium,Apparel,92,4,0,10
+2026-04-08T06:00:00,WH3,sku-201056,Nimbus Running Socks - Small / Forest,Apparel,94,11,25,12
+Apr 08 2026,WH1,sku201057,VoltEdge Power Bank - 65W / White,Electronics,176,24,18,15
+04/08/26,WH2,SKU-201058,Orbit Accessory Kit - Stone / 1 Pack,Accessories,65,,0,12
+04/08/26,WH3,sku201059,Terra Storage Bin,Home,35,10,,8
+2026-04-08T06:00:00,WH3,sku-201060,Orbit Power Bank - 20W,Electronics,116,4,0,24
+2026-04-08T06:00:00,WH2,SKU201061,Ion Desk Lamp - 30W / Forest,Electronics,143,16,28,24
+Apr 08 2026,WH3,SKU_201062,Pulse Kettlebell - Forest,Fitness,12,9,,15
+2026-04-08T06:00:00,WH3,SKU_201063,Summit Performance Tee - Small / White,Apparel,74,0,15,18
+2026-04-08T06:00:00,WH3,SKU201064,Lumen Storage Bin,Home,49,17,,15
+Apr 08 2026,WH3,SKU201065,Apex Yoga Mat - Coral,Fitness,148,,39,20
+2026-04-08T06:00:00,WH2,sku201066,Orbit USB-C Fast Charger - 30W / Graphite,Electronics,9,21,27,15
+04/08/26,WH3,SKU-201067,Lumen Power Bank - 45W,Electronics,47,5,70,15
+08-04-2026,WH2,SKU201068,,Accessories,73,2,131,8
+Apr 08 2026,WH1,SKU201069,Apex Kids Bottle - 24oz / Graphite,Bottles,88,6,0,15
+2026/04/08 06:00,WH3,SKU_201070,Terra Hoodie - Large / Sand,Apparel,0,8,0,15
+Apr 08 2026,WH2,SKU-201071,Nimbus Carabiner Clip - Coral,Accessories,59,12,,8
+2026-04-08T06:00:00,WH2,sku201072,,Bottles,20,,0,24
+08-04-2026,WH3,SKU201073,Apex Foam Roller - Coral,Fitness,26,17,19,20
+Apr 08 2026,WH3,sku201074,Terra Kids Bottle - 40oz,Bottles,152,12,12,15
+2026-04-08T06:00:00,WH2,SKU201075,Lumen Cable Kit - 45W,Electronics,204,19,0,18
+2026-04-08T06:00:00,WH2, SKU-201076 ,,Apparel,61,11,26,12
+2026-04-08T06:00:00,WH3,sku201077,,Accessories,104,18,0,15
+04/08/26,WH1, SKU-201078 ,Northwind Desk Organizer - Black,Home,136,,0,10
+2026-04-08T06:00:00,WH1,SKU201079,Apex Yoga Mat - Coral,Fitness,73,14,0,12
+2026-04-08T06:00:00,WH1,sku201080,VoltEdge Power Bank - 100W,Electronics,262,22,,12
+2026-04-08T06:00:00,WH3, SKU-201081 ,Pulse Kettlebell - White,Fitness,59,7,0,10
+2026-04-08T06:00:00,WH1, SKU-201082 ,Nimbus Carabiner Clip - Graphite / 5 Pack,Accessories,81,9,34,15
+2026/04/08 06:00,WH3,SKU_201083,Orbit Desk Lamp - 65W,Electronics,136,8,32,15
+2026-04-08T06:00:00,WH1,SKU-201084,Terra Water Pitcher - Navy,Home,,7,6,15
+08-04-2026,WH3,SKU-201085,Apex Carabiner Clip - Black,Accessories,107,10,83,15
+04/08/26,WH3,SKU201086,Terra Running Socks - Small,Apparel,153,7,,12
+2026-04-08T06:00:00,WH3,SKU-201087,Boreal Hoodie - Large / Forest,Apparel,69,34,,15
+2026-04-08T06:00:00,WH1,SKU-201088,Northwind Desk Organizer,Home,198,2,0,10
+2026-04-08T06:00:00,WH1,SKU201089,Terra Storage Bin - Black,Home,69,6,12,12
+04/08/26,WH2,SKU201090,Orbit Replacement Lid - 1 Pack,Accessories,224,12,96,15
+Apr 08 2026,WH3,sku201091,Apex Insulated Bottle - 18oz / Sand,Bottles,210,6,0,12
+2026/04/08 06:00,WH2,SKU201092,Pulse Resistance Bands,Fitness,46,4,19,20
+2026-04-08T06:00:00,WH1,sku-201093,Boreal Performance Tee - Large,Apparel,107,0,40,12
+Apr 08 2026,WH3, SKU-201094 ,Ion Power Bank - 45W / White,Electronics,147,10,12,15
+2026/04/08 06:00,WH2,SKU-201095,Terra Stainless Bottle - 24oz / Forest,Bottles,82,13,0,24
+04/08/26,WH2,sku201096,Terra Lunch Bag,Home,,1,0,10
+2026-04-08T06:00:00,WH2,sku-201097,Lumen Cable Kit - 30W,Electronics,56,3,,24
+Apr 08 2026,WH3,SKU201098,Lumen Desk Organizer - Coral,Home,63,24,0,10
+2026-04-08T06:00:00,WH2, SKU-201099 ,Apex Travel Pouch - Stone,Accessories,0,0,,15
+Apr 08 2026,WH3,sku201100,Ion Cable Kit - 65W / Navy,Electronics,24,,0,24
+2026-04-08T06:00:00,WH2, SKU-201101 ,Terra Bottle Lid Replacement - 24oz,Bottles,2,3,0,24
+2026-04-08T06:00:00,WH1,SKU-201102,Lumen Cable Kit - 20W / Sand,Electronics,41,25,0,18
+2026-04-08T06:00:00,WH3,SKU-201103,Apex Replacement Lid - White / 1 Pack,Accessories,96,5,14,15
+Apr 08 2026,WH3,SKU-201104,Terra Travel Mug - Graphite,Home,34,8,28,12
+2026-04-08T06:00:00,WH1,SKU-201105,Terra Insulated Bottle - 18oz / Stone,Bottles,45,3,0,24
+2026-04-08T06:00:00,WH1,SKU201106,Lumen Desk Lamp - 100W / Coral,Electronics,32,,0,15
+08-04-2026,WH3,SKU_201107,Summit Jump Rope - Forest,Fitness,11,4,20,10
+Apr 08 2026,WH1,SKU201108,Pulse Jump Rope,Fitness,60,21,46,20
+2026-04-08T06:00:00,WH2,SKU-201109,Pulse Kettlebell,Fitness,47,5,22,20
+2026-04-08T06:00:00,WH1,SKU201110,Terra Insulated Bottle - 32oz,Bottles,10,22,60,24
+2026-04-08T06:00:00,WH2,sku-201111,Lumen Phone Stand - 65W / Graphite,Electronics,35,12,0,18
+2026-04-08T06:00:00,WH1,SKU201112,Summit Running Socks - Small / 5 Pack,Apparel,93,8,10,15
+04/08/26,WH1,sku201113,,Fitness,202,20,0,15
+2026-04-08T06:00:00,WH1,SKU-201114,Terra Running Socks - Small / Graphite,Apparel,91,0,,18
+04/08/26,WH1,SKU-201115,Apex Accessory Kit - Sand,Accessories,93,6,0,8
+2026-04-08T06:00:00,WH2,SKU-201116,Orbit Phone Stand - 45W,Electronics,25,0,0,12
+2026/04/08 06:00,WH2,SKU-201117,Apex Insulated Bottle - 32oz / Navy,Bottles,12,12,0,18
+Apr 08 2026,WH1,sku201118,Orbit Replacement Lid - Forest / 2 Pack,Accessories,0,,0,10
+2026-04-08T06:00:00,WH3,sku201119,Apex Bottle Lid Replacement - 32oz / Graphite,Bottles,37,7,16,
+Apr 08 2026,WH3,SKU-201120,Terra Travel Mug,Home,10,7,0,8
+2026-04-08T06:00:00,WH3,SKU201121,Ion USB-C Fast Charger - 100W / Navy,Electronics,74,10,0,15
+2026-04-08T06:00:00,WH1,SKU-201122,Pulse Resistance Bands,Fitness,33,21,44,20
+2026-04-08T06:00:00,WH2,sku-201123,Apex Stainless Bottle - 24oz / Stone,Bottles,77,0,11,15
+04/08/26,WH3,SKU201124,Apex Insulated Bottle - 24oz / Graphite,Bottles,275,,0,12
+2026-04-08T06:00:00,WH1,SKU-201125,Apex Insulated Bottle - 32oz / White,Bottles,25,5,0,12
+2026/04/08 06:00,WH2, SKU-201126 ,Ion USB-C Fast Charger - 30W,Electronics,82,10,5,15
+04/08/26,WH3,SKU201127,Orbit Travel Pouch,Accessories,115,17,26,8
+2026-04-08T06:00:00,WH1,SKU-201128,Summit Trail Cap - Medium / Black,Apparel,155,7,19,12
+2026-04-08T06:00:00,WH2,SKU_201129,Orbit Carabiner Clip - Stone,Accessories,82,20,0,15
+Apr 08 2026,WH2,SKU_201130,Summit Trail Cap - Medium / Stone,Apparel,71,7,34,10
+2026-04-08T06:00:00,WH3,SKU-201131,Terra Hoodie - Large,Apparel,82,8,,10
+2026-04-08T06:00:00,WH3,SKU-201132,Terra Performance Tee - Small / Sand,Apparel,41,2,10,12
+Apr 08 2026,WH3,sku201133,Summit Jump Rope - Stone,Fitness,4,10,0,12
+2026-04-08T06:00:00,WH3,sku201134,Lumen Cable Kit - 30W / Stone,Electronics,70,,57,18
+04/08/26,WH1,SKU-201135,Nimbus Accessory Kit - Navy,Accessories,0,11,68,10
+2026-04-08T06:00:00,WH2,sku201136,Summit Trail Cap - Small / 2 Pack,Apparel,53,0,13,18
+2026-04-08T06:00:00,WH3,sku201137,Apex Yoga Mat - Graphite,Fitness,5,10,84,15
+2026-04-08T06:00:00,WH2,SKU_201138,,Accessories,128,12,75,10
+2026-04-08T06:00:00,WH1, SKU-201139 ,,Fitness,32,0,0,
+2026-04-08T06:00:00,WH2,sku-201140,Apex Travel Pouch - 5 Pack,Accessories,204,4,37,8
+2026-04-08T06:00:00,WH1,sku201141,Terra Water Pitcher - White,Home,85,19,0,10
+2026-04-08T06:00:00,WH2,SKU-201142,Summit Beanie - Large / 5 Pack,Apparel,111,8,,10
+Apr 08 2026,WH1,SKU-201143,Terra Storage Bin - Sand,Home,98,1,32,12
+2026-04-08T06:00:00,WH1, SKU-201144 ,,Apparel,84,31,0,12
+2026-04-08T06:00:00,WH2,sku201145,Orbit Cable Kit - 20W,Electronics,48,0,31,12
+2026-04-08T06:00:00,WH1,SKU_201146,Nimbus Replacement Lid - Sand,Accessories,145,0,15,15
+Apr 08 2026,WH3,SKU_201147,Apex Jump Rope - Navy,Fitness,39,11,14,15
+2026-04-08T06:00:00,WH1,SKU_201148,Orbit Travel Pouch - White,Accessories,1,,0,10
+2026-04-08T06:00:00,WH2,SKU201149,,Apparel,77,13,8,12
+04/08/26,WH1,sku201150,,Apparel,71,15,26,15
+2026-04-08T06:00:00,WH1, SKU-201151 ,Pulse Kettlebell,Fitness,175,13,0,10
+2026-04-08T06:00:00,WH3,sku-201152,Terra Beanie - Large / Sand,Apparel,113,0,34,12
+2026-04-08T06:00:00,WH3,sku-201153,Lumen USB-C Fast Charger - 65W,Electronics,31,20,0,12
+2026/04/08 06:00,WH3,SKU201154,Orbit Phone Stand - 45W / Coral,Electronics,130,22,,15
+2026-04-08T06:00:00,WH3,SKU_201155,Northwind Travel Mug - Forest,Home,135,14,56,10
+2026-04-08T06:00:00,WH3,SKU201156,Lumen Travel Mug,Home,207,16,0,15
+2026-04-08T06:00:00,WH3,SKU201157,,Bottles,2,6,96,18
+04/08/26,WH1,SKU201158,Lumen Lunch Bag - Stone,Home,91,6,26,8
+Apr 08 2026,WH1,SKU201159,Apex Stainless Bottle - 18oz,Bottles,58,8,44,24
+Apr 08 2026,WH1,SKU-201160,Lumen Lunch Bag - Stone,Home,99,6,0,15
+Apr 08 2026,WH3,sku201161,Apex Carabiner Clip - Navy,Accessories,95,22,24,10
+2026-04-08T06:00:00,WH3,sku-201162,Northwind Storage Bin - Coral,Home,368,21,14,15
+2026-04-08T06:00:00,WH2,SKU201163,Apex Travel Pouch - Stone,Accessories,84,4,68,8
+2026-04-08T06:00:00,WH1,SKU-201164,Apex Kids Bottle - 18oz / White,Bottles,67,7,62,15
+Apr 08 2026,WH1,SKU_201165,Pulse Kettlebell - Navy,Fitness,236,5,13,12
+2026-04-08T06:00:00,WH3,sku201166,Ion USB-C Fast Charger - 45W / Graphite,Electronics,36,0,21,18
+2026/04/08 06:00,WH3,SKU201167,Apex Accessory Kit - Coral,Accessories,53,8,55,10
+2026/04/08 06:00,WH1,SKU201168,VoltEdge Desk Lamp - 65W,Electronics,113,0,24,18
+2026-04-08T06:00:00,WH1,sku201169,Lumen Water Pitcher,Home,128,9,0,15
+2026-04-08T06:00:00,WH1,SKU_201170,Lumen Desk Organizer - Coral,Home,98,4,0,12
+2026-04-08T06:00:00,WH2, SKU-201171 ,Northwind Travel Mug - White,Home,262,21,60,10
+2026-04-08T06:00:00,WH2, SKU-201172 ,Apex Bottle Lid Replacement - 32oz,Bottles,24,11,124,24
+2026-04-08T06:00:00,WH3, SKU-201173 ,Boreal Performance Tee - Medium / 2 Pack,Apparel,10,19,35,18
+08-04-2026,WH1,SKU-201174,Apex Bottle Lid Replacement - 24oz,Bottles,70,23,51,12
+2026-04-08T06:00:00,WH1,SKU_201175,Nimbus Trail Cap - Small / Black,Apparel,146,9,0,10
+Apr 08 2026,WH2,sku-201176,Orbit Accessory Kit - 1 Pack,Accessories,145,11,80,12
+2026/04/08 06:00,WH1,SKU-201177,Terra Travel Mug,Home,135,20,25,15
+2026-04-08T06:00:00,WH2,sku-201178,VoltEdge Desk Lamp - 30W,Electronics,15,11,12,12
+2026-04-08T06:00:00,WH2,SKU-201179,Ion USB-C Fast Charger - 30W / White,Electronics,51,9,60,
+2026-04-08T06:00:00,WH2,SKU_201180,Orbit Power Bank - 100W / Forest,Electronics,38,0,,24
+2026-04-08T06:00:00,WH2,SKU201181,Terra Desk Organizer - Graphite,Home,15,3,0,8
+2026-04-08T06:00:00,WH3,SKU-201182,Ion Power Bank - 65W / Black,Electronics,148,19,50,12
+2026-04-08T06:00:00,WH1,SKU-201183,Ion Cable Kit - 20W / Sand,Electronics,80,0,85,15
+2026-04-08T06:00:00,WH3, SKU-201184 ,Terra Bottle Lid Replacement - 32oz / Coral,Bottles,127,0,0,18
+2026-04-08T06:00:00,WH2,sku201185,Lumen Cable Kit - 100W / Forest,Electronics,84,10,36,18
+2026-04-08T06:00:00,WH3,SKU_201186,Nimbus Replacement Lid - Stone / 3 Pack,Accessories,104,15,0,15
+2026-04-08T06:00:00,WH3,sku201187,Lumen Power Bank - 100W / Forest,Electronics,178,8,2,15
+2026-04-08T06:00:00,WH3, SKU-201188 ,Pulse Foam Roller,Fitness,38,19,0,15
+2026-04-08T06:00:00,WH2,SKU_201189,Terra Insulated Bottle - 40oz,Bottles,160,12,9,24
+2026-04-08T06:00:00,WH1,sku-201190,Apex Resistance Bands - Navy,Fitness,26,,,10
+Apr 08 2026,WH2,SKU201191,Apex Stainless Bottle - 32oz,Bottles,83,,20,24
+2026-04-08T06:00:00,WH3, SKU-201192 ,,Apparel,58,6,13,10
+2026-04-08T06:00:00,WH3, SKU-201193 ,Nimbus Hoodie - Large / 5 Pack,Apparel,55,24,47,12
+08-04-2026,WH2,sku201194,Orbit Cable Kit - 65W,Electronics,4,15,,12
+2026-04-08T06:00:00,WH2,SKU-201195,Terra Trail Cap - Large / 5 Pack,Apparel,301,17,11,12
+2026-04-08T06:00:00,WH1,SKU_201196,,Bottles,28,13,,12
+2026-04-08T06:00:00,WH1,SKU_201197,,Bottles,302,,0,15
+2026-04-08T06:00:00,WH3, SKU-201198 ,Nimbus Trail Cap - Small,Apparel,1,21,,12
+2026-04-08T06:00:00,WH3,sku-201199,Summit Foam Roller - Graphite,Fitness,238,0,10,
+2026/04/08 06:00,WH1,sku-201200,Boreal Beanie - Small / Sand,Apparel,23,0,0,12
+2026-04-08T06:00:00,WH2,sku201201,,Electronics,58,,26,24
+2026-04-08T06:00:00,WH1,sku-201202,Summit Yoga Mat - Coral,Fitness,0,,30,10
+04/08/26,WH1,SKU-201203,VoltEdge Phone Stand - 65W / Stone,Electronics,34,10,0,24
+04/08/26,WH3, SKU-201204 ,Orbit Replacement Lid - Sand,Accessories,52,21,33,12
+2026-04-08T06:00:00,WH3,SKU201205,Nimbus Trail Cap - Small / Coral,Apparel,109,14,30,12
+2026-04-08T06:00:00,WH3, SKU-201206 ,Apex Insulated Bottle - 40oz / Black,Bottles,303,0,27,18
+2026-04-08T06:00:00,WH2,SKU-201207,Apex Yoga Mat,Fitness,103,14,33,
+Apr 08 2026,WH1,SKU201208,Ion Power Bank - 65W / Coral,Electronics,38,6,0,24
+2026-04-08T06:00:00,WH2,SKU_201209,Summit Hoodie - Medium / Sand / 3 Pack,Apparel,139,10,23,12
+04/08/26,WH1,SKU_201210,,Bottles,76,11,32,12
+2026-04-08T06:00:00,WH3,SKU201211,Lumen Power Bank - 20W / Forest,Electronics,24,18,0,18
+2026-04-08T06:00:00,WH1,SKU201212,Nimbus Travel Pouch,Accessories,23,11,29,8
+04/08/26,WH1,SKU201213,,Bottles,40,,19,24
+2026-04-08T06:00:00,WH1,sku201214,Orbit USB-C Fast Charger - 30W,Electronics,24,4,33,12
+2026-04-08T06:00:00,WH3,SKU_201215,Nimbus Carabiner Clip - Sand,Accessories,0,14,50,8
+2026-04-08T06:00:00,WH3,sku-201216,,Fitness,76,10,63,12
+2026/04/08 06:00,WH1,SKU-201217,,Home,25,0,,
+2026-04-08T06:00:00,WH3,SKU-201218,Orbit Cable Kit - 20W / Black,Electronics,51,0,8,18
+2026-04-08T06:00:00,WH3,sku-201219,,Electronics,100,6,95,24
+Apr 08 2026,WH1, SKU-201220 ,Lumen Storage Bin,Home,48,8,0,8
+2026/04/08 06:00,WH2,SKU201221,Terra Insulated Bottle - 32oz / Stone,Bottles,77,7,0,12
+2026/04/08 06:00,WH2,SKU-201222,Terra Lunch Bag - Black,Home,98,27,0,15
+2026-04-08T06:00:00,WH3,SKU201223,Pulse Jump Rope,Fitness,83,3,44,10
+2026-04-08T06:00:00,WH3,SKU201224,Lumen Storage Bin - Black,Home,210,12,0,12
+2026-04-08T06:00:00,WH2,SKU-201225,Ion USB-C Fast Charger - 65W,Electronics,292,6,23,15
+2026-04-08T06:00:00,WH3,SKU-201226,Northwind Water Pitcher,Home,10,26,0,8
+2026-04-08T06:00:00,WH1,sku201227,VoltEdge Power Bank - 45W / Coral,Electronics,29,21,22,15
+04/08/26,WH1,SKU_201228,Orbit Accessory Kit - White,Accessories,75,2,13,15
+Apr 08 2026,WH2,SKU-201229,Terra Stainless Bottle - 40oz / White,Bottles,111,4,6,15
+2026-04-08T06:00:00,WH3,SKU-201230,Northwind Water Pitcher,Home,37,9,48,12
+2026-04-08T06:00:00,WH3,SKU-201231,Apex Stainless Bottle - 40oz,Bottles,68,3,0,15
+04/08/26,WH3,sku-201232,Pulse Jump Rope,Fitness,335,6,25,10
+2026-04-08T06:00:00,WH3, SKU-201233 ,Nimbus Travel Pouch - 5 Pack,Accessories,16,12,115,12
+2026-04-08T06:00:00,WH2,sku-201234,,Apparel,300,10,0,18
+04/08/26,WH3,SKU-201235,,Bottles,176,0,15,12
+2026-04-08T06:00:00,WH2,SKU-201236,Apex Bottle Lid Replacement - 40oz,Bottles,51,,0,12
+2026-04-08T06:00:00,WH1,SKU-201237,,Accessories,51,8,0,12
+2026-04-08T06:00:00,WH3,SKU-201238,Orbit Replacement Lid - Black,Accessories,146,16,0,12
+2026-04-08T06:00:00,WH3,SKU-201239,Nimbus Beanie - Medium / Coral,Apparel,172,13,0,15
+Apr 08 2026,WH1,SKU_201240,Nimbus Travel Pouch - Navy,Accessories,79,8,55,12
+2026-04-08T06:00:00,WH3,SKU_201241,Orbit Cable Kit - 100W,Electronics,117,9,0,24
+2026-04-08T06:00:00,WH3,SKU_201242,Pulse Foam Roller - Forest,Fitness,83,2,0,20
+Apr 08 2026,WH2,SKU-201243,Pulse Jump Rope - Stone,Fitness,45,2,0,12
+04/08/26,WH1,SKU-201244,Ion Phone Stand - 20W / White,Electronics,58,2,78,12
+2026-04-08T06:00:00,WH2,SKU-201245,Summit Yoga Mat - Navy,Fitness,111,12,270,10
+2026-04-08T06:00:00,WH1,sku-201246,Apex Yoga Mat - White,Fitness,53,0,11,15
+2026/04/08 06:00,WH1,SKU-201247,Northwind Storage Bin - White,Home,38,12,0,10
+2026-04-08T06:00:00,WH2,SKU-201248,Boreal Hoodie - Small / 3 Pack,Apparel,98,29,21,18
+2026-04-08T06:00:00,WH1,SKU201249,,Electronics,73,25,0,12
+2026/04/08 06:00,WH1,sku201250,Pulse Resistance Bands - Coral,Fitness,57,19,0,10
+2026-04-08T06:00:00,WH3,sku201251,Apex Accessory Kit - Forest,Accessories,93,14,0,15
+2026-04-08T06:00:00,WH1,sku201252,Boreal Trail Cap - Medium / 1 Pack,Apparel,86,10,0,12
+Apr 08 2026,WH3,SKU_201253,,Accessories,70,12,9,15
+2026-04-08T06:00:00,WH1,SKU-201254,Summit Yoga Mat,Fitness,74,1,0,12
+2026-04-08T06:00:00,WH1,sku-201255,Orbit Carabiner Clip - White / 2 Pack,Accessories,2,20,6,10
+2026/04/08 06:00,WH1,SKU_201256,Boreal Running Socks - Small / Coral / 2 Pack,Apparel,83,25,14,12
+2026-04-08T06:00:00,WH1,SKU201257,Northwind Lunch Bag,Home,86,19,0,15
+2026-04-08T06:00:00,WH1,SKU_201258,Northwind Water Pitcher - Coral,Home,38,17,0,12
+Apr 08 2026,WH2,SKU-201259,Pulse Resistance Bands - Coral,Fitness,24,11,0,
+2026-04-08T06:00:00,WH1,SKU_201260,Orbit Accessory Kit - Navy,Accessories,98,8,,
+08-04-2026,WH1,SKU201261,Lumen Cable Kit - 45W / White,Electronics,81,19,0,24
+04/08/26,WH1,SKU_201262,,Apparel,,11,28,12
+04/08/26,WH3,SKU_201263,VoltEdge USB-C Fast Charger - 100W / Coral,Electronics,44,10,53,
+2026-04-08T06:00:00,WH2, SKU-201264 ,Summit Kettlebell - Sand,Fitness,41,11,27,15
+2026-04-08T06:00:00,WH1, SKU-201265 ,Apex Bottle Lid Replacement - 24oz,Bottles,59,,30,18
+2026-04-08T06:00:00,WH2,SKU-201266,Terra Desk Organizer - White,Home,67,3,0,8
+2026-04-08T06:00:00,WH2,SKU-201267,Apex Bottle Lid Replacement - 24oz / Navy,Bottles,226,0,0,12
+2026/04/08 06:00,WH1,sku201268,Summit Foam Roller,Fitness,24,5,,15
+2026-04-08T06:00:00,WH3,sku-201269,Apex Foam Roller - Navy,Fitness,68,8,92,10
+04/08/26,WH1,SKU201270,Terra Trail Cap - Small / Black / 5 Pack,Apparel,123,,13,12
+04/08/26,WH2,SKU201271,Pulse Foam Roller,Fitness,3,,16,12
+04/08/26,WH2,SKU201272,Terra Storage Bin,Home,49,9,,
+2026-04-08T06:00:00,WH1, SKU-201273 ,,Accessories,104,,0,12
+Apr 08 2026,WH2,sku201274,Terra Travel Mug,Home,83,0,45,8
+Apr 08 2026,WH1,SKU201275,Orbit Accessory Kit - White / 3 Pack,Accessories,71,1,0,15
+Apr 08 2026,WH2,SKU-201276,Apex Bottle Lid Replacement - 40oz,Bottles,124,4,60,
+2026-04-08T06:00:00,WH2,sku201277,Terra Insulated Bottle - 24oz,Bottles,52,27,34,18
+2026-04-08T06:00:00,WH2,SKU_201278,Terra Kids Bottle - 32oz / Stone,Bottles,59,2,10,15
+2026-04-08T06:00:00,WH2,sku201279,,Accessories,224,,54,15
+2026-04-08T06:00:00,WH2,SKU201280,Nimbus Beanie - Small / White,Apparel,3,8,32,10
+2026-04-08T06:00:00,WH1,SKU201281,Summit Hoodie - Medium,Apparel,104,9,10,18
+2026-04-08T06:00:00,WH1,SKU201282,Ion USB-C Fast Charger - 30W,Electronics,87,7,0,18
+2026-04-08T06:00:00,WH3,SKU201283,Apex Accessory Kit - Forest,Accessories,34,24,36,12
+2026-04-08T06:00:00,WH2,SKU201284,Terra Performance Tee - Small / White,Apparel,59,21,0,
+2026-04-08T06:00:00,WH3,SKU_201285,VoltEdge Desk Lamp - 45W / Sand,Electronics,90,4,58,15
+2026-04-08T06:00:00,WH3,sku-201286,Pulse Foam Roller - Stone,Fitness,25,2,25,12
+2026-04-08T06:00:00,WH1,SKU_201287,Orbit Carabiner Clip - Coral,Accessories,185,11,0,15
+2026-04-08T06:00:00,WH1,SKU201288,Orbit Desk Lamp - 45W,Electronics,4,0,26,24
+2026-04-08T06:00:00,WH2,sku201289,Apex Stainless Bottle - 32oz / Graphite,Bottles,91,,55,15
+2026-04-08T06:00:00,WH1,SKU-201290,Ion Cable Kit - 65W,Electronics,125,13,14,15
+2026-04-08T06:00:00,WH2,SKU201291,Orbit Travel Pouch - Sand / 3 Pack,Accessories,68,11,17,10
+2026-04-08T06:00:00,WH2,SKU201292,Terra Kids Bottle - 40oz / Black,Bottles,50,0,0,
+2026-04-08T06:00:00,WH2,sku-201293,Apex Bottle Lid Replacement - 32oz / Coral,Bottles,34,3,0,15
+2026-04-08T06:00:00,WH1,SKU201294,Nimbus Carabiner Clip - Black,Accessories,57,18,,15
+2026-04-08T06:00:00,WH2,SKU_201295,Terra Performance Tee - Small / 2 Pack,Apparel,94,0,11,10
+2026-04-08T06:00:00,WH3,sku-201296,Orbit Carabiner Clip - Stone,Accessories,69,14,25,8
+2026-04-08T06:00:00,WH3, SKU-201297 ,Apex Travel Pouch - Black / 3 Pack,Accessories,57,6,0,8
+2026-04-08T06:00:00,WH1,SKU_201298,Apex Carabiner Clip - Forest / 2 Pack,Accessories,76,23,,10
+2026/04/08 06:00,WH1,sku-201299,Lumen Desk Lamp - 100W / Stone,Electronics,45,5,,12
+08-04-2026,WH2,SKU_201300,Apex Jump Rope - Black,Fitness,,10,,10
+2026/04/08 06:00,WH1,SKU201301,Terra Beanie - Medium,Apparel,53,8,33,10
+08-04-2026,WH1,SKU-201302,Summit Yoga Mat,Fitness,89,5,0,
+2026-04-08T06:00:00,WH2,SKU-201303,Orbit Travel Pouch - Forest / 3 Pack,Accessories,58,8,0,8
+2026-04-08T06:00:00,WH1,SKU201304,Lumen Desk Lamp - 20W / Coral,Electronics,49,0,0,
+2026-04-08T06:00:00,WH3,SKU-201305,Pulse Jump Rope,Fitness,107,4,0,10
+2026-04-08T06:00:00,WH3, SKU-201306 ,Terra Desk Organizer - Black,Home,33,0,,15
+2026/04/08 06:00,WH3,SKU201307,Summit Jump Rope,Fitness,38,0,44,20
+2026-04-08T06:00:00,WH3,SKU-201308,Apex Bottle Lid Replacement - 40oz / Navy,Bottles,44,7,0,18
+08-04-2026,WH3,SKU-201309,Terra Trail Cap - Large / Sand,Apparel,0,10,0,18
+2026/04/08 06:00,WH1,SKU201310,Orbit Power Bank - 30W / Stone,Electronics,87,8,,15
+2026-04-08T06:00:00,WH2,sku201311,Summit Kettlebell,Fitness,10,5,27,10
+2026-04-08T06:00:00,WH1,sku201312,Boreal Performance Tee - Large / 3 Pack,Apparel,90,19,0,10
+2026-04-08T06:00:00,WH2,SKU201313,Ion Desk Lamp - 45W / Navy,Electronics,25,12,0,24
+04/08/26,WH3,SKU201314,Apex Stainless Bottle - 24oz,Bottles,123,,19,24
+2026-04-08T06:00:00,WH2,SKU-201315,Terra Beanie - Large,Apparel,79,24,,12
+04/08/26,WH1,sku-201316,Terra Water Pitcher - Graphite,Home,26,9,0,15
+08-04-2026,WH1,sku-201317,VoltEdge Cable Kit - 30W / White,Electronics,108,,18,15
+04/08/26,WH2,SKU-201318,Orbit Carabiner Clip - White / 2 Pack,Accessories,173,9,0,12
+Apr 08 2026,WH2, SKU-201319 ,Orbit Power Bank - 45W / White,Electronics,75,11,11,18
+Apr 08 2026,WH1,sku-201320,Lumen Travel Mug - Coral,Home,17,15,,8
+2026-04-08T06:00:00,WH1,SKU_201321,Terra Desk Organizer,Home,182,17,0,15
+2026-04-08T06:00:00,WH1, SKU-201322 ,Apex Yoga Mat - Navy,Fitness,87,0,0,10
+2026-04-08T06:00:00,WH2, SKU-201323 ,Orbit Desk Lamp - 100W / White,Electronics,90,18,0,24
+Apr 08 2026,WH1, SKU-201324 ,Apex Replacement Lid - Black,Accessories,55,26,62,12
+Apr 08 2026,WH1,sku201325,Terra Travel Mug,Home,116,2,25,15
+04/08/26,WH2,SKU-201326,Summit Yoga Mat - Forest,Fitness,74,9,0,15
+2026-04-08T06:00:00,WH2,sku201327,Apex Kids Bottle - 24oz / Sand,Bottles,103,7,17,15
+2026-04-08T06:00:00,WH2,SKU201328,Apex Carabiner Clip - Forest / 5 Pack,Accessories,197,10,0,15
+2026-04-08T06:00:00,WH2,SKU_201329,,Fitness,198,1,24,15
+2026-04-08T06:00:00,WH3,sku-201330,Apex Bottle Lid Replacement - 18oz / Navy,Bottles,115,6,0,12
+2026-04-08T06:00:00,WH3,SKU_201331,Terra Storage Bin - Coral,Home,4,0,31,8
+2026-04-08T06:00:00,WH2,sku201332,Summit Hoodie - Medium / White,Apparel,47,2,2,10
+2026-04-08T06:00:00,WH2,SKU201333,Orbit Replacement Lid,Accessories,4,,0,15
+2026-04-08T06:00:00,WH1,SKU201334,Apex Insulated Bottle - 24oz / Graphite,Bottles,37,13,0,15
+2026-04-08T06:00:00,WH3, SKU-201335 ,Terra Beanie - Small / Navy / 5 Pack,Apparel,65,18,0,12
+2026-04-08T06:00:00,WH3,sku201336,Northwind Storage Bin,Home,26,9,0,8
+2026-04-08T06:00:00,WH2,SKU201337,Apex Resistance Bands - Stone,Fitness,18,15,,
+2026-04-08T06:00:00,WH3,SKU201338,Lumen Lunch Bag - Sand,Home,53,20,0,15
+2026-04-08T06:00:00,WH3, SKU-201339 ,Pulse Resistance Bands - White,Fitness,165,9,15,20
+2026-04-08T06:00:00,WH2,sku-201340,Nimbus Travel Pouch - Navy,Accessories,194,11,56,8
+2026-04-08T06:00:00,WH2,SKU_201341,,Accessories,4,5,,12
+2026-04-08T06:00:00,WH3,SKU-201342,Northwind Lunch Bag - Coral,Home,113,10,,
+2026-04-08T06:00:00,WH1,SKU-201343,Orbit Replacement Lid - Graphite,Accessories,31,12,0,15
+2026-04-08T06:00:00,WH2,SKU_201344,Summit Hoodie - Medium / White,Apparel,61,6,22,15
+2026-04-08T06:00:00,WH3,sku201345,Apex Yoga Mat - Stone,Fitness,172,0,,10
+2026-04-08T06:00:00,WH2,sku201346,Nimbus Hoodie - Small / Black / 1 Pack,Apparel,49,5,0,12
+2026-04-08T06:00:00,WH1,sku-201347,Orbit Accessory Kit,Accessories,227,0,113,12
+2026/04/08 06:00,WH1,sku201348,Boreal Performance Tee - Medium,Apparel,190,7,53,15
+2026-04-08T06:00:00,WH1,SKU-201349,Terra Water Pitcher - Navy,Home,81,19,80,10
+2026-04-08T06:00:00,WH3, SKU-201350 ,Pulse Kettlebell - Stone,Fitness,559,,50,15
+2026/04/08 06:00,WH2,SKU-201351,Nimbus Performance Tee - Large / Stone,Apparel,25,22,0,12
+2026-04-08T06:00:00,WH3,SKU-201352,Northwind Storage Bin - Black,Home,141,10,0,
+2026-04-08T06:00:00,WH1,SKU201353,Terra Storage Bin - White,Home,14,3,,12
+Apr 08 2026,WH1,SKU-201354,Apex Bottle Lid Replacement - 32oz / Graphite,Bottles,39,14,0,15
+2026-04-08T06:00:00,WH3,sku201355,VoltEdge Power Bank - 30W,Electronics,139,7,41,18
+2026/04/08 06:00,WH1,SKU_201356,Terra Stainless Bottle - 32oz,Bottles,230,,5,24
+2026-04-08T06:00:00,WH1,SKU_201357,Ion Desk Lamp - 65W,Electronics,65,21,18,18
+2026/04/08 06:00,WH1,sku201358,Terra Running Socks - Medium / Sand / 3 Pack,Apparel,0,12,65,15
+2026/04/08 06:00,WH2, SKU-201359 ,Apex Kids Bottle - 32oz,Bottles,54,11,,24
+2026-04-08T06:00:00,WH3,sku201360,Orbit Accessory Kit - 3 Pack,Accessories,41,,0,10
+08-04-2026,WH3,sku-201361,Orbit Carabiner Clip - 2 Pack,Accessories,0,4,16,8
+2026-04-08T06:00:00,WH3,SKU-201362,Lumen Storage Bin,Home,90,7,5,12
+04/08/26,WH3,sku-201363,Summit Hoodie - Medium,Apparel,4,8,22,12
+Apr 08 2026,WH1,SKU201364,Terra Running Socks - Medium,Apparel,9,0,31,15
+2026/04/08 06:00,WH2,SKU-201365,Terra Beanie - Medium,Apparel,44,0,0,10
+2026-04-08T06:00:00,WH1,sku-201366,Terra Performance Tee - Large / Sand / 3 Pack,Apparel,39,,39,15
+2026-04-08T06:00:00,WH2,SKU_201367,Nimbus Travel Pouch - Coral / 3 Pack,Accessories,42,21,0,15
+2026-04-08T06:00:00,WH1,sku-201368,Orbit USB-C Fast Charger - 45W / Graphite,Electronics,65,,0,18
+2026-04-08T06:00:00,WH3, SKU-201369 ,Apex Kids Bottle - 32oz,Bottles,7,5,0,12
+2026-04-08T06:00:00,WH1,sku201370,Nimbus Replacement Lid,Accessories,57,4,0,
+2026-04-08T06:00:00,WH1,SKU-201371,,Accessories,54,29,13,12
+2026-04-08T06:00:00,WH2,SKU-201372,Apex Bottle Lid Replacement - 24oz / Graphite,Bottles,101,22,0,18
+Apr 08 2026,WH1,SKU201373,Lumen Desk Organizer - White,Home,,18,,15
+2026-04-08T06:00:00,WH2, SKU-201374 ,Northwind Desk Organizer,Home,154,22,0,15
+2026/04/08 06:00,WH2,SKU_201375,Terra Stainless Bottle - 24oz,Bottles,79,3,29,15
+2026/04/08 06:00,WH1,SKU-201376,Terra Kids Bottle - 32oz / White,Bottles,141,18,0,12
+2026-04-08T06:00:00,WH1,SKU-201377,,Apparel,115,8,31,12
+2026-04-08T06:00:00,WH3,sku-201378,Summit Resistance Bands - Forest,Fitness,32,5,0,20
+04/08/26,WH3,SKU-201379,Nimbus Trail Cap - Small / Graphite,Apparel,85,14,510,15
+08-04-2026,WH3,SKU201380,Lumen Travel Mug,Home,92,0,19,10
+Apr 08 2026,WH1,sku201381,Northwind Water Pitcher - Graphite,Home,31,1,0,8
+2026-04-08T06:00:00,WH1, SKU-201382 ,Ion Desk Lamp - 30W / Black,Electronics,66,12,,18
+04/08/26,WH3,SKU201383,Boreal Hoodie - Medium,Apparel,84,20,28,18
+2026-04-08T06:00:00,WH3,SKU201384,Orbit Cable Kit - 30W / Forest,Electronics,26,27,0,24
+2026-04-08T06:00:00,WH1,sku201385,Pulse Resistance Bands - Stone,Fitness,53,9,0,10
+04/08/26,WH2, SKU-201386 ,,Home,51,7,5,
+08-04-2026,WH1,SKU-201387,Terra Insulated Bottle - 40oz / White,Bottles,247,4,0,24
+Apr 08 2026,WH3,sku-201388,Terra Bottle Lid Replacement - 18oz,Bottles,40,11,76,24
+2026/04/08 06:00,WH2,SKU201389,Apex Kids Bottle - 18oz / Graphite,Bottles,35,4,0,24
+2026-04-08T06:00:00,WH3,SKU201390,Summit Yoga Mat - White,Fitness,57,0,0,10
+2026-04-08T06:00:00,WH1, SKU-201391 ,Summit Hoodie - Medium / Forest,Apparel,36,1,28,12
+04/08/26,WH3,SKU201392,Summit Kettlebell,Fitness,122,15,7,10
+2026-04-08T06:00:00,WH1,SKU201393,Terra Lunch Bag - Graphite,Home,185,8,71,8
+2026-04-08T06:00:00,WH3, SKU-201394 ,Nimbus Replacement Lid,Accessories,76,24,0,12
+Apr 08 2026,WH3, SKU-201395 ,Apex Jump Rope - Graphite,Fitness,27,12,24,15
+2026-04-08T06:00:00,WH1,SKU_201396,Terra Bottle Lid Replacement - 32oz / White,Bottles,174,0,0,18
+04/08/26,WH3,SKU201397,Apex Yoga Mat,Fitness,58,,0,15
+2026-04-08T06:00:00,WH1,sku-201398,Orbit Replacement Lid - Forest,Accessories,201,9,0,8
+2026-04-08T06:00:00,WH1, SKU-201399 ,Apex Bottle Lid Replacement - 18oz / Sand,Bottles,52,0,0,15
+2026-04-08T06:00:00,WH3,sku-201400,Orbit Cable Kit - 100W,Electronics,64,8,75,24
+08-04-2026,WH2,sku-201401,Apex Carabiner Clip - Black,Accessories,62,0,0,15
+2026-04-08T06:00:00,WH3,SKU-201402,Summit Trail Cap - Small / Coral,Apparel,41,,0,18
+08-04-2026,WH3,SKU201403,Pulse Resistance Bands,Fitness,7,14,8,15
+04/08/26,WH2,sku-201404,Apex Foam Roller,Fitness,34,10,9,12
+2026-04-08T06:00:00,WH2,SKU_201405,Lumen Cable Kit - 30W,Electronics,17,16,43,15
+2026-04-08T06:00:00,WH2,sku-201406,Lumen Travel Mug - Graphite,Home,21,19,13,15
+2026-04-08T06:00:00,WH3,SKU_201407,Apex Accessory Kit - Navy / 5 Pack,Accessories,205,0,0,12
+2026/04/08 06:00,WH3,SKU201408,Orbit Travel Pouch - Black,Accessories,50,5,0,8
+2026/04/08 06:00,WH1,SKU_201409,Ion Cable Kit - 20W / Coral,Electronics,41,15,27,24
+Apr 08 2026,WH1,SKU_201410,Pulse Kettlebell,Fitness,157,1,17,15
+04/08/26,WH1, SKU-201411 ,Apex Accessory Kit,Accessories,34,0,143,15
+2026/04/08 06:00,WH3,SKU-201412,Terra Kids Bottle - 32oz / Sand,Bottles,122,6,,18
+08-04-2026,WH2,sku201413,Lumen Water Pitcher - Graphite,Home,95,18,,10
+2026-04-08T06:00:00,WH1,SKU201414,Apex Accessory Kit,Accessories,24,8,0,12
+2026-04-08T06:00:00,WH1,SKU201415,Boreal Beanie - Small / Black,Apparel,85,6,0,12
+Apr 08 2026,WH3,SKU_201416,Pulse Yoga Mat - Forest,Fitness,39,0,0,20
+2026-04-08T06:00:00,WH1,SKU201417,Nimbus Accessory Kit - Forest,Accessories,129,6,29,10
+2026-04-08T06:00:00,WH2,sku-201418,Apex Bottle Lid Replacement - 40oz / Forest,Bottles,44,17,,15
+2026-04-08T06:00:00,WH1,SKU201419,Lumen Lunch Bag - Graphite,Home,60,14,0,8
+2026-04-08T06:00:00,WH3,sku201420,Nimbus Performance Tee - Small / Graphite,Apparel,51,12,0,12
+04/08/26,WH1,sku-201421,Apex Kids Bottle - 18oz / Graphite,Bottles,,7,20,15
+04/08/26,WH2,SKU-201422,Northwind Lunch Bag,Home,72,10,15,10
+2026-04-08T06:00:00,WH1,sku-201423,Summit Kettlebell,Fitness,60,0,33,20
+04/08/26,WH2,SKU-201424,Boreal Running Socks - Large,Apparel,92,19,35,12
+2026-04-08T06:00:00,WH2,SKU-201425,Northwind Desk Organizer,Home,37,,0,15
+Apr 08 2026,WH3, SKU-201426 ,Apex Stainless Bottle - 32oz / Coral,Bottles,35,7,15,24
+2026-04-08T06:00:00,WH3,SKU201427,Terra Kids Bottle - 32oz / White,Bottles,45,,23,18
+2026-04-08T06:00:00,WH2,SKU201428,Terra Kids Bottle - 18oz / Coral,Bottles,79,6,6,15
+Apr 08 2026,WH3,SKU-201429,Terra Stainless Bottle - 32oz / Forest,Bottles,34,0,0,12
+2026-04-08T06:00:00,WH3,SKU-201430,Pulse Kettlebell - Black,Fitness,21,24,0,10
+04/08/26,WH2,sku201431,Summit Running Socks - Large / 3 Pack,Apparel,49,0,0,12
+08-04-2026,WH2,sku-201432,Pulse Resistance Bands,Fitness,52,17,0,15
+2026-04-08T06:00:00,WH2, SKU-201433 ,Orbit Accessory Kit,Accessories,28,11,4,15
+2026/04/08 06:00,WH1, SKU-201434 ,Nimbus Travel Pouch - 5 Pack,Accessories,5,14,34,8
+2026-04-08T06:00:00,WH2,SKU201435,Orbit Accessory Kit - Sand / 1 Pack,Accessories,49,14,0,15
+Apr 08 2026,WH1,SKU201436,Apex Insulated Bottle - 40oz / Coral,Bottles,69,13,15,15
+2026-04-08T06:00:00,WH2,SKU_201437,Northwind Desk Organizer - Black,Home,47,15,6,10
+08-04-2026,WH2,sku201438,Apex Carabiner Clip - Stone,Accessories,67,,0,8
+2026-04-08T06:00:00,WH3,SKU_201439,Nimbus Carabiner Clip,Accessories,70,10,31,12
+08-04-2026,WH3,SKU_201440,Lumen Desk Lamp - 20W / Forest,Electronics,1,7,0,24
+Apr 08 2026,WH2,SKU201441,Boreal Trail Cap - Small / 1 Pack,Apparel,101,13,0,10
+2026-04-08T06:00:00,WH1, SKU-201442 ,Nimbus Carabiner Clip - Sand / 1 Pack,Accessories,377,21,0,8
+08-04-2026,WH1,SKU201443,Summit Kettlebell,Fitness,52,0,0,10
+2026-04-08T06:00:00,WH3,sku-201444,,Apparel,0,0,5,18
+Apr 08 2026,WH1,sku201445,Nimbus Running Socks - Medium / Stone / 2 Pack,Apparel,95,8,13,10
+2026-04-08T06:00:00,WH3,SKU-201446,Orbit Carabiner Clip - Coral,Accessories,34,0,0,8
+2026-04-08T06:00:00,WH1, SKU-201447 ,Terra Storage Bin - Coral,Home,,2,0,15
+2026-04-08T06:00:00,WH1,SKU_201448,,Home,44,15,24,12
+04/08/26,WH2,SKU-201449,Apex Kids Bottle - 32oz / Sand,Bottles,13,11,43,18
+2026-04-08T06:00:00,WH3,SKU201450,Summit Performance Tee - Large,Apparel,104,11,0,12
+Apr 08 2026,WH2,sku201451,Apex Carabiner Clip - Graphite / 3 Pack,Accessories,78,21,0,15
+04/08/26,WH2,SKU-201452,VoltEdge Phone Stand - 65W / Stone,Electronics,115,8,20,18
+2026-04-08T06:00:00,WH2,sku201453,VoltEdge USB-C Fast Charger - 100W / Coral,Electronics,47,24,0,24
+2026-04-08T06:00:00,WH3,SKU201454,Nimbus Trail Cap - Large / Graphite,Apparel,168,7,0,10
+2026-04-08T06:00:00,WH3,SKU201455,,Apparel,98,3,0,18
+2026-04-08T06:00:00,WH2,sku201456,Terra Trail Cap - Small / Forest / 1 Pack,Apparel,31,11,6,15
+2026-04-08T06:00:00,WH2,SKU-201457,VoltEdge Power Bank - 65W,Electronics,48,0,8,12
+2026-04-08T06:00:00,WH2,SKU_201458,Pulse Jump Rope,Fitness,32,6,29,20
+2026-04-08T06:00:00,WH1,SKU_201459,Nimbus Beanie - Large,Apparel,96,8,0,
+04/08/26,WH3,SKU201460,Terra Bottle Lid Replacement - 18oz / Graphite,Bottles,12,0,,24
+2026/04/08 06:00,WH1,SKU-201461,,Electronics,56,23,0,15
+04/08/26,WH3, SKU-201462 ,,Electronics,132,18,34,18
+08-04-2026,WH2,SKU-201463,Ion Desk Lamp - 20W / Sand,Electronics,89,,16,15
+2026-04-08T06:00:00,WH3,SKU201464,Lumen Lunch Bag,Home,135,0,0,10
+2026-04-08T06:00:00,WH2,sku-201465,Apex Bottle Lid Replacement - 24oz,Bottles,97,,0,24
+2026/04/08 06:00,WH2,SKU_201466,Nimbus Replacement Lid - Sand / 3 Pack,Accessories,230,9,35,12
+2026-04-08T06:00:00,WH3,SKU201467,Summit Yoga Mat - Navy,Fitness,84,17,0,10
+2026-04-08T06:00:00,WH3,SKU201468,Terra Insulated Bottle - 32oz / Sand,Bottles,102,18,14,24
+2026/04/08 06:00,WH2,SKU201469,Summit Resistance Bands,Fitness,35,4,0,20
+08-04-2026,WH1,SKU201470,Apex Travel Pouch - Graphite,Accessories,25,0,,8
+04/08/26,WH3,SKU-201471,Apex Bottle Lid Replacement - 40oz / White,Bottles,68,18,26,15
+2026-04-08T06:00:00,WH3,SKU-201472,Lumen Power Bank - 20W / White,Electronics,152,1,17,12
+Apr 08 2026,WH1,SKU-201473,Nimbus Replacement Lid - Navy,Accessories,26,3,12,12
+04/08/26,WH3,SKU201474,Apex Bottle Lid Replacement - 40oz / Graphite,Bottles,66,13,38,18
+2026-04-08T06:00:00,WH3,sku201475,Terra Performance Tee - Small / Stone / 3 Pack,Apparel,55,20,0,12
+04/08/26,WH3, SKU-201476 ,Boreal Performance Tee - Medium,Apparel,250,13,,10
+Apr 08 2026,WH2,SKU201477,Nimbus Travel Pouch - Navy / 2 Pack,Accessories,72,5,0,
+08-04-2026,WH2,sku-201478,Nimbus Carabiner Clip - 2 Pack,Accessories,158,8,46,
+2026-04-08T06:00:00,WH3,SKU_201479,Lumen Desk Lamp - 65W,Electronics,,12,0,18
+04/08/26,WH2,sku-201480,Lumen Desk Organizer,Home,312,14,13,10
+2026-04-08T06:00:00,WH3,SKU-201481,Pulse Foam Roller - Graphite,Fitness,87,6,49,20
+Apr 08 2026,WH2,SKU-201482,Pulse Yoga Mat - Forest,Fitness,52,,0,20
+2026-04-08T06:00:00,WH3,SKU201483,Nimbus Accessory Kit,Accessories,30,17,23,10
+2026-04-08T06:00:00,WH1, SKU-201484 ,VoltEdge Cable Kit - 30W,Electronics,5,3,27,15
+2026/04/08 06:00,WH1,sku201485,Lumen Lunch Bag,Home,61,23,11,15
+2026-04-08T06:00:00,WH1, SKU-201486 ,Northwind Lunch Bag - Navy,Home,109,13,19,12
+Apr 08 2026,WH3,SKU-201487,Apex Bottle Lid Replacement - 18oz,Bottles,46,0,14,15
+2026-04-08T06:00:00,WH1,SKU_201488,Terra Running Socks - Small / Graphite / 5 Pack,Apparel,114,12,7,10
+04/08/26,WH1,sku-201489,Pulse Kettlebell - White,Fitness,62,10,17,20
+04/08/26,WH2,sku201490,Orbit Carabiner Clip - Coral / 2 Pack,Accessories,114,13,74,10
+2026-04-08T06:00:00,WH1,sku201491,Boreal Hoodie - Small / Navy,Apparel,72,14,0,12
+2026/04/08 06:00,WH2,sku-201492,Apex Accessory Kit - Navy / 2 Pack,Accessories,188,8,73,12
+Apr 08 2026,WH3,SKU_201493,Summit Running Socks - Medium / Graphite,Apparel,14,,0,12
+2026-04-08T06:00:00,WH3,sku201494,Orbit USB-C Fast Charger - 100W,Electronics,117,19,0,24
+2026-04-08T06:00:00,WH1,SKU_201495,Ion USB-C Fast Charger - 100W / White,Electronics,24,15,8,
+Apr 08 2026,WH3,SKU-201496,Lumen Phone Stand - 100W / Graphite,Electronics,101,10,18,15
+Apr 08 2026,WH3,sku201497,Apex Foam Roller - Navy,Fitness,17,6,113,12
+2026-04-08T06:00:00,WH3,SKU_201498,Nimbus Replacement Lid,Accessories,211,11,33,12
+2026-04-08T06:00:00,WH3,SKU201499,Boreal Trail Cap - Medium / Sand,Apparel,33,19,83,10
+Apr 08 2026,WH2,sku-201500,Lumen Lunch Bag - Coral,Home,55,8,,12
+2026-04-08T06:00:00,WH3,sku-201501,Northwind Desk Organizer,Home,126,11,82,8
+2026-04-08T06:00:00,WH1,SKU201502,Northwind Desk Organizer,Home,41,12,0,15
+2026-04-08T06:00:00,WH1, SKU-201503 ,Northwind Lunch Bag - Graphite,Home,46,29,138,10
+2026/04/08 06:00,WH2,sku201504,Apex Bottle Lid Replacement - 24oz / Forest,Bottles,34,2,92,18
+2026/04/08 06:00,WH1,SKU201505,Pulse Foam Roller - White,Fitness,133,5,,10
+2026-04-08T06:00:00,WH1,SKU201506,Summit Performance Tee - Medium / Forest,Apparel,168,8,13,18
+2026/04/08 06:00,WH1,sku201507,Northwind Storage Bin - White,Home,94,17,0,10
+08-04-2026,WH1,sku-201508,Summit Resistance Bands - Graphite,Fitness,157,18,0,15
+2026-04-08T06:00:00,WH1,SKU201509,Apex Foam Roller - Black,Fitness,196,18,0,12
+2026/04/08 06:00,WH2,sku-201510,Boreal Beanie - Medium / Graphite,Apparel,13,9,73,
+2026-04-08T06:00:00,WH2,SKU-201511,Terra Stainless Bottle - 24oz / Black,Bottles,6,,21,12
+2026-04-08T06:00:00,WH2, SKU-201512 ,Apex Replacement Lid - 5 Pack,Accessories,37,0,0,10
+2026-04-08T06:00:00,WH3,SKU-201513,Orbit Travel Pouch - Graphite / 2 Pack,Accessories,2,5,19,8
+Apr 08 2026,WH2,SKU201514,Summit Hoodie - Small / White,Apparel,83,7,0,
+2026-04-08T06:00:00,WH2,SKU201515,Lumen Water Pitcher - Forest,Home,22,5,29,15
+2026-04-08T06:00:00,WH1,SKU_201516,,Electronics,33,19,22,24
+2026/04/08 06:00,WH1,SKU201517,,Home,75,3,0,12
+2026-04-08T06:00:00,WH2,SKU201518,Lumen Lunch Bag,Home,90,6,12,12
+2026-04-08T06:00:00,WH3,sku-201519,Apex Accessory Kit - 5 Pack,Accessories,101,5,,8
+2026-04-08T06:00:00,WH1,SKU-201520,Summit Yoga Mat - Forest,Fitness,154,20,0,12
+2026/04/08 06:00,WH1,sku-201521,,Accessories,10,13,36,8
+2026-04-08T06:00:00,WH3,SKU-201522,Apex Yoga Mat - Navy,Fitness,92,11,30,20
+2026-04-08T06:00:00,WH3, SKU-201523 ,Boreal Trail Cap - Large,Apparel,184,12,36,12
+2026-04-08T06:00:00,WH3, SKU-201524 ,Summit Running Socks - Small / Graphite / 1 Pack,Apparel,121,13,0,10
+2026-04-08T06:00:00,WH3,SKU201525,Summit Yoga Mat - Forest,Fitness,66,15,,10
+2026-04-08T06:00:00,WH3, SKU-201526 ,Lumen Desk Organizer,Home,162,2,39,15
+2026/04/08 06:00,WH1,SKU-201527,Orbit Phone Stand - 100W,Electronics,24,,0,
+04/08/26,WH1,SKU_201528,Summit Beanie - Small / Graphite,Apparel,142,8,34,12
+2026/04/08 06:00,WH1,sku201529,Boreal Beanie - Medium,Apparel,28,0,6,12
+08-04-2026,WH3,SKU201530,Terra Stainless Bottle - 18oz,Bottles,289,10,16,18
+2026-04-08T06:00:00,WH1, SKU-201531 ,Lumen Storage Bin,Home,52,29,0,15
+2026-04-08T06:00:00,WH2,sku-201532,Orbit Phone Stand - 20W / White,Electronics,7,12,23,12
+08-04-2026,WH3,SKU201533,Northwind Desk Organizer - Black,Home,43,10,20,15
+2026-04-08T06:00:00,WH3, SKU-201534 ,Apex Stainless Bottle - 40oz / Stone,Bottles,71,22,9,18
+2026-04-08T06:00:00,WH1,SKU-201535,Pulse Kettlebell,Fitness,,12,87,10
+2026/04/08 06:00,WH2,SKU-201536,,Electronics,105,,31,12
+2026-04-08T06:00:00,WH2,SKU-201537,Apex Kids Bottle - 32oz / Stone,Bottles,66,0,,12
+2026/04/08 06:00,WH3,SKU_201538,Summit Running Socks - Small / Navy / 2 Pack,Apparel,588,16,13,18
+Apr 08 2026,WH3,sku201539,Apex Stainless Bottle - 18oz,Bottles,16,8,0,15
+08-04-2026,WH1, SKU-201540 ,Apex Kettlebell - White,Fitness,99,18,0,10
+04/08/26,WH2,SKU_201541,Lumen Phone Stand - 100W,Electronics,0,10,14,18
+08-04-2026,WH1,SKU_201542,Orbit Power Bank - 30W / Black,Electronics,110,11,0,
+Apr 08 2026,WH3,SKU-201543,Ion Phone Stand - 30W,Electronics,75,8,81,
+2026-04-08T06:00:00,WH2,sku201544,Ion Desk Lamp - 45W,Electronics,107,16,78,15
+2026/04/08 06:00,WH3,sku201545,,Home,100,,0,15
+08-04-2026,WH3,SKU_201546,Apex Stainless Bottle - 40oz,Bottles,27,21,15,15
+2026/04/08 06:00,WH2, SKU-201547 ,Apex Foam Roller - Coral,Fitness,208,7,29,15
+2026/04/08 06:00,WH3,sku-201548,,Bottles,45,8,0,24
+Apr 08 2026,WH2,sku-201549,Terra Stainless Bottle - 24oz / Forest,Bottles,136,4,28,24
+04/08/26,WH3,SKU201550,Apex Jump Rope - Stone,Fitness,22,8,69,20
+Apr 08 2026,WH3,SKU-201551,Apex Travel Pouch - Navy,Accessories,59,6,26,15
+2026/04/08 06:00,WH1,SKU-201552,Apex Bottle Lid Replacement - 40oz / Graphite,Bottles,81,13,27,15
+2026-04-08T06:00:00,WH1,SKU201553,Pulse Kettlebell,Fitness,86,7,50,20
+2026/04/08 06:00,WH3,SKU-201554,Pulse Kettlebell - Black,Fitness,159,0,80,15
+2026-04-08T06:00:00,WH1,SKU201555,Lumen Desk Lamp - 100W / Forest,Electronics,49,20,0,24
+2026-04-08T06:00:00,WH1,SKU-201556,Summit Hoodie - Small,Apparel,,0,0,18
+2026-04-08T06:00:00,WH3,sku201557,Apex Stainless Bottle - 24oz / Black,Bottles,62,23,36,12
+2026/04/08 06:00,WH1,sku-201558,Apex Jump Rope - Stone,Fitness,103,5,23,20
+2026-04-08T06:00:00,WH2,SKU_201559,,Bottles,75,4,83,15
+2026-04-08T06:00:00,WH3,SKU201560,VoltEdge USB-C Fast Charger - 65W / Graphite,Electronics,51,,0,12
+2026/04/08 06:00,WH1,SKU201561,Pulse Yoga Mat - Stone,Fitness,39,14,0,12
+2026/04/08 06:00,WH2,SKU201562,Pulse Resistance Bands - Black,Fitness,60,3,22,12
+2026-04-08T06:00:00,WH1,SKU_201563,Apex Foam Roller - Black,Fitness,50,20,0,12
+Apr 08 2026,WH1,SKU-201564,VoltEdge Cable Kit - 100W,Electronics,62,6,0,24
+08-04-2026,WH2,SKU-201565,Apex Stainless Bottle - 32oz / White,Bottles,56,1,52,18
+2026-04-08T06:00:00,WH1,SKU-201566,,Bottles,56,11,0,12
+2026-04-08T06:00:00,WH3,SKU201567,Apex Resistance Bands - Graphite,Fitness,142,12,0,12
+2026-04-08T06:00:00,WH3,SKU201568,Ion USB-C Fast Charger - 100W,Electronics,43,15,33,12
+2026-04-08T06:00:00,WH3,SKU_201569,Terra Stainless Bottle - 32oz / Graphite,Bottles,55,15,0,24
+2026-04-08T06:00:00,WH3,SKU-201570,Summit Running Socks - Large / 2 Pack,Apparel,139,14,19,12
+04/08/26,WH1,SKU201571,Ion Power Bank - 100W / Graphite,Electronics,3,10,0,24
+2026/04/08 06:00,WH2, SKU-201572 ,Lumen Desk Organizer,Home,52,10,34,12
+2026-04-08T06:00:00,WH2, SKU-201573 ,Boreal Performance Tee - Large / Forest,Apparel,106,2,0,18
+2026-04-08T06:00:00,WH1,SKU-201574,Northwind Desk Organizer,Home,44,10,0,15
+2026-04-08T06:00:00,WH3,SKU-201575,Apex Jump Rope - Navy,Fitness,31,6,42,12
+04/08/26,WH1,SKU_201576,Summit Kettlebell,Fitness,1,4,15,10
+2026-04-08T06:00:00,WH2,SKU-201577,,Electronics,,0,60,18
+2026-04-08T06:00:00,WH1,SKU-201578,Ion USB-C Fast Charger - 65W / Graphite,Electronics,250,2,54,15
+2026-04-08T06:00:00,WH2,SKU-201579,VoltEdge Cable Kit - 30W / Navy,Electronics,80,6,,15
+2026-04-08T06:00:00,WH3, SKU-201580 ,VoltEdge Phone Stand - 45W / White,Electronics,55,8,,15
+Apr 08 2026,WH3,SKU-201581,Terra Bottle Lid Replacement - 24oz / Black,Bottles,111,13,0,12
+Apr 08 2026,WH1,SKU_201582,Orbit Accessory Kit - White,Accessories,95,24,,8
+2026/04/08 06:00,WH3,SKU-201583,Summit Beanie - Medium / White,Apparel,65,4,0,10
+2026-04-08T06:00:00,WH3,SKU201584,Terra Kids Bottle - 24oz / Coral,Bottles,97,13,0,18
+2026/04/08 06:00,WH3,SKU201585,Summit Jump Rope - Forest,Fitness,167,,0,
+2026-04-08T06:00:00,WH2,SKU-201586,,Home,237,10,0,8
+2026-04-08T06:00:00,WH1,SKU-201587,Ion Desk Lamp - 20W,Electronics,145,,26,15
+2026-04-08T06:00:00,WH1,SKU201588,Apex Bottle Lid Replacement - 32oz,Bottles,22,5,47,24
+2026-04-08T06:00:00,WH1,SKU_201589,Apex Travel Pouch - Graphite / 2 Pack,Accessories,95,12,,10
+2026-04-08T06:00:00,WH3, SKU-201590 ,Ion Desk Lamp - 45W / White,Electronics,90,15,0,12
+2026/04/08 06:00,WH2,sku201591,Lumen Desk Organizer,Home,30,,,15
+2026-04-08T06:00:00,WH1,SKU-201592,,Electronics,88,20,29,24
+2026-04-08T06:00:00,WH1,SKU_201593,Apex Kettlebell - Graphite,Fitness,33,9,84,10
+08-04-2026,WH3,sku201594,Terra Insulated Bottle - 18oz,Bottles,100,2,47,24
+2026-04-08T06:00:00,WH1,SKU201595,Apex Bottle Lid Replacement - 18oz / Graphite,Bottles,66,12,,15
+2026-04-08T06:00:00,WH3,SKU_201596,Terra Stainless Bottle - 24oz / Sand,Bottles,115,8,149,24
+Apr 08 2026,WH3,SKU-201597,Lumen Power Bank - 100W,Electronics,3,23,24,15
+04/08/26,WH1, SKU-201598 ,Boreal Hoodie - Small,Apparel,85,16,0,12
+2026-04-08T06:00:00,WH2,SKU201599,Terra Insulated Bottle - 32oz / Stone,Bottles,6,19,0,15
+2026-04-08T06:00:00,WH3,sku-201600,Apex Travel Pouch - Black / 5 Pack,Accessories,61,,0,15
+2026-04-08T06:00:00,WH2,SKU-201601,Apex Yoga Mat - Navy,Fitness,105,,0,10
+2026/04/08 06:00,WH1,SKU201602,Summit Kettlebell,Fitness,23,12,0,15
+2026-04-08T06:00:00,WH1,sku-201603,Apex Bottle Lid Replacement - 40oz,Bottles,11,15,0,18
+Apr 08 2026,WH2,SKU-201604,Terra Bottle Lid Replacement - 24oz / White,Bottles,60,9,0,18
+2026-04-08T06:00:00,WH2,SKU-201605,Terra Lunch Bag - Navy,Home,15,1,0,15
+2026-04-08T06:00:00,WH3,sku201606,,Accessories,115,19,,12
+Apr 08 2026,WH2, SKU-201607 ,VoltEdge Cable Kit - 65W / Forest,Electronics,73,15,,12
+2026-04-08T06:00:00,WH2,sku-201608,Orbit Phone Stand - 100W,Electronics,56,6,19,18
+04/08/26,WH3,SKU201609,Terra Running Socks - Medium,Apparel,27,16,7,15
+04/08/26,WH1, SKU-201610 ,Summit Resistance Bands - White,Fitness,38,21,51,
+04/08/26,WH1,sku-201611,Apex Foam Roller - Graphite,Fitness,66,17,0,20
+2026-04-08T06:00:00,WH3,SKU201612,Pulse Foam Roller - Graphite,Fitness,104,17,60,20
+2026-04-08T06:00:00,WH2,SKU201613,Nimbus Accessory Kit - Forest / 2 Pack,Accessories,95,11,0,15
+2026-04-08T06:00:00,WH1,SKU201614,,Fitness,177,14,0,15
+2026-04-08T06:00:00,WH3,SKU201615,Boreal Beanie - Small / Forest / 1 Pack,Apparel,136,14,0,12
+2026-04-08T06:00:00,WH2,sku-201616,Orbit Accessory Kit,Accessories,144,0,9,10
+2026-04-08T06:00:00,WH3,SKU-201617,Terra Stainless Bottle - 32oz / Graphite,Bottles,23,12,26,18
+Apr 08 2026,WH1,SKU201618,Ion USB-C Fast Charger - 65W,Electronics,56,4,0,15
+Apr 08 2026,WH2,SKU201619,Summit Kettlebell,Fitness,49,10,28,15
+2026-04-08T06:00:00,WH2,SKU201620,Pulse Resistance Bands,Fitness,245,0,0,12
+2026-04-08T06:00:00,WH3,SKU201621,Orbit Desk Lamp - 65W,Electronics,307,16,0,15
+2026-04-08T06:00:00,WH1,SKU_201622,Lumen Storage Bin - Graphite,Home,0,0,69,8
+2026/04/08 06:00,WH3,SKU_201623,Apex Kettlebell - Coral,Fitness,287,8,53,12
+2026-04-08T06:00:00,WH3,SKU201624,Summit Trail Cap - Small,Apparel,80,0,66,15
+Apr 08 2026,WH1,sku-201625,Nimbus Hoodie - Medium / Forest,Apparel,40,12,20,10
+04/08/26,WH1,sku-201626,Orbit Replacement Lid - 2 Pack,Accessories,55,21,0,10
+2026-04-08T06:00:00,WH1,SKU201627,Terra Stainless Bottle - 18oz / Sand,Bottles,0,14,81,15
+2026-04-08T06:00:00,WH1,SKU-201628,Lumen Travel Mug - Black,Home,141,21,16,8
+2026/04/08 06:00,WH3,SKU201629,Boreal Beanie - Small / Stone,Apparel,186,11,28,18
+Apr 08 2026,WH1,SKU_201630,Terra Kids Bottle - 40oz,Bottles,90,5,61,24
+Apr 08 2026,WH1,sku-201631,,Electronics,161,18,15,15
+2026-04-08T06:00:00,WH3,SKU201632,Lumen Phone Stand - 65W,Electronics,59,11,26,15
+08-04-2026,WH3,SKU201633,Orbit Power Bank - 20W / Navy,Electronics,43,15,7,24
+2026/04/08 06:00,WH3,SKU_201634,Apex Bottle Lid Replacement - 18oz,Bottles,51,0,0,18
+Apr 08 2026,WH3, SKU-201635 ,,Apparel,29,8,0,12
+2026/04/08 06:00,WH2,SKU201636,Orbit Cable Kit - 20W / Coral,Electronics,27,7,5,18
+2026-04-08T06:00:00,WH1,SKU-201637,VoltEdge Phone Stand - 20W,Electronics,111,,0,18
+2026-04-08T06:00:00,WH3, SKU-201638 ,Summit Performance Tee - Large / Coral,Apparel,87,,0,12
+2026-04-08T06:00:00,WH1, SKU-201639 ,Summit Yoga Mat - Sand,Fitness,2,11,0,12
+2026-04-08T06:00:00,WH1,SKU201640,Summit Yoga Mat,Fitness,45,10,,12
+2026-04-08T06:00:00,WH3,SKU-201641,Terra Trail Cap - Small,Apparel,126,18,0,12
+08-04-2026,WH3,SKU-201642,Terra Bottle Lid Replacement - 32oz,Bottles,56,19,12,18
+2026-04-08T06:00:00,WH3,SKU_201643,Nimbus Carabiner Clip - Black / 1 Pack,Accessories,62,8,22,8
+2026-04-08T06:00:00,WH3,sku201644,Apex Stainless Bottle - 18oz,Bottles,63,13,43,15
+2026/04/08 06:00,WH3,SKU_201645,Nimbus Beanie - Medium,Apparel,86,12,36,12
+Apr 08 2026,WH1,sku201646,Northwind Lunch Bag - White,Home,106,7,0,12
+2026-04-08T06:00:00,WH1,SKU_201647,Terra Bottle Lid Replacement - 24oz / White,Bottles,135,15,15,18
+2026-04-08T06:00:00,WH3,SKU-201648,Orbit Replacement Lid - Graphite,Accessories,13,10,63,8
+2026-04-08T06:00:00,WH2,sku201649,Apex Insulated Bottle - 32oz,Bottles,229,11,0,18
+2026/04/08 06:00,WH2,sku201650,Summit Beanie - Medium / Graphite,Apparel,179,18,39,
+2026-04-08T06:00:00,WH3,SKU-201651,Apex Accessory Kit - Stone,Accessories,39,11,13,15
+2026-04-08T06:00:00,WH2,SKU201652,Terra Storage Bin,Home,150,0,0,8
+08-04-2026,WH2,SKU201653,Northwind Water Pitcher - Stone,Home,32,7,124,12
+Apr 08 2026,WH1,SKU-201654,Orbit Desk Lamp - 45W,Electronics,172,0,14,15
+Apr 08 2026,WH2,SKU-201655,Pulse Resistance Bands,Fitness,32,11,15,12
+2026-04-08T06:00:00,WH2,SKU-201656,,Electronics,5,14,0,12
+2026-04-08T06:00:00,WH1,SKU-201657,Orbit USB-C Fast Charger - 45W,Electronics,116,0,31,18
+2026-04-08T06:00:00,WH1,sku201658,Pulse Kettlebell - Stone,Fitness,70,,,15
+04/08/26,WH2,sku-201659,Apex Stainless Bottle - 18oz,Bottles,105,,52,12
+04/08/26,WH1,SKU201660,Ion Power Bank - 65W / Navy,Electronics,73,17,0,24
+2026-04-08T06:00:00,WH1,sku-201661,Apex Bottle Lid Replacement - 24oz / Navy,Bottles,146,18,0,18
+2026/04/08 06:00,WH3,SKU201662,VoltEdge USB-C Fast Charger - 45W,Electronics,45,13,16,18
+2026-04-08T06:00:00,WH1,sku-201663,Apex Kids Bottle - 18oz / Coral,Bottles,74,5,0,
+2026-04-08T06:00:00,WH2,sku201664,Summit Yoga Mat - Navy,Fitness,51,19,0,12
+2026-04-08T06:00:00,WH1,SKU201665,Summit Beanie - Small / Graphite,Apparel,123,0,112,18
+2026/04/08 06:00,WH3,SKU_201666,Apex Insulated Bottle - 24oz / Black,Bottles,192,11,42,15
+04/08/26,WH1,SKU_201667,,Apparel,166,0,323,10
+08-04-2026,WH3,SKU-201668,VoltEdge Phone Stand - 45W / White,Electronics,75,7,9,15
+04/08/26,WH1,SKU_201669,Northwind Lunch Bag - White,Home,38,3,0,12
+04/08/26,WH1,SKU201670,Boreal Beanie - Small / Sand,Apparel,73,10,26,12
+2026-04-08T06:00:00,WH1,SKU-201671,Apex Yoga Mat - Graphite,Fitness,27,23,9,10
+04/08/26,WH2,SKU201672,Terra Stainless Bottle - 32oz,Bottles,17,5,0,
+2026-04-08T06:00:00,WH3,SKU-201673,Terra Insulated Bottle - 40oz / Forest,Bottles,84,1,0,12
+2026-04-08T06:00:00,WH3,sku201674,Boreal Hoodie - Small / Forest,Apparel,,,0,10
+2026-04-08T06:00:00,WH3,sku201675,Pulse Foam Roller - White,Fitness,31,5,0,10
+08-04-2026,WH1,SKU201676,Apex Kids Bottle - 32oz / Navy,Bottles,43,8,47,24
+Apr 08 2026,WH1,SKU-201677,Summit Trail Cap - Medium / 3 Pack,Apparel,448,15,64,15
+2026-04-08T06:00:00,WH2,SKU201678,Apex Yoga Mat,Fitness,45,16,18,20
+2026/04/08 06:00,WH2,SKU-201679,Nimbus Replacement Lid,Accessories,0,14,0,10
+04/08/26,WH1,SKU201680,Northwind Desk Organizer - Stone,Home,184,9,31,10
+04/08/26,WH3,sku201681,Orbit Cable Kit - 30W / White,Electronics,126,1,0,15
+2026-04-08T06:00:00,WH2,SKU_201682,Lumen Lunch Bag,Home,92,16,16,10
+2026-04-08T06:00:00,WH3, SKU-201683 ,Pulse Yoga Mat,Fitness,31,,0,15
+2026-04-08T06:00:00,WH1,SKU-201684,Apex Accessory Kit - Graphite,Accessories,33,,23,12
+04/08/26,WH1,SKU-201685,Nimbus Accessory Kit - Sand,Accessories,133,0,0,12
+2026-04-08T06:00:00,WH2,SKU-201686,Lumen Desk Organizer,Home,141,5,0,
+2026/04/08 06:00,WH1,sku201687,,Accessories,91,11,0,12
+2026-04-08T06:00:00,WH3,sku201688,,Fitness,74,26,120,12
+2026-04-08T06:00:00,WH2,sku-201689,Lumen Desk Lamp - 65W,Electronics,52,9,0,
+2026-04-08T06:00:00,WH1, SKU-201690 ,Lumen Power Bank - 65W,Electronics,60,,,15
+2026-04-08T06:00:00,WH3,sku-201691,Apex Foam Roller - Stone,Fitness,49,15,77,12
+04/08/26,WH1, SKU-201692 ,Nimbus Travel Pouch - 1 Pack,Accessories,112,24,0,10
+08-04-2026,WH2,SKU201693,Orbit Accessory Kit - Sand,Accessories,143,2,0,
+Apr 08 2026,WH1,SKU-201694,Nimbus Carabiner Clip,Accessories,27,0,,10
+2026-04-08T06:00:00,WH2,SKU-201695,Apex Stainless Bottle - 18oz / Graphite,Bottles,127,13,44,18
+2026-04-08T06:00:00,WH3,SKU_201696,Boreal Hoodie - Large / Navy / 2 Pack,Apparel,99,,0,12
+2026-04-08T06:00:00,WH2,sku-201697,Lumen Lunch Bag - White,Home,8,3,20,15
+2026-04-08T06:00:00,WH1,SKU-201698,Northwind Storage Bin - Navy,Home,59,4,0,15
+2026-04-08T06:00:00,WH3,sku-201699,Apex Kettlebell,Fitness,115,7,0,
+Apr 08 2026,WH2,SKU201700,Apex Bottle Lid Replacement - 32oz / Forest,Bottles,21,,,12
+2026-04-08T06:00:00,WH2,sku201701,Orbit Travel Pouch,Accessories,15,4,0,12
+2026-04-08T06:00:00,WH2,sku-201702,,Accessories,41,8,0,10
+08-04-2026,WH1,SKU201703,Apex Kids Bottle - 32oz,Bottles,40,4,0,18
+2026/04/08 06:00,WH1,SKU_201704,Apex Yoga Mat - Forest,Fitness,47,22,0,15
+04/08/26,WH3,SKU201705,Terra Kids Bottle - 40oz / Stone,Bottles,120,13,10,24
+2026-04-08T06:00:00,WH2,SKU_201706,Summit Kettlebell,Fitness,2,15,0,20
+2026-04-08T06:00:00,WH3,SKU-201707,Apex Replacement Lid - 3 Pack,Accessories,41,17,,10
+2026-04-08T06:00:00,WH3,SKU-201708,Lumen Desk Lamp - 45W / Sand,Electronics,20,,0,18
+2026-04-08T06:00:00,WH2,SKU-201709,Nimbus Trail Cap - Medium,Apparel,254,2,0,10
+2026-04-08T06:00:00,WH2,SKU-201710,Nimbus Trail Cap - Medium / 1 Pack,Apparel,17,20,0,12
+2026-04-08T06:00:00,WH3,SKU201711,Apex Bottle Lid Replacement - 24oz,Bottles,,12,47,12
+2026-04-08T06:00:00,WH1,sku-201712,Pulse Foam Roller - Black,Fitness,79,7,23,12
+08-04-2026,WH1,SKU201713,Lumen Phone Stand - 30W,Electronics,148,5,0,18
+Apr 08 2026,WH3,SKU-201714,Apex Replacement Lid - Navy,Accessories,42,9,11,12
+2026-04-08T06:00:00,WH1, SKU-201715 ,Apex Foam Roller - Stone,Fitness,125,12,0,20
+Apr 08 2026,WH3, SKU-201716 ,Summit Trail Cap - Small / Sand,Apparel,160,5,14,18
+04/08/26,WH1,SKU-201717,,Home,20,3,10,10
+2026-04-08T06:00:00,WH1,SKU201718,Boreal Performance Tee - Small / Navy / 1 Pack,Apparel,77,3,0,10
+2026/04/08 06:00,WH3,SKU201719,Northwind Water Pitcher,Home,18,5,31,15
+2026-04-08T06:00:00,WH2, SKU-201720 ,Apex Stainless Bottle - 40oz / Forest,Bottles,67,1,0,12
+Apr 08 2026,WH1,SKU_201721,,Home,136,8,43,15
+04/08/26,WH2,SKU_201722,Summit Resistance Bands,Fitness,193,9,,20
+2026/04/08 06:00,WH2,SKU_201723,Apex Jump Rope,Fitness,0,3,14,15
+2026/04/08 06:00,WH3,SKU_201724,Terra Performance Tee - Large,Apparel,46,42,31,15
+2026-04-08T06:00:00,WH3,SKU_201725,Apex Resistance Bands - Coral,Fitness,70,0,,12
+2026-04-08T06:00:00,WH2,SKU-201726,Terra Desk Organizer - Coral,Home,65,3,0,12
+2026/04/08 06:00,WH1,SKU201727,Northwind Desk Organizer - Graphite,Home,48,5,137,
+2026-04-08T06:00:00,WH3,SKU201728,Nimbus Running Socks - Small / Navy,Apparel,161,7,55,18
+2026-04-08T06:00:00,WH3,sku-201729,Lumen Water Pitcher - Graphite,Home,47,4,9,12
+04/08/26,WH1,SKU201730,Apex Travel Pouch - Sand,Accessories,63,12,41,10
+Apr 08 2026,WH1,sku201731,Summit Resistance Bands,Fitness,139,9,0,12
+Apr 08 2026,WH2,SKU-201732,Nimbus Running Socks - Large / White / 5 Pack,Apparel,6,0,12,10
+2026-04-08T06:00:00,WH2,SKU201733,Nimbus Carabiner Clip - White,Accessories,57,,,12
+2026-04-08T06:00:00,WH2,sku-201734,Boreal Beanie - Small / Black,Apparel,53,19,14,15
+2026/04/08 06:00,WH1,SKU_201735,Apex Carabiner Clip - Navy / 1 Pack,Accessories,41,28,94,8
+2026-04-08T06:00:00,WH2,SKU-201736,Pulse Yoga Mat - Navy,Fitness,89,12,,20
+2026-04-08T06:00:00,WH2,sku201737,VoltEdge Power Bank - 45W / Black,Electronics,67,9,11,18
+2026-04-08T06:00:00,WH1,SKU201738,Terra Kids Bottle - 18oz / Navy,Bottles,117,0,61,24
+04/08/26,WH2,sku-201739,Apex Bottle Lid Replacement - 32oz,Bottles,386,13,0,12
+2026-04-08T06:00:00,WH2,SKU201740,Nimbus Replacement Lid - Black,Accessories,90,10,94,10
+2026-04-08T06:00:00,WH1,SKU-201741,Orbit Carabiner Clip,Accessories,1,8,22,15
+2026-04-08T06:00:00,WH3,SKU_201742,Apex Carabiner Clip - Stone,Accessories,49,0,43,8
+08-04-2026,WH3,sku-201743,Orbit Replacement Lid - Graphite,Accessories,40,22,0,8
+2026/04/08 06:00,WH2,SKU201744,Summit Trail Cap - Medium,Apparel,125,12,0,18
+2026-04-08T06:00:00,WH2,SKU201745,Orbit Power Bank - 65W / Graphite,Electronics,49,18,5,24
+2026-04-08T06:00:00,WH1,SKU-201746,Lumen Storage Bin,Home,26,19,23,10
+2026/04/08 06:00,WH1,SKU_201747,Apex Accessory Kit - Navy / 2 Pack,Accessories,80,14,59,10
+Apr 08 2026,WH1,sku201748,Apex Accessory Kit - Stone,Accessories,87,0,,8
+2026-04-08T06:00:00,WH3,SKU201749,Pulse Yoga Mat - Coral,Fitness,132,14,35,15
+2026-04-08T06:00:00,WH1,sku-201750,Apex Resistance Bands,Fitness,54,17,0,20
+2026-04-08T06:00:00,WH1, SKU-201751 ,Apex Insulated Bottle - 24oz / White,Bottles,21,11,66,15
+Apr 08 2026,WH3,sku201752,Apex Jump Rope - Stone,Fitness,186,10,31,15
+2026-04-08T06:00:00,WH1,SKU_201753,Apex Foam Roller,Fitness,70,18,56,15
+2026-04-08T06:00:00,WH1,SKU_201754,Lumen USB-C Fast Charger - 20W,Electronics,69,17,0,24
+2026/04/08 06:00,WH2,SKU-201755,Apex Yoga Mat - White,Fitness,54,15,0,
+04/08/26,WH3,sku-201756,Ion Power Bank - 45W / Navy,Electronics,15,17,15,15
+2026/04/08 06:00,WH3,sku201757,Boreal Performance Tee - Small,Apparel,282,3,35,10
+2026-04-08T06:00:00,WH1,SKU-201758,Apex Bottle Lid Replacement - 40oz,Bottles,4,3,9,18
+2026-04-08T06:00:00,WH2,SKU201759,Ion Cable Kit - 20W / Navy,Electronics,11,12,24,
+Apr 08 2026,WH3,SKU-201760,Nimbus Hoodie - Large / Sand / 1 Pack,Apparel,128,9,0,18
+2026-04-08T06:00:00,WH1,SKU201761,Boreal Performance Tee - Small / Stone,Apparel,14,21,5,18
+2026-04-08T06:00:00,WH3,sku201762,Orbit USB-C Fast Charger - 20W / Black,Electronics,49,9,0,15
+08-04-2026,WH2,SKU_201763,Lumen Storage Bin - Graphite,Home,40,,0,10
+2026-04-08T06:00:00,WH2,SKU-201764,Apex Yoga Mat - Forest,Fitness,0,8,0,12
+2026-04-08T06:00:00,WH1,SKU201765,Orbit Travel Pouch - Coral / 5 Pack,Accessories,69,15,,15
+2026-04-08T06:00:00,WH2,SKU-201766,VoltEdge Phone Stand - 20W / Forest,Electronics,27,15,102,12
+2026-04-08T06:00:00,WH3,sku-201767,Northwind Lunch Bag - Sand,Home,253,6,31,15
+2026-04-08T06:00:00,WH3,SKU_201768,Boreal Running Socks - Large / Navy / 1 Pack,Apparel,56,7,0,15
+2026-04-08T06:00:00,WH1,SKU201769,Ion USB-C Fast Charger - 45W,Electronics,71,29,0,24
+2026-04-08T06:00:00,WH3,SKU-201770,Apex Bottle Lid Replacement - 18oz / Graphite,Bottles,44,11,28,18
+2026/04/08 06:00,WH3,SKU201771,Pulse Yoga Mat - Coral,Fitness,41,13,44,15
+2026/04/08 06:00,WH3, SKU-201772 ,Terra Insulated Bottle - 32oz,Bottles,12,12,0,24
+2026/04/08 06:00,WH3, SKU-201773 ,Pulse Kettlebell,Fitness,57,5,,12
+2026-04-08T06:00:00,WH1,SKU201774,Orbit Accessory Kit,Accessories,36,14,73,12
+2026-04-08T06:00:00,WH3,sku-201775,Nimbus Trail Cap - Medium,Apparel,83,8,0,18
+2026-04-08T06:00:00,WH2, SKU-201776 ,Terra Travel Mug,Home,62,3,0,12
+2026-04-08T06:00:00,WH1,SKU201777,Terra Bottle Lid Replacement - 24oz / Forest,Bottles,33,19,0,24
+2026/04/08 06:00,WH1,SKU_201778,Nimbus Performance Tee - Large / 2 Pack,Apparel,47,0,27,18
+2026/04/08 06:00,WH1,sku-201779,Terra Bottle Lid Replacement - 24oz / Graphite,Bottles,56,4,0,18
+2026-04-08T06:00:00,WH3,SKU201780,Summit Hoodie - Medium / Black,Apparel,93,16,22,12
+2026/04/08 06:00,WH1,SKU_201781,Summit Running Socks - Small / Coral,Apparel,167,0,44,18
+04/08/26,WH2,SKU-201782,Terra Lunch Bag,Home,67,4,13,8
+2026-04-08T06:00:00,WH2,SKU-201783,Pulse Jump Rope - Graphite,Fitness,195,0,10,12
+04/08/26,WH3,SKU-201784,Ion Cable Kit - 65W / Graphite,Electronics,30,2,38,12
+2026/04/08 06:00,WH2,SKU-201785,Northwind Water Pitcher - Graphite,Home,103,28,38,
+04/08/26,WH2,SKU-201786,Apex Carabiner Clip,Accessories,17,13,0,12
+04/08/26,WH3,SKU201787,Lumen Water Pitcher - Black,Home,104,,42,8
+2026-04-08T06:00:00,WH1,SKU-201788,,Accessories,11,,35,10
+2026-04-08T06:00:00,WH3,SKU_201789,Ion Desk Lamp - 100W / Black,Electronics,45,6,25,18
+2026/04/08 06:00,WH2,SKU201790,Lumen Desk Organizer - Navy,Home,124,23,21,8
+2026-04-08T06:00:00,WH3,sku201791,Terra Hoodie - Medium / Graphite / 2 Pack,Apparel,25,1,0,10
+2026-04-08T06:00:00,WH2,SKU-201792,Lumen Desk Lamp - 20W / Sand,Electronics,80,17,4,18
+2026-04-08T06:00:00,WH1, SKU-201793 ,VoltEdge Cable Kit - 30W / Stone,Electronics,193,17,26,24
+04/08/26,WH3,SKU-201794,Summit Trail Cap - Large / Forest / 5 Pack,Apparel,58,0,10,
+Apr 08 2026,WH3,SKU201795,Orbit Cable Kit - 30W,Electronics,171,0,110,24
+04/08/26,WH2,SKU-201796,Terra Performance Tee - Large,Apparel,72,34,72,10
+2026/04/08 06:00,WH2,SKU_201797,Nimbus Hoodie - Large / 5 Pack,Apparel,128,3,92,10
+2026-04-08T06:00:00,WH1,SKU_201798,,Electronics,98,13,0,24
+2026-04-08T06:00:00,WH1,SKU_201799,Orbit Carabiner Clip - Stone,Accessories,43,13,0,15
+04/08/26,WH2, SKU-201800 ,Summit Yoga Mat - Graphite,Fitness,20,15,8,
+2026-04-08T06:00:00,WH3,SKU201801,Ion Power Bank - 100W / Black,Electronics,179,9,25,18
+2026-04-08T06:00:00,WH1, SKU-201802 ,Terra Insulated Bottle - 24oz / Forest,Bottles,47,3,0,24
+Apr 08 2026,WH2,SKU-201803,Terra Lunch Bag - White,Home,68,30,25,12
+2026-04-08T06:00:00,WH3,SKU201804,Summit Kettlebell - Graphite,Fitness,41,14,0,15
+2026-04-08T06:00:00,WH1,SKU-201805,Terra Kids Bottle - 40oz,Bottles,5,0,4,15
+2026-04-08T06:00:00,WH3, SKU-201806 ,Terra Hoodie - Small / 2 Pack,Apparel,96,9,64,12
+2026-04-08T06:00:00,WH2,SKU-201807,,Apparel,22,8,0,18
+2026-04-08T06:00:00,WH3,sku-201808,Nimbus Travel Pouch - Navy,Accessories,3,0,94,10
+2026-04-08T06:00:00,WH2,sku201809,Summit Hoodie - Large / Navy,Apparel,295,1,0,
+2026/04/08 06:00,WH1,SKU-201810,Pulse Yoga Mat,Fitness,39,15,,10
+2026-04-08T06:00:00,WH3,SKU201811,Apex Bottle Lid Replacement - 40oz / Navy,Bottles,96,6,0,18
+Apr 08 2026,WH1,sku-201812,Orbit Power Bank - 45W / Sand,Electronics,101,19,0,18
+2026-04-08T06:00:00,WH3,SKU201813,Terra Stainless Bottle - 40oz / White,Bottles,10,15,0,12
+2026/04/08 06:00,WH1,SKU201814,Northwind Travel Mug - Sand,Home,40,,0,8
+2026-04-08T06:00:00,WH3,SKU201815,Apex Accessory Kit - White / 5 Pack,Accessories,134,14,33,15
+2026/04/08 06:00,WH3,SKU-201816,Nimbus Accessory Kit - Sand,Accessories,43,1,0,12
+2026-04-08T06:00:00,WH1,sku-201817,Lumen Power Bank - 100W / Graphite,Electronics,32,16,0,24
+2026/04/08 06:00,WH2,SKU-201818,Terra Bottle Lid Replacement - 32oz,Bottles,29,7,66,15
+2026-04-08T06:00:00,WH2,sku201819,Lumen Phone Stand - 100W / Coral,Electronics,42,0,27,
+2026-04-08T06:00:00,WH1,SKU-201820,Summit Foam Roller - Stone,Fitness,117,1,16,12
+04/08/26,WH1,SKU_201821,,Apparel,64,16,0,18
+2026/04/08 06:00,WH3,sku201822,Lumen Cable Kit - 100W,Electronics,44,6,0,18
+04/08/26,WH3,SKU-201823,Pulse Jump Rope,Fitness,80,11,77,15
+2026/04/08 06:00,WH3,SKU_201824,Pulse Yoga Mat - Graphite,Fitness,12,16,16,10
+2026-04-08T06:00:00,WH1,sku201825,Apex Carabiner Clip - Navy / 3 Pack,Accessories,,7,154,8
+2026-04-08T06:00:00,WH1,SKU-201826,Orbit Carabiner Clip,Accessories,94,16,0,12
+2026-04-08T06:00:00,WH2,SKU201827,VoltEdge Cable Kit - 100W,Electronics,86,11,151,15
+04/08/26,WH1,sku-201828,Terra Lunch Bag - Black,Home,132,12,0,
+2026-04-08T06:00:00,WH2, SKU-201829 ,Lumen Water Pitcher - Stone,Home,,9,132,8
+08-04-2026,WH3,SKU-201830,Pulse Resistance Bands - Sand,Fitness,36,0,,10
+2026-04-08T06:00:00,WH1,SKU201831,Orbit Replacement Lid - Coral,Accessories,89,24,0,10
+08-04-2026,WH3,SKU201832,Summit Kettlebell - Black,Fitness,74,,46,12
+Apr 08 2026,WH1,SKU201833,Apex Resistance Bands,Fitness,88,4,0,15
+2026-04-08T06:00:00,WH3,SKU201834,Terra Beanie - Medium / Stone,Apparel,73,0,0,12
+Apr 08 2026,WH3, SKU-201835 ,Apex Stainless Bottle - 18oz / Forest,Bottles,53,6,111,24
+2026-04-08T06:00:00,WH2,SKU-201836,Lumen Storage Bin - Graphite,Home,20,9,0,10
+2026-04-08T06:00:00,WH3,SKU-201837,Northwind Lunch Bag - Navy,Home,,0,0,12
+2026-04-08T06:00:00,WH2, SKU-201838 ,Northwind Storage Bin,Home,48,24,64,8
+2026-04-08T06:00:00,WH3,SKU201839,Pulse Resistance Bands - Black,Fitness,52,,5,
+2026/04/08 06:00,WH1,SKU-201840,Lumen USB-C Fast Charger - 20W,Electronics,110,13,0,12
+2026-04-08T06:00:00,WH1,SKU201841,Summit Yoga Mat - White,Fitness,129,9,175,15
+2026-04-08T06:00:00,WH3,SKU-201842,Nimbus Travel Pouch - Graphite / 5 Pack,Accessories,86,,57,15
+2026-04-08T06:00:00,WH1,SKU_201843,,Fitness,68,0,0,15
+2026-04-08T06:00:00,WH3,sku-201844,Northwind Water Pitcher - Navy,Home,81,17,0,10
+2026-04-08T06:00:00,WH3,sku201845,,Home,27,6,57,8
+Apr 08 2026,WH2,SKU-201846,Orbit Travel Pouch,Accessories,53,0,0,8
+2026-04-08T06:00:00,WH1,SKU-201847,Nimbus Accessory Kit - Graphite,Accessories,179,17,0,15
+2026-04-08T06:00:00,WH2,sku-201848,Pulse Resistance Bands,Fitness,39,14,0,20
+2026-04-08T06:00:00,WH1,SKU_201849,Summit Kettlebell - Graphite,Fitness,87,9,27,12
+Apr 08 2026,WH2,SKU-201850,Lumen Cable Kit - 20W / Stone,Electronics,126,0,0,12
+2026-04-08T06:00:00,WH1,sku-201851,Apex Bottle Lid Replacement - 40oz / Stone,Bottles,61,3,0,18
+Apr 08 2026,WH3,SKU201852,Nimbus Accessory Kit - Sand,Accessories,22,27,0,12
+2026-04-08T06:00:00,WH1,SKU201853,Orbit Replacement Lid,Accessories,84,12,0,12
+08-04-2026,WH1,SKU201854,,Electronics,24,,15,
+04/08/26,WH2, SKU-201855 ,Apex Kids Bottle - 18oz,Bottles,34,5,34,
+08-04-2026,WH3, SKU-201856 ,Apex Kids Bottle - 40oz,Bottles,72,9,0,15
+2026/04/08 06:00,WH1,sku-201857,Terra Travel Mug - Navy,Home,14,8,11,10
+2026-04-08T06:00:00,WH3,sku201858,Apex Accessory Kit - Graphite,Accessories,86,0,0,15
+08-04-2026,WH2,SKU201859,Terra Water Pitcher - Navy,Home,15,14,206,15
+04/08/26,WH2,sku-201860,Nimbus Performance Tee - Large / Graphite / 2 Pack,Apparel,86,5,,15
+2026/04/08 06:00,WH2,sku201861,Summit Jump Rope - White,Fitness,105,15,26,20
+2026-04-08T06:00:00,WH3,SKU201862,Pulse Yoga Mat - Black,Fitness,297,13,6,12
+2026-04-08T06:00:00,WH3, SKU-201863 ,Apex Insulated Bottle - 40oz / Coral,Bottles,87,13,,15
+2026-04-08T06:00:00,WH2,sku-201864,Terra Storage Bin - Coral,Home,195,12,,8
+2026-04-08T06:00:00,WH2, SKU-201865 ,Summit Kettlebell - Sand,Fitness,69,0,12,10
+2026-04-08T06:00:00,WH1,SKU-201866,Apex Carabiner Clip,Accessories,65,2,0,12
+2026/04/08 06:00,WH3,sku201867,Terra Insulated Bottle - 40oz,Bottles,63,,56,15
+2026-04-08T06:00:00,WH1,SKU-201868,Terra Running Socks - Large / Stone,Apparel,93,11,148,18
+08-04-2026,WH2,sku-201869,Apex Replacement Lid,Accessories,155,9,0,12
+2026-04-08T06:00:00,WH1,SKU201870,Pulse Yoga Mat - Graphite,Fitness,9,10,36,15
+04/08/26,WH2, SKU-201871 ,Orbit Travel Pouch - 5 Pack,Accessories,,17,3,10
+2026-04-08T06:00:00,WH1,SKU201872,Nimbus Trail Cap - Small / Coral,Apparel,135,0,,18
+Apr 08 2026,WH2,SKU201873,Terra Stainless Bottle - 40oz / Coral,Bottles,27,0,0,12
+08-04-2026,WH1,SKU-201874,Pulse Foam Roller - Black,Fitness,76,2,25,20
+Apr 08 2026,WH3,SKU201875,Apex Bottle Lid Replacement - 24oz / Sand,Bottles,108,7,0,
+2026-04-08T06:00:00,WH3,SKU-201876,Pulse Kettlebell - White,Fitness,48,9,29,20
+2026-04-08T06:00:00,WH1,sku-201877,Summit Kettlebell - Navy,Fitness,14,12,0,10
+2026/04/08 06:00,WH1,SKU-201878,Terra Lunch Bag - Graphite,Home,275,9,33,8
+Apr 08 2026,WH2,SKU201879,Apex Jump Rope - Black,Fitness,55,4,0,
+Apr 08 2026,WH3,SKU-201880,Northwind Water Pitcher,Home,349,4,0,10
+Apr 08 2026,WH3,sku-201881,Nimbus Hoodie - Large / Forest,Apparel,8,6,,18
+2026-04-08T06:00:00,WH3,SKU_201882,,Accessories,134,17,21,
+2026-04-08T06:00:00,WH3,sku201883,Pulse Foam Roller - Stone,Fitness,60,7,0,12
+2026/04/08 06:00,WH2,sku201884,Terra Water Pitcher - Graphite,Home,43,6,34,10
+08-04-2026,WH1,SKU201885,Summit Foam Roller,Fitness,93,10,0,
+08-04-2026,WH3, SKU-201886 ,Nimbus Hoodie - Large / Stone / 1 Pack,Apparel,83,7,31,10
+04/08/26,WH1,SKU-201887,Apex Stainless Bottle - 40oz / Sand,Bottles,58,0,64,12
+2026-04-08T06:00:00,WH2,SKU-201888,Nimbus Carabiner Clip - Forest,Accessories,42,,0,10
+2026-04-08T06:00:00,WH3,SKU201889,Summit Foam Roller,Fitness,49,0,0,15
+04/08/26,WH2,sku-201890,Orbit Accessory Kit - Coral,Accessories,20,8,116,12
+2026-04-08T06:00:00,WH2,SKU201891,Orbit Accessory Kit - Sand,Accessories,86,12,0,15
+Apr 08 2026,WH2,sku-201892,Terra Bottle Lid Replacement - 32oz / Forest,Bottles,126,14,10,24
+2026-04-08T06:00:00,WH1,SKU-201893,Apex Insulated Bottle - 40oz,Bottles,2,0,33,15
+2026/04/08 06:00,WH2,SKU201894,Ion USB-C Fast Charger - 100W / Stone,Electronics,102,10,13,24
+2026-04-08T06:00:00,WH1, SKU-201895 ,Terra Lunch Bag,Home,11,10,,12
+Apr 08 2026,WH2,sku201896,Pulse Jump Rope,Fitness,50,9,13,10
+04/08/26,WH3,SKU201897,VoltEdge USB-C Fast Charger - 45W / Black,Electronics,65,0,0,18
+2026-04-08T06:00:00,WH3,SKU201898,Apex Insulated Bottle - 24oz / Navy,Bottles,73,11,0,18
+2026/04/08 06:00,WH3,SKU-201899,Ion Power Bank - 100W,Electronics,80,18,26,
+Apr 08 2026,WH1, SKU-201900 ,Apex Replacement Lid - Navy,Accessories,77,,0,10
+2026-04-08T06:00:00,WH1,SKU_201901,Lumen Lunch Bag - Navy,Home,108,8,67,12
+2026/04/08 06:00,WH1, SKU-201902 ,Terra Bottle Lid Replacement - 32oz / Black,Bottles,72,17,0,15
+2026-04-08T06:00:00,WH2,sku201903,Terra Kids Bottle - 18oz,Bottles,145,16,31,18
+2026/04/08 06:00,WH3,SKU201904,Orbit Cable Kit - 30W,Electronics,69,15,30,18
+2026-04-08T06:00:00,WH1,SKU201905,Nimbus Trail Cap - Medium / White / 5 Pack,Apparel,86,5,36,18
+08-04-2026,WH2,sku-201906,Nimbus Hoodie - Medium / Stone,Apparel,93,5,0,15
+2026-04-08T06:00:00,WH1, SKU-201907 ,Lumen Desk Organizer - Forest,Home,40,6,0,15
+04/08/26,WH1,sku201908,Boreal Beanie - Medium / Sand,Apparel,24,8,13,
+2026-04-08T06:00:00,WH2, SKU-201909 ,,Home,,18,0,10
+08-04-2026,WH3,SKU-201910,Summit Resistance Bands - Forest,Fitness,69,12,9,12
+2026-04-08T06:00:00,WH2,sku-201911,,Bottles,79,18,25,24
+2026-04-08T06:00:00,WH1,SKU-201912,Nimbus Hoodie - Medium,Apparel,108,0,36,15
+2026/04/08 06:00,WH3,sku201913,Apex Kettlebell,Fitness,161,20,,12
+2026-04-08T06:00:00,WH1, SKU-201914 ,Northwind Lunch Bag,Home,59,8,25,8
+2026-04-08T06:00:00,WH2,SKU201915,Apex Accessory Kit - 1 Pack,Accessories,91,6,0,10
+2026-04-08T06:00:00,WH3,SKU-201916,Lumen Desk Organizer - White,Home,50,22,118,10
+08-04-2026,WH2, SKU-201917 ,,Fitness,77,17,138,10
+2026-04-08T06:00:00,WH1, SKU-201918 ,Orbit Cable Kit - 100W / Graphite,Electronics,116,16,52,15
+04/08/26,WH1,SKU_201919,Terra Stainless Bottle - 18oz,Bottles,247,12,0,15
+2026-04-08T06:00:00,WH2,SKU-201920,Apex Yoga Mat - Navy,Fitness,23,15,19,12
+04/08/26,WH2,SKU201921,,Accessories,163,13,18,8
+Apr 08 2026,WH3,SKU201922,Apex Kettlebell - Stone,Fitness,36,0,21,12
+2026-04-08T06:00:00,WH1,SKU_201923,Lumen Cable Kit - 100W,Electronics,309,0,0,18
+2026/04/08 06:00,WH3,sku201924,Pulse Jump Rope - Black,Fitness,199,30,0,20
+04/08/26,WH2,SKU201925,Nimbus Performance Tee - Small / Graphite / 1 Pack,Apparel,,15,136,12
+2026-04-08T06:00:00,WH2,sku-201926,Northwind Lunch Bag - White,Home,80,12,,8
+2026-04-08T06:00:00,WH1,SKU201927,Nimbus Replacement Lid - Black,Accessories,103,1,33,10
+2026-04-08T06:00:00,WH1, SKU-201928 ,Nimbus Travel Pouch - Stone,Accessories,,8,0,12
+2026-04-08T06:00:00,WH2,sku-201929,Boreal Hoodie - Medium,Apparel,32,4,94,18
+2026/04/08 06:00,WH2,sku-201930,Northwind Lunch Bag - Coral,Home,47,3,80,15
+2026-04-08T06:00:00,WH2,SKU-201931,Apex Travel Pouch - Stone,Accessories,36,17,0,10
+04/08/26,WH2,SKU201932,Terra Stainless Bottle - 32oz,Bottles,131,8,0,18
+08-04-2026,WH2, SKU-201933 ,Summit Running Socks - Small / Sand / 5 Pack,Apparel,152,19,33,18
+2026-04-08T06:00:00,WH1,sku-201934,Apex Bottle Lid Replacement - 40oz,Bottles,127,2,0,24
+Apr 08 2026,WH3, SKU-201935 ,Apex Kids Bottle - 40oz,Bottles,45,12,3,24
+Apr 08 2026,WH1, SKU-201936 ,VoltEdge Power Bank - 100W,Electronics,37,22,24,18
+2026-04-08T06:00:00,WH2,SKU_201937,Ion Power Bank - 65W,Electronics,71,4,20,15
+2026-04-08T06:00:00,WH3, SKU-201938 ,Terra Water Pitcher - White,Home,5,25,,15
+04/08/26,WH3,sku-201939,Terra Storage Bin,Home,71,14,0,
+2026-04-08T06:00:00,WH2,SKU201940,Nimbus Hoodie - Medium / Sand,Apparel,0,0,12,12
+2026-04-08T06:00:00,WH3,sku-201941,Nimbus Replacement Lid - Stone / 1 Pack,Accessories,,12,11,15
+2026-04-08T06:00:00,WH3,SKU201942,Apex Kids Bottle - 40oz / Forest,Bottles,150,5,19,24
+2026/04/08 06:00,WH3,sku-201943,Ion Desk Lamp - 20W / Graphite,Electronics,2,11,93,12
+2026-04-08T06:00:00,WH1, SKU-201944 ,Apex Yoga Mat - Stone,Fitness,64,6,73,20
+2026-04-08T06:00:00,WH3,SKU-201945,Pulse Resistance Bands - Black,Fitness,17,20,0,15
+2026-04-08T06:00:00,WH1,SKU-201946,Apex Jump Rope - White,Fitness,,2,44,
+2026/04/08 06:00,WH1,SKU-201947,Terra Kids Bottle - 40oz,Bottles,0,17,10,15
+Apr 08 2026,WH3,sku-201948,Orbit Accessory Kit,Accessories,33,24,0,15
+04/08/26,WH1,sku-201949,Nimbus Carabiner Clip,Accessories,117,0,0,15
+04/08/26,WH1,SKU201950,Boreal Hoodie - Large / 1 Pack,Apparel,323,15,0,10
+08-04-2026,WH2,SKU201951,Nimbus Travel Pouch - Graphite,Accessories,144,16,86,12
+2026-04-08T06:00:00,WH1, SKU-201952 ,Lumen Storage Bin - Navy,Home,95,3,0,8
+2026-04-08T06:00:00,WH2,SKU201953,Boreal Hoodie - Small / Stone,Apparel,69,10,0,18
+08-04-2026,WH2,SKU-201954,Nimbus Replacement Lid - Black,Accessories,103,5,23,10
+2026-04-08T06:00:00,WH1,SKU_201955,Terra Insulated Bottle - 18oz / Coral,Bottles,50,15,0,15
+04/08/26,WH1, SKU-201956 ,Apex Foam Roller,Fitness,71,6,40,15
+Apr 08 2026,WH1,sku-201957,Orbit Cable Kit - 45W,Electronics,134,,0,15
+2026/04/08 06:00,WH2,SKU201958,,Home,34,28,0,8
+2026-04-08T06:00:00,WH3,SKU-201959,Terra Stainless Bottle - 32oz,Bottles,68,8,0,15
+2026-04-08T06:00:00,WH1,SKU_201960,Apex Replacement Lid - Coral,Accessories,57,8,40,12
+08-04-2026,WH3, SKU-201961 ,Orbit Accessory Kit - White,Accessories,240,14,0,15
+2026-04-08T06:00:00,WH3, SKU-201962 ,Summit Resistance Bands - White,Fitness,49,3,0,20
+2026-04-08T06:00:00,WH3,SKU-201963,Lumen Storage Bin,Home,33,15,36,12
+2026-04-08T06:00:00,WH2, SKU-201964 ,Summit Beanie - Large / 3 Pack,Apparel,70,9,21,18
+2026-04-08T06:00:00,WH1,SKU-201965,Terra Performance Tee - Medium / Navy / 3 Pack,Apparel,49,0,0,15
+08-04-2026,WH1,SKU-201966,Northwind Storage Bin,Home,428,9,98,8
+2026-04-08T06:00:00,WH3,SKU-201967,Apex Jump Rope - Navy,Fitness,62,5,0,12
+04/08/26,WH1,SKU-201968,Apex Yoga Mat - Coral,Fitness,0,10,0,15
+04/08/26,WH3,SKU-201969,Northwind Lunch Bag - Navy,Home,72,16,42,10
+2026/04/08 06:00,WH1,SKU-201970,Apex Replacement Lid - Sand / 2 Pack,Accessories,144,1,132,12
+2026-04-08T06:00:00,WH3,SKU_201971,Northwind Storage Bin,Home,275,18,17,10
+04/08/26,WH2,sku-201972,Pulse Kettlebell - Graphite,Fitness,166,2,0,20
+2026-04-08T06:00:00,WH3,SKU201973,Terra Desk Organizer - Sand,Home,73,15,17,12
+Apr 08 2026,WH2,SKU-201974,Pulse Foam Roller - Stone,Fitness,28,28,0,10
+2026-04-08T06:00:00,WH3,SKU201975,Terra Stainless Bottle - 32oz / White,Bottles,73,6,38,15
+04/08/26,WH1,SKU-201976,Summit Resistance Bands - Coral,Fitness,152,12,0,20
+2026-04-08T06:00:00,WH3,SKU_201977,Orbit Accessory Kit - White / 2 Pack,Accessories,160,11,40,10
+2026/04/08 06:00,WH3,sku201978,Apex Foam Roller - Stone,Fitness,39,0,0,10
+Apr 08 2026,WH2,sku201979,Orbit USB-C Fast Charger - 65W / Black,Electronics,51,1,0,18
+2026/04/08 06:00,WH3,SKU201980,Summit Jump Rope - Black,Fitness,69,6,11,10
+2026-04-08T06:00:00,WH1, SKU-201981 ,Orbit Phone Stand - 20W / Forest,Electronics,228,17,0,18
+Apr 08 2026,WH1,sku201982,Terra Bottle Lid Replacement - 32oz / Stone,Bottles,9,5,0,18
+Apr 08 2026,WH1,sku-201983,Nimbus Replacement Lid - Coral / 2 Pack,Accessories,194,21,0,8
+2026/04/08 06:00,WH3,SKU201984,Lumen USB-C Fast Charger - 45W,Electronics,112,8,0,15
+2026-04-08T06:00:00,WH1,SKU_201985,,Fitness,242,0,0,10
+Apr 08 2026,WH3,SKU-201986,Terra Stainless Bottle - 40oz / White,Bottles,76,20,30,15
+2026-04-08T06:00:00,WH1,SKU-201987,Terra Lunch Bag - Sand,Home,,19,0,8
+2026-04-08T06:00:00,WH3,SKU_201988,Summit Foam Roller,Fitness,26,,0,
+08-04-2026,WH2,SKU_201989,Ion Phone Stand - 20W / Graphite,Electronics,45,1,20,18
+2026-04-08T06:00:00,WH3,SKU-201990,Pulse Jump Rope - Coral,Fitness,,,19,12
+04/08/26,WH1, SKU-201991 ,Terra Desk Organizer - Stone,Home,21,6,78,12
+2026/04/08 06:00,WH2,SKU_201992,Pulse Foam Roller - Graphite,Fitness,63,9,52,10
+2026-04-08T06:00:00,WH2,SKU_201993,Nimbus Carabiner Clip - Stone / 3 Pack,Accessories,32,11,15,8
+04/08/26,WH3, SKU-201994 ,Apex Bottle Lid Replacement - 32oz / White,Bottles,58,9,0,15
+2026-04-08T06:00:00,WH3,SKU201995,Apex Carabiner Clip - Navy / 1 Pack,Accessories,123,8,0,12
+Apr 08 2026,WH3,SKU-201996,,Fitness,48,7,17,12
+2026/04/08 06:00,WH3, SKU-201997 ,Apex Yoga Mat,Fitness,180,3,0,12
+2026-04-08T06:00:00,WH1,SKU-201998,,Accessories,91,20,28,8
+04/08/26,WH1,SKU_201999,Nimbus Accessory Kit - Forest / 2 Pack,Accessories,32,16,34,8
